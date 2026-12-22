@@ -139,7 +139,7 @@
           {
             "name": "commercial_bank_assets_usd_millions",
             "type": "integer",
-            "description": "Total assets of commercial banks, millions of US dollars, not adjusted for inflation.",
+            "description": "Total assets of commercial banks, millions of US dollars, not adjusted for inflation. The basis changes in 1974.",
             "constraints": {
               "minimum": 0
             }
@@ -205,7 +205,7 @@
           {
             "name": "commercial_bank_assets_usd_millions",
             "type": "integer",
-            "description": "Total assets of commercial banks based in the state, wherever they do business, millions of US dollars, not adjusted for inflation.",
+            "description": "Total assets of commercial banks based in the state, wherever they do business, millions of US dollars, not adjusted for inflation. The basis changes in 1978.",
             "constraints": {
               "minimum": 0
             }

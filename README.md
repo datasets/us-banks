@@ -20,7 +20,7 @@ One row per year since 1934. Counts and assets are at 31 December.
 - `commercial_bank_branches`: branches, not counting head offices.
 - `new_commercial_banks`, `new_savings_institutions`: institutions chartered that year.
 - `mergers`: institutions merged into another without government help.
-- `failures`: institutions that failed. For the name, date and cost of each one, see [US bank failures](https://datahub.io/core/us-bank-failures).
+- `failures`: institutions that failed, not counting those kept open with government help. For the name, date and cost of each one, see [US bank failures](https://datahub.io/core/us-bank-failures).
 - `commercial_bank_assets_usd_millions`, `savings_institution_assets_usd_millions`: total assets, not adjusted for inflation.
 
 ### data/by-state.csv
@@ -33,8 +33,9 @@ Banks, new commercial banks and assets by state and territory of the head office
 - **Insured banks only.** Credit unions, which have their own insurer, and uninsured banks are not counted. Many savings and loans had a different federal insurer until 1989; the FDIC's table includes them from 1984.
 - **New savings institutions in 1989 to 1992 are not a boom.** Many were created to take over failed savings and loans.
 - **The changes don't add up exactly.** Institutions also convert from one type to the other, close voluntarily or leave FDIC insurance.
-- **Two adjustments.** New charters leave out short-lived banks the FDIC set up itself, as its own page does. Mergers between sister banks, which the FDIC has recorded under a separate code since 2020 and its table leaves out, are added back.
-- **Hawaii's branches** are missing from the FDIC's figures for 1984 to 2018, probably fewer than 200 a year.
+- **Two adjustments.** New charters leave out short-lived banks the FDIC set up itself, as its own page does, but still include some set up to take over a failing one. Mergers between sister banks, which the FDIC has recorded under a separate code since 2020 and its table leaves out, are added back.
+- **Hawaii's branches** are missing from the FDIC's figures for 1984 to 2018, roughly 200 a year.
+- **Assets change basis in the 1970s.** Between 1974 and 1977 the states add up to 13% to 15% less than the national total, though they match in every other year: the national figure jumps in 1974 and the state figures in 1978, most of all New York's. Don't read those jumps as growth.
 
 ## Source and licence
 
