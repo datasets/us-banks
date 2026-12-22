@@ -1,0 +1,30 @@
+{
+  "retrieved": "2026-12-22",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "summary.csv",
+      "url": "https://api.fdic.gov/banks/summary?fields=YEAR%2CSTNAME%2CCB_SI%2CBANKS%2CCOUNT%2CUNIT%2CBRANCHIN%2CBRANCHES%2CNew_Char%2Cnewcount%2CUNASSIST%2Ccombos%2Ctomerg%2CASSET&sort_by=YEAR&sort_order=ASC&limit=10000&format=csv",
+      "bytes": 555447,
+      "sha256": "a590b5e70a6a0da6a37acc7e6b5dde49d62f0a981f751a9d3cd157aaf3051501"
+    },
+    {
+      "name": "failures-by-year.json",
+      "url": "https://api.fdic.gov/banks/failures?agg_by=FAILYR&agg_term_fields=RESTYPE&agg_limit=300&limit=0",
+      "bytes": 6501,
+      "sha256": "62af7ed224a809d558b0ec29f59825f33640308445df10600eb25fa6c4d06625"
+    },
+    {
+      "name": "bridge-banks.json",
+      "url": "https://api.fdic.gov/banks/institutions?filters=CHANGEC1%3A216&fields=CERT%2CNAME%2CESTYMD%2CSTNAME%2CBKCLASS&limit=1000",
+      "bytes": 4353,
+      "sha256": "f8fd4515ae84c2c499944482f5766a48a03e8babdebb065b57aaf22e96724846"
+    },
+    {
+      "name": "affiliate-mergers.json",
+      "url": "https://api.fdic.gov/banks/history?filters=CHANGECODE%3A224&fields=OUT_CERT%2COUT_INSTNAME%2CACQ_INSTNAME%2CEFFDATE%2COUT_CLASS&limit=10000",
+      "bytes": 41387,
+      "sha256": "9ed6c29fb0367261077c2d5ff537c7ac1cb1243ed6db5fabceaaf1d7f2bf7bc0"
+    }
+  ]
+}

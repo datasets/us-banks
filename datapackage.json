@@ -1,0 +1,481 @@
+{
+  "name": "us-banks",
+  "title": "Number of Banks in the US by Year",
+  "description": "FDIC-insured banks and savings institutions in the United States, with branches, new charters, mergers, failures and assets. Commercial banks fell from 14,500 in 1984 to 3,800 in 2025.",
+  "keywords": [
+    "number of banks in the us",
+    "us banks by year",
+    "how many banks are there",
+    "bank mergers",
+    "new bank charters",
+    "bank consolidation",
+    "fdic insured banks",
+    "bank branches",
+    "banks by state",
+    "savings institutions"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "US Public Domain",
+      "path": "https://www.law.cornell.edu/uscode/text/17/105"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Federal Deposit Insurance Corporation, Historical Bank Data (BankFind Suite)",
+      "path": "https://banks.data.fdic.gov/bankfind-suite/historical"
+    },
+    {
+      "title": "FDIC BankFind Suite API",
+      "path": "https://api.fdic.gov/banks/docs/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 600,
+    "gate": {
+      "minRows": 92,
+      "key": "year",
+      "maxKeyLoss": 0,
+      "dateField": "year",
+      "resources": {
+        "data/by-state.csv": {
+          "minRows": 4950,
+          "key": [
+            "year",
+            "state"
+          ],
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/annual.csv",
+      "name": "annual",
+      "title": "US banks, one row per year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year. Counts and assets are at 31 December; new charters, mergers and failures are over the year."
+          },
+          {
+            "name": "commercial_banks",
+            "type": "integer",
+            "description": "FDIC-insured commercial banks.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "savings_institutions",
+            "type": "integer",
+            "description": "Insured savings banks and savings and loan associations. Blank before 1984, when the FDIC's series starts.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "all_institutions",
+            "type": "integer",
+            "description": "Commercial banks plus savings institutions. Blank before 1984.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "commercial_bank_branches",
+            "type": "integer",
+            "description": "Branches of commercial banks, not counting head offices. Blank for 1934.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "new_commercial_banks",
+            "type": "integer",
+            "description": "Commercial banks newly chartered in the year. Blank before 1984.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "new_savings_institutions",
+            "type": "integer",
+            "description": "Savings institutions newly chartered in the year; 1989 to 1992 include many created to take over failed ones. Blank before 1984.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "mergers",
+            "type": "integer",
+            "description": "Banks and savings institutions merged into another without government help, sister banks included. Blank before 1984.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "failures",
+            "type": "integer",
+            "description": "Banks and savings institutions that failed, from the FDIC's list of failed banks; rescues that kept a bank open are not counted.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "commercial_bank_assets_usd_millions",
+            "type": "integer",
+            "description": "Total assets of commercial banks, millions of US dollars, not adjusted for inflation.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "savings_institution_assets_usd_millions",
+            "type": "integer",
+            "description": "Total assets of savings institutions, millions of US dollars, not adjusted for inflation. Blank before 1984.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/by-state.csv",
+      "name": "by-state",
+      "title": "Banks by state, one row per state and year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "state"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year. Counts and assets are at 31 December; new charters are over the year."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State or territory of the head office. Includes the District of Columbia, and Micronesia, whose bank is FDIC-insured."
+          },
+          {
+            "name": "commercial_banks",
+            "type": "integer",
+            "description": "FDIC-insured commercial banks with their head office in the state.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "savings_institutions",
+            "type": "integer",
+            "description": "Insured savings banks and savings and loan associations with their head office in the state. Blank before 1984.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "new_commercial_banks",
+            "type": "integer",
+            "description": "Commercial banks newly chartered in the year. Blank before 1984.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "commercial_bank_assets_usd_millions",
+            "type": "integer",
+            "description": "Total assets of commercial banks based in the state, wherever they do business, millions of US dollars, not adjusted for inflation.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "savings_institution_assets_usd_millions",
+            "type": "integer",
+            "description": "Total assets of savings institutions based in the state, millions of US dollars, not adjusted for inflation. Blank before 1984.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "number-of-banks",
+      "title": "America has lost almost three-quarters of its commercial banks since 1984",
+      "description": "FDIC-insured institutions in the US at the end of each year. For fifty years there were 13,000 to 14,500 commercial banks. The number has fallen every year since 1984, to 3,800 in 2025. Savings institutions, which the FDIC counts from 1984, went from 3,400 to about 500. Credit unions are not included.",
+      "resources": [
+        "annual"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "isValid(datum.commercial_banks) && datum.commercial_banks !== '' ? toNumber(datum.commercial_banks) : null",
+            "as": "Commercial banks"
+          },
+          {
+            "calculate": "isValid(datum.savings_institutions) && datum.savings_institutions !== '' ? toNumber(datum.savings_institutions) : null",
+            "as": "Savings institutions"
+          },
+          {
+            "fold": [
+              "Commercial banks",
+              "Savings institutions"
+            ],
+            "as": [
+              "kind",
+              "v"
+            ]
+          },
+          {
+            "filter": "isValid(datum.v)"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d",
+              "tickCount": 8,
+              "grid": false
+            },
+            "scale": {
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Number of institutions at year end",
+            "axis": {
+              "tickCount": 6,
+              "format": ",d"
+            },
+            "scale": {
+              "zero": true,
+              "domainMax": 16000
+            }
+          },
+          "color": {
+            "field": "kind",
+            "type": "nominal",
+            "legend": null,
+            "scale": {
+              "domain": [
+                "Commercial banks",
+                "Savings institutions"
+              ],
+              "range": [
+                "#111827",
+                "#8b929d"
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 60,
+              "opacity": 0
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "kind",
+                  "title": "Type"
+                },
+                {
+                  "field": "v",
+                  "title": "Number",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "(datum.kind === 'Commercial banks' && (datum.yr === 1984 || datum.yr === 2025)) || (datum.kind !== 'Commercial banks' && datum.yr === 1985)"
+              },
+              {
+                "calculate": "datum.kind !== 'Commercial banks' ? 'Savings institutions, from 1984' : datum.yr === 1984 ? 'Commercial banks, 14,500 in 1984' : '3,800'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dy": {
+                "expr": "datum.lab === '3,800' ? -26 : -14"
+              },
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "new-banks",
+      "title": "Nearly 400 new commercial banks were chartered in 1984; in 2025 there were four",
+      "description": "Commercial banks newly chartered in the US each year. From 1984 to 2007 there were about 170 a year on average. After the 2008 financial crisis they almost stopped: the 16 years from 2010 to 2025 brought fewer than 90 between them, and none at all in 2014 and 2016.",
+      "resources": [
+        "annual"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr >= 1984"
+          },
+          {
+            "calculate": "toNumber(datum.new_commercial_banks)",
+            "as": "v"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "ordinal",
+            "title": null,
+            "axis": {
+              "labelAngle": 0,
+              "values": [
+                1985,
+                1990,
+                1995,
+                2000,
+                2005,
+                2010,
+                2015,
+                2020,
+                2025
+              ],
+              "ticks": false
+            },
+            "scale": {
+              "paddingInner": 0.12,
+              "paddingOuter": 0.5
+            }
+          },
+          "y": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "New commercial banks a year",
+            "axis": {
+              "values": [
+                0,
+                100,
+                200,
+                300
+              ]
+            },
+            "scale": {
+              "zero": true,
+              "domainMax": 430
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "New commercial banks",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1984 || datum.yr === 1999 || datum.yr === 2006 || datum.yr === 2025"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -9,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": "d"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

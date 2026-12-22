@@ -1,0 +1,4971 @@
+year,state,commercial_banks,savings_institutions,new_commercial_banks,commercial_bank_assets_usd_millions,savings_institution_assets_usd_millions
+1934,Alabama,210,,,277,
+1934,Alaska,2,,,,
+1934,Arizona,15,,,55,
+1934,Arkansas,213,,,148,
+1934,California,254,,,3721,
+1934,Colorado,144,,,296,
+1934,Connecticut,109,,,531,
+1934,Delaware,44,,,153,
+1934,District of Columbia,22,,,300,
+1934,Florida,146,,,268,
+1934,Georgia,260,,,396,
+1934,Idaho,60,,,71,
+1934,Illinois,863,,,3344,
+1934,Indiana,493,,,695,
+1934,Iowa,575,,,491,
+1934,Kansas,431,,,341,
+1934,Kentucky,394,,,437,
+1934,Louisiana,147,,,373,
+1934,Maine,66,,,206,
+1934,Maryland,184,,,529,
+1934,Massachusetts,206,,,1904,
+1934,Michigan,428,,,1033,
+1934,Minnesota,651,,,853,
+1934,Mississippi,203,,,169,
+1934,Missouri,639,,,1276,
+1934,Montana,118,,,130,
+1934,Nebraska,379,,,320,
+1934,Nevada,9,,,22,
+1934,New Hampshire,57,,,85,
+1934,New Jersey,391,,,1755,
+1934,New Mexico,41,,,42,
+1934,New York,771,,,14034,
+1934,North Carolina,237,,,356,
+1934,North Dakota,194,,,82,
+1934,Ohio,680,,,1929,
+1934,Oklahoma,394,,,370,
+1934,Oregon,102,,,237,
+1934,Pennsylvania,1080,,,4777,
+1934,Rhode Island,16,,,259,
+1934,South Carolina,97,,,121,
+1934,South Dakota,212,,,95,
+1934,Tennessee,317,,,437,
+1934,Texas,820,,,1222,
+1934,Utah,58,,,140,
+1934,Vermont,76,,,126,
+1934,Virginia,320,,,545,
+1934,Washington,187,,,390,
+1934,West Virginia,169,,,280,
+1934,Wisconsin,602,,,758,
+1934,Wyoming,60,,,58,
+1935,Alabama,207,,,290,
+1935,Alaska,2,,,,
+1935,Arizona,15,,,70,
+1935,Arkansas,213,,,166,
+1935,California,245,,,4007,
+1935,Colorado,141,,,320,
+1935,Connecticut,105,,,515,
+1935,Delaware,44,,,170,
+1935,District of Columbia,22,,,336,
+1935,Florida,148,,,301,
+1935,Georgia,258,,,440,
+1935,Hawaii,1,,,,
+1935,Idaho,57,,,82,
+1935,Illinois,864,,,3933,
+1935,Indiana,500,,,759,
+1935,Iowa,582,,,553,
+1935,Kansas,460,,,373,
+1935,Kentucky,392,,,472,
+1935,Louisiana,148,,,421,
+1935,Maine,62,,,204,
+1935,Maryland,184,,,569,
+1935,Massachusetts,200,,,2007,
+1935,Michigan,449,,,1289,
+1935,Minnesota,649,,,899,
+1935,Mississippi,199,,,177,
+1935,Missouri,646,,,1429,
+1935,Montana,119,,,148,
+1935,Nebraska,376,,,335,
+1935,Nevada,9,,,28,
+1935,New Hampshire,56,,,85,
+1935,New Jersey,389,,,1824,
+1935,New Mexico,40,,,48,
+1935,New York,768,,,15486,
+1935,North Carolina,236,,,409,
+1935,North Dakota,192,,,83,
+1935,Ohio,690,,,2183,
+1935,Oklahoma,387,,,432,
+1935,Oregon,93,,,264,
+1935,Pennsylvania,1082,,,5020,
+1935,Rhode Island,16,,,262,
+1935,South Carolina,112,,,138,
+1935,South Dakota,198,,,97,
+1935,Tennessee,315,,,491,
+1935,Texas,805,,,1318,
+1935,Utah,59,,,154,
+1935,Vermont,76,,,127,
+1935,Virginia,322,,,584,
+1935,Washington,172,,,424,
+1935,West Virginia,170,,,288,
+1935,Wisconsin,591,,,841,
+1935,Wyoming,59,,,65,
+1936,Alabama,208,,,333,
+1936,Alaska,2,,,,
+1936,Arizona,14,,,83,
+1936,Arkansas,211,,,201,
+1936,California,218,,,4383,
+1936,Colorado,138,,,367,
+1936,Connecticut,104,,,553,
+1936,Delaware,44,,,205,
+1936,District of Columbia,22,,,379,
+1936,Florida,153,,,368,
+1936,Georgia,262,,,482,
+1936,Hawaii,1,,,,
+1936,Idaho,50,,,97,
+1936,Illinois,863,,,4430,
+1936,Indiana,485,,,890,
+1936,Iowa,589,,,642,
+1936,Kansas,460,,,405,
+1936,Kentucky,386,,,528,
+1936,Louisiana,144,,,510,
+1936,Maine,62,,,217,
+1936,Maryland,183,,,637,
+1936,Massachusetts,197,,,2123,
+1936,Michigan,443,,,1513,
+1936,Minnesota,648,,,977,
+1936,Mississippi,197,,,224,
+1936,Missouri,624,,,1585,
+1936,Montana,119,,,154,
+1936,Nebraska,376,,,362,
+1936,Nevada,8,,,33,
+1936,New Hampshire,56,,,94,
+1936,New Jersey,385,,,1961,
+1936,New Mexico,40,,,58,
+1936,New York,758,,,16621,
+1936,North Carolina,232,,,463,
+1936,North Dakota,183,,,81,
+1936,Ohio,690,,,2497,
+1936,Oklahoma,385,,,472,
+1936,Oregon,87,,,306,
+1936,Pennsylvania,1082,,,5549,
+1936,Rhode Island,16,,,281,
+1936,South Carolina,111,,,161,
+1936,South Dakota,190,,,104,
+1936,Tennessee,304,,,569,
+1936,Texas,800,,,1494,
+1936,Utah,59,,,164,
+1936,Vermont,75,,,132,
+1936,US Virgin Islands,1,,,,
+1936,Virginia,320,,,654,
+1936,Washington,171,,,488,
+1936,West Virginia,175,,,323,
+1936,Wisconsin,584,,,957,
+1936,Wyoming,58,,,72,
+1937,Alabama,208,,,320,
+1937,Alaska,2,,,,
+1937,Arizona,12,,,91,
+1937,Arkansas,212,,,192,
+1937,California,206,,,4352,
+1937,Colorado,138,,,348,
+1937,Connecticut,103,,,551,
+1937,Delaware,44,,,210,
+1937,District of Columbia,22,,,369,
+1937,Florida,158,,,362,
+1937,Georgia,264,,,440,
+1937,Hawaii,1,,,,
+1937,Idaho,50,,,100,
+1937,Illinois,856,,,4296,
+1937,Indiana,483,,,910,
+1937,Iowa,589,,,623,
+1937,Kansas,457,,,388,
+1937,Kentucky,379,,,510,
+1937,Louisiana,145,,,520,
+1937,Maine,61,,,213,
+1937,Maryland,181,,,594,
+1937,Massachusetts,194,,,2025,
+1937,Michigan,438,,,1541,
+1937,Minnesota,649,,,944,
+1937,Mississippi,196,,,213,
+1937,Missouri,607,,,1518,
+1937,Montana,115,,,152,
+1937,Nebraska,373,,,337,
+1937,Nevada,8,,,37,
+1937,New Hampshire,56,,,92,
+1937,New Jersey,376,,,1912,
+1937,New Mexico,40,,,62,
+1937,New York,745,,,15554,
+1937,North Carolina,228,,,457,
+1937,North Dakota,173,,,79,
+1937,Ohio,688,,,2486,
+1937,Oklahoma,384,,,488,
+1937,Oregon,73,,,306,
+1937,Pennsylvania,1068,,,5253,
+1937,Rhode Island,16,,,272,
+1937,South Carolina,111,,,152,
+1937,South Dakota,180,,,95,
+1937,Tennessee,296,,,556,
+1937,Texas,793,,,1525,
+1937,Utah,59,,,168,
+1937,Vermont,75,,,132,
+1937,US Virgin Islands,1,,,,
+1937,Virginia,320,,,635,
+1937,Washington,152,,,483,
+1937,West Virginia,175,,,326,
+1937,Wisconsin,579,,,953,
+1937,Wyoming,58,,,72,
+1938,Alabama,208,,,346,
+1938,Alaska,2,,,,
+1938,Arizona,12,,,96,
+1938,Arkansas,209,,,199,
+1938,California,203,,,4501,
+1938,Colorado,136,,,357,
+1938,Connecticut,103,,,570,
+1938,Delaware,44,,,209,
+1938,District of Columbia,22,,,389,
+1938,Florida,161,,,389,
+1938,Georgia,263,,,491,
+1938,Hawaii,1,,,,
+1938,Idaho,50,,,100,
+1938,Illinois,839,,,4720,
+1938,Indiana,481,,,946,
+1938,Iowa,584,,,656,
+1938,Kansas,456,,,385,
+1938,Kentucky,376,,,521,
+1938,Louisiana,145,,,558,
+1938,Maine,61,,,211,
+1938,Maryland,178,,,641,
+1938,Massachusetts,193,,,2107,
+1938,Michigan,433,,,1541,
+1938,Minnesota,651,,,975,
+1938,Mississippi,194,,,216,
+1938,Missouri,595,,,1607,
+1938,Montana,114,,,155,
+1938,Nebraska,370,,,337,
+1938,Nevada,9,,,38,
+1938,New Hampshire,56,,,96,
+1938,New Jersey,373,,,1900,
+1938,New Mexico,40,,,66,
+1938,New York,740,,,16574,
+1938,North Carolina,224,,,486,
+1938,North Dakota,164,,,77,
+1938,Ohio,686,,,2549,
+1938,Oklahoma,384,,,502,
+1938,Oregon,73,,,315,
+1938,Pennsylvania,1067,,,5385,
+1938,Rhode Island,16,,,275,
+1938,South Carolina,109,,,153,
+1938,South Dakota,165,,,99,
+1938,Tennessee,292,,,591,
+1938,Texas,788,,,1603,
+1938,Utah,59,,,178,
+1938,Vermont,75,,,133,
+1938,US Virgin Islands,1,,,,
+1938,Virginia,315,,,674,
+1938,Washington,141,,,492,
+1938,West Virginia,174,,,322,
+1938,Wisconsin,568,,,987,
+1938,Wyoming,58,,,73,
+1939,Alabama,209,,,380,
+1939,Alaska,2,,,,
+1939,Arizona,12,,,99,
+1939,Arkansas,208,,,225,
+1939,California,200,,,4711,
+1939,Colorado,137,,,379,
+1939,Connecticut,102,,,632,
+1939,Delaware,42,,,246,
+1939,District of Columbia,22,,,411,
+1939,Florida,162,,,452,
+1939,Georgia,267,,,566,
+1939,Hawaii,1,,,,
+1939,Idaho,49,,,107,
+1939,Illinois,831,,,5189,
+1939,Indiana,476,,,1034,
+1939,Iowa,584,,,711,
+1939,Kansas,453,,,408,
+1939,Kentucky,374,,,552,
+1939,Louisiana,144,,,606,
+1939,Maine,60,,,220,
+1939,Maryland,174,,,727,
+1939,Massachusetts,192,,,2294,
+1939,Michigan,429,,,1717,
+1939,Minnesota,647,,,1053,
+1939,Mississippi,194,,,232,
+1939,Missouri,587,,,1762,
+1939,Montana,111,,,166,
+1939,Nebraska,364,,,365,
+1939,Nevada,11,,,45,
+1939,New Hampshire,56,,,101,
+1939,New Jersey,356,,,2037,
+1939,New Mexico,40,,,71,
+1939,New York,734,,,19362,
+1939,North Carolina,220,,,556,
+1939,North Dakota,157,,,86,
+1939,Ohio,682,,,2794,
+1939,Oklahoma,381,,,518,
+1939,Oregon,71,,,342,
+1939,Pennsylvania,1062,,,5911,
+1939,Rhode Island,16,,,298,
+1939,South Carolina,112,,,173,
+1939,South Dakota,164,,,112,
+1939,Tennessee,291,,,644,
+1939,Texas,779,,,1773,
+1939,Utah,59,,,184,
+1939,Vermont,75,,,137,
+1939,US Virgin Islands,1,,,,
+1939,Virginia,313,,,726,
+1939,Washington,134,,,546,
+1939,West Virginia,173,,,342,
+1939,Wisconsin,560,,,1059,
+1939,Wyoming,58,,,79,
+1940,Alabama,209,,,426,
+1940,Alaska,2,,,,
+1940,Arizona,12,,,108,
+1940,Arkansas,207,,,247,
+1940,California,198,,,5182,
+1940,Colorado,139,,,407,
+1940,Connecticut,100,,,718,
+1940,Delaware,42,,,277,
+1940,District of Columbia,22,,,471,
+1940,Florida,164,,,535,
+1940,Georgia,266,,,629,
+1940,Hawaii,1,,,,
+1940,Idaho,49,,,117,
+1940,Illinois,824,,,5736,
+1940,Indiana,475,,,1119,
+1940,Iowa,586,,,779,
+1940,Kansas,449,,,433,
+1940,Kentucky,371,,,592,
+1940,Louisiana,144,,,636,
+1940,Maine,59,,,230,
+1940,Maryland,172,,,809,
+1940,Massachusetts,192,,,2573,
+1940,Michigan,421,,,2027,
+1940,Minnesota,644,,,1128,
+1940,Mississippi,196,,,241,
+1940,Missouri,581,,,1862,
+1940,Montana,111,,,178,
+1940,Nebraska,360,,,391,
+1940,Nevada,11,,,51,
+1940,New Hampshire,56,,,106,
+1940,New Jersey,352,,,2202,
+1940,New Mexico,40,,,75,
+1940,New York,719,,,22803,
+1940,North Carolina,220,,,610,
+1940,North Dakota,150,,,95,
+1940,Ohio,674,,,3074,
+1940,Oklahoma,380,,,527,
+1940,Oregon,69,,,382,
+1940,Pennsylvania,1052,,,6283,
+1940,Rhode Island,16,,,324,
+1940,South Carolina,113,,,199,
+1940,South Dakota,163,,,120,
+1940,Tennessee,288,,,718,
+1940,Texas,781,,,1925,
+1940,Utah,60,,,199,
+1940,Vermont,73,,,142,
+1940,US Virgin Islands,1,,,,
+1940,Virginia,312,,,795,
+1940,Washington,130,,,638,
+1940,West Virginia,173,,,365,
+1940,Wisconsin,555,,,1142,
+1940,Wyoming,58,,,87,
+1941,Alabama,211,,,540,
+1941,Alaska,2,,,,
+1941,Arizona,12,,,121,
+1941,Arkansas,208,,,316,
+1941,California,193,,,5742,
+1941,Colorado,137,,,454,
+1941,Connecticut,100,,,816,
+1941,Delaware,41,,,286,
+1941,District of Columbia,22,,,548,
+1941,Florida,165,,,610,
+1941,Georgia,272,,,756,
+1941,Hawaii,1,,,,
+1941,Idaho,49,,,134,
+1941,Illinois,816,,,6353,
+1941,Indiana,473,,,1288,
+1941,Iowa,589,,,900,
+1941,Kansas,455,,,524,
+1941,Kentucky,372,,,708,
+1941,Louisiana,145,,,722,
+1941,Maine,57,,,245,
+1941,Maryland,172,,,902,
+1941,Massachusetts,190,,,2664,
+1941,Michigan,421,,,2223,
+1941,Minnesota,643,,,1228,
+1941,Mississippi,201,,,296,
+1941,Missouri,576,,,2112,
+1941,Montana,112,,,201,
+1941,Nebraska,361,,,431,
+1941,Nevada,11,,,57,
+1941,New Hampshire,56,,,118,
+1941,New Jersey,349,,,2386,
+1941,New Mexico,41,,,88,
+1941,New York,708,,,23197,
+1941,North Carolina,220,,,766,
+1941,North Dakota,150,,,124,
+1941,Ohio,673,,,3482,
+1941,Oklahoma,381,,,610,
+1941,Oregon,69,,,468,
+1941,Pennsylvania,1048,,,6671,
+1941,Rhode Island,16,,,357,
+1941,South Carolina,114,,,233,
+1941,South Dakota,161,,,141,
+1941,Tennessee,288,,,893,
+1941,Texas,785,,,2252,
+1941,Utah,60,,,228,
+1941,Vermont,72,,,146,
+1941,US Virgin Islands,1,,,,
+1941,Virginia,314,,,943,
+1941,Washington,131,,,766,
+1941,West Virginia,175,,,411,
+1941,Wisconsin,553,,,1261,
+1941,Wyoming,58,,,96,
+1942,Alabama,211,,,746,
+1942,Alaska,2,,,,
+1942,Arizona,12,,,181,
+1942,Arkansas,207,,,434,
+1942,California,191,,,7200,
+1942,Colorado,135,,,604,
+1942,Connecticut,100,,,965,
+1942,Delaware,41,,,341,
+1942,District of Columbia,22,,,657,
+1942,Florida,164,,,813,
+1942,Georgia,274,,,1003,
+1942,Hawaii,1,,,,
+1942,Idaho,45,,,196,
+1942,Illinois,815,,,7845,
+1942,Indiana,473,,,1658,
+1942,Iowa,587,,,1174,
+1942,Kansas,456,,,759,
+1942,Kentucky,371,,,908,
+1942,Louisiana,143,,,957,
+1942,Maine,57,,,295,
+1942,Maryland,172,,,1052,
+1942,Massachusetts,190,,,3283,
+1942,Michigan,418,,,3083,
+1942,Minnesota,639,,,1669,
+1942,Mississippi,197,,,414,
+1942,Missouri,569,,,2653,
+1942,Montana,110,,,279,
+1942,Nebraska,357,,,665,
+1942,Nevada,11,,,83,
+1942,New Hampshire,56,,,137,
+1942,New Jersey,347,,,2773,
+1942,New Mexico,41,,,133,
+1942,New York,704,,,27991,
+1942,North Carolina,219,,,1026,
+1942,North Dakota,149,,,192,
+1942,Ohio,666,,,4235,
+1942,Oklahoma,379,,,780,
+1942,Oregon,68,,,699,
+1942,Pennsylvania,1033,,,7354,
+1942,Rhode Island,16,,,450,
+1942,South Carolina,115,,,329,
+1942,South Dakota,161,,,207,
+1942,Tennessee,286,,,1168,
+1942,Texas,783,,,3081,
+1942,Utah,59,,,337,
+1942,Vermont,72,,,160,
+1942,US Virgin Islands,1,,,,
+1942,Virginia,315,,,1178,
+1942,Washington,127,,,1131,
+1942,West Virginia,175,,,484,
+1942,Wisconsin,549,,,1559,
+1942,Wyoming,56,,,121,
+1943,Alabama,211,,,894,
+1943,Alaska,2,,,,
+1943,Arizona,12,,,238,
+1943,Arkansas,204,,,512,
+1943,California,188,,,9333,
+1943,Colorado,134,,,762,
+1943,Connecticut,99,,,1221,
+1943,Delaware,40,,,415,
+1943,District of Columbia,22,,,762,
+1943,Florida,166,,,1118,
+1943,Georgia,275,,,1255,
+1943,Hawaii,1,,,,
+1943,Idaho,46,,,264,
+1943,Illinois,817,,,9040,
+1943,Indiana,473,,,2074,
+1943,Iowa,588,,,1452,
+1943,Kansas,451,,,983,
+1943,Kentucky,365,,,1086,
+1943,Louisiana,146,,,1126,
+1943,Maine,57,,,351,
+1943,Maryland,172,,,1307,
+1943,Massachusetts,189,,,3820,
+1943,Michigan,414,,,3872,
+1943,Minnesota,637,,,1981,
+1943,Mississippi,196,,,511,
+1943,Missouri,564,,,3067,
+1943,Montana,110,,,338,
+1943,Nebraska,350,,,857,
+1943,Nevada,10,,,105,
+1943,New Hampshire,57,,,171,
+1943,New Jersey,347,,,3337,
+1943,New Mexico,41,,,169,
+1943,New York,694,,,30054,
+1943,North Carolina,219,,,1198,
+1943,North Dakota,147,,,257,
+1943,Ohio,663,,,5413,
+1943,Oklahoma,374,,,983,
+1943,Oregon,67,,,940,
+1943,Pennsylvania,1017,,,8370,
+1943,Rhode Island,15,,,507,
+1943,South Carolina,117,,,405,
+1943,South Dakota,161,,,256,
+1943,Tennessee,285,,,1372,
+1943,Texas,785,,,3815,
+1943,Utah,57,,,407,
+1943,Vermont,71,,,182,
+1943,US Virgin Islands,1,,,,
+1943,Virginia,313,,,1361,
+1943,Washington,125,,,1528,
+1943,West Virginia,175,,,591,
+1943,Wisconsin,548,,,2014,
+1943,Wyoming,56,,,146,
+1944,Alabama,213,,,1089,
+1944,Alaska,3,,,,
+1944,Arizona,12,,,300,
+1944,Arkansas,206,,,662,
+1944,California,186,,,11384,
+1944,Colorado,134,,,887,
+1944,Connecticut,99,,,1397,
+1944,Delaware,39,,,444,
+1944,District of Columbia,21,,,912,
+1944,Florida,165,,,1474,
+1944,Georgia,276,,,1526,
+1944,Hawaii,1,,,,
+1944,Idaho,45,,,343,
+1944,Illinois,822,,,10971,
+1944,Indiana,472,,,2548,
+1944,Iowa,586,,,1786,
+1944,Kansas,449,,,1209,
+1944,Kentucky,363,,,1341,
+1944,Louisiana,148,,,1391,
+1944,Maine,57,,,418,
+1944,Maryland,171,,,1594,
+1944,Massachusetts,188,,,4429,
+1944,Michigan,411,,,4557,
+1944,Minnesota,644,,,2420,
+1944,Mississippi,197,,,653,
+1944,Missouri,563,,,3687,
+1944,Montana,111,,,425,
+1944,Nebraska,354,,,1010,
+1944,Nevada,9,,,127,
+1944,New Hampshire,57,,,205,
+1944,New Jersey,345,,,4124,
+1944,New Mexico,41,,,210,
+1944,New York,684,,,34671,
+1944,North Carolina,222,,,1607,
+1944,North Dakota,147,,,334,
+1944,Ohio,663,,,6541,
+1944,Oklahoma,373,,,1254,
+1944,Oregon,66,,,1166,
+1944,Pennsylvania,1015,,,9705,
+1944,Rhode Island,16,,,627,
+1944,South Carolina,120,,,524,
+1944,South Dakota,163,,,305,
+1944,Tennessee,285,,,1699,
+1944,Texas,788,,,4822,
+1944,Utah,57,,,480,
+1944,Vermont,71,,,214,
+1944,US Virgin Islands,1,,,,
+1944,Virginia,312,,,1699,
+1944,Washington,123,,,1945,
+1944,West Virginia,173,,,784,
+1944,Wisconsin,545,,,2494,
+1944,Wyoming,56,,,179,
+1945,Alabama,212,,,1374,
+1945,Alaska,3,,,,
+1945,Arizona,11,,,382,
+1945,Arkansas,208,,,802,
+1945,California,188,,,13861,
+1945,Colorado,133,,,1144,
+1945,Connecticut,99,,,1462,
+1945,Delaware,39,,,522,
+1945,District of Columbia,21,,,1121,
+1945,Florida,167,,,1882,
+1945,Georgia,291,,,1925,
+1945,Hawaii,1,,,,
+1945,Idaho,45,,,420,
+1945,Illinois,840,,,12534,
+1945,Indiana,471,,,2989,
+1945,Iowa,593,,,2140,
+1945,Kansas,446,,,1465,
+1945,Kentucky,363,,,1654,
+1945,Louisiana,150,,,1705,
+1945,Maine,55,,,488,
+1945,Maryland,167,,,1736,
+1945,Massachusetts,183,,,4909,
+1945,Michigan,415,,,5022,
+1945,Minnesota,647,,,2920,
+1945,Mississippi,197,,,816,
+1945,Missouri,562,,,4418,
+1945,Montana,111,,,521,
+1945,Nebraska,356,,,1310,
+1945,Nevada,8,,,164,
+1945,New Hampshire,57,,,239,
+1945,New Jersey,343,,,4846,
+1945,New Mexico,41,,,279,
+1945,New York,677,,,39289,
+1945,North Carolina,224,,,1891,
+1945,North Dakota,145,,,428,
+1945,Ohio,662,,,7592,
+1945,Oklahoma,371,,,1547,
+1945,Oregon,68,,,1467,
+1945,Pennsylvania,1008,,,11156,
+1945,Rhode Island,15,,,698,
+1945,South Carolina,120,,,647,
+1945,South Dakota,165,,,415,
+1945,Tennessee,287,,,2046,
+1945,Texas,800,,,6096,
+1945,Utah,57,,,585,
+1945,Vermont,71,,,261,
+1945,US Virgin Islands,1,,,,
+1945,Virginia,313,,,1972,
+1945,Washington,119,,,2252,
+1945,West Virginia,174,,,943,
+1945,Wisconsin,546,,,2986,
+1945,Wyoming,56,,,222,
+1946,Alabama,216,,,1299,
+1946,Alaska,3,,,,
+1946,Arizona,10,,,410,
+1946,Arkansas,213,,,825,
+1946,California,187,,,13754,
+1946,Colorado,136,,,1141,
+1946,Connecticut,97,,,1324,
+1946,Delaware,38,,,515,
+1946,District of Columbia,20,,,1091,
+1946,Florida,176,,,1828,
+1946,Georgia,304,,,1793,
+1946,Hawaii,1,,,,
+1946,Idaho,45,,,444,
+1946,Illinois,856,,,11606,
+1946,Indiana,474,,,2980,
+1946,Iowa,596,,,2239,
+1946,Kansas,452,,,1435,
+1946,Kentucky,362,,,1579,
+1946,Louisiana,154,,,1631,
+1946,Maine,55,,,470,
+1946,Maryland,167,,,1584,
+1946,Massachusetts,183,,,4324,
+1946,Michigan,417,,,4826,
+1946,Minnesota,646,,,2835,
+1946,Mississippi,198,,,785,
+1946,Missouri,565,,,4198,
+1946,Montana,110,,,554,
+1946,Nebraska,356,,,1287,
+1946,Nevada,8,,,172,
+1946,New Hampshire,56,,,232,
+1946,New Jersey,341,,,4649,
+1946,New Mexico,44,,,282,
+1946,New York,659,,,33579,
+1946,North Carolina,222,,,1936,
+1946,North Dakota,145,,,468,
+1946,Ohio,659,,,7167,
+1946,Oklahoma,374,,,1495,
+1946,Oregon,67,,,1403,
+1946,Pennsylvania,998,,,10535,
+1946,Rhode Island,14,,,694,
+1946,South Carolina,126,,,686,
+1946,South Dakota,169,,,477,
+1946,Tennessee,289,,,1989,
+1946,Texas,811,,,5832,
+1946,Utah,59,,,584,
+1946,Vermont,71,,,267,
+1946,US Virgin Islands,1,,,,
+1946,Virginia,315,,,1916,
+1946,Washington,119,,,2063,
+1946,West Virginia,175,,,915,
+1946,Wisconsin,545,,,2985,
+1946,Wyoming,55,,,241,
+1947,Alabama,219,,,1341,
+1947,Alaska,3,,,,
+1947,Arizona,10,,,430,
+1947,Arkansas,215,,,836,
+1947,California,189,,,13911,
+1947,Colorado,138,,,1187,
+1947,Connecticut,98,,,1370,
+1947,Delaware,38,,,481,
+1947,District of Columbia,19,,,1097,
+1947,Florida,180,,,1817,
+1947,Georgia,311,,,1801,
+1947,Hawaii,1,,,,
+1947,Idaho,47,,,455,
+1947,Illinois,867,,,12550,
+1947,Indiana,473,,,3161,
+1947,Iowa,602,,,2413,
+1947,Kansas,452,,,1512,
+1947,Kentucky,362,,,1677,
+1947,Louisiana,159,,,1736,
+1947,Maine,54,,,453,
+1947,Maryland,164,,,1604,
+1947,Massachusetts,179,,,4374,
+1947,Michigan,419,,,5102,
+1947,Minnesota,651,,,3033,
+1947,Mississippi,202,,,835,
+1947,Missouri,566,,,4424,
+1947,Montana,112,,,585,
+1947,Nebraska,360,,,1347,
+1947,Nevada,8,,,176,
+1947,New Hampshire,57,,,234,
+1947,New Jersey,339,,,4714,
+1947,New Mexico,47,,,300,
+1947,New York,651,,,34260,
+1947,North Carolina,223,,,1969,
+1947,North Dakota,146,,,526,
+1947,Ohio,654,,,7400,
+1947,Oklahoma,375,,,1628,
+1947,Oregon,68,,,1450,
+1947,Pennsylvania,978,,,10937,
+1947,Rhode Island,14,,,685,
+1947,South Carolina,127,,,701,
+1947,South Dakota,170,,,552,
+1947,Tennessee,289,,,2059,
+1947,Texas,828,,,6407,
+1947,Utah,60,,,593,
+1947,Vermont,69,,,271,
+1947,US Virgin Islands,1,,,,
+1947,Virginia,314,,,1947,
+1947,Washington,120,,,2083,
+1947,West Virginia,177,,,972,
+1947,Wisconsin,543,,,3084,
+1947,Wyoming,55,,,254,
+1948,Alabama,221,,,1343,
+1948,Alaska,4,,,,
+1948,Arizona,10,,,445,
+1948,Arkansas,219,,,852,
+1948,California,191,,,13993,
+1948,Colorado,138,,,1164,
+1948,Connecticut,98,,,1380,
+1948,Delaware,38,,,483,
+1948,District of Columbia,19,,,1094,
+1948,Florida,185,,,1757,
+1948,Georgia,318,,,1775,
+1948,Hawaii,1,,,,
+1948,Idaho,46,,,450,
+1948,Illinois,870,,,12547,
+1948,Indiana,473,,,3175,
+1948,Iowa,606,,,2297,
+1948,Kansas,455,,,1559,
+1948,Kentucky,360,,,1699,
+1948,Louisiana,160,,,1800,
+1948,Maine,54,,,451,
+1948,Maryland,161,,,1554,
+1948,Massachusetts,180,,,4277,
+1948,Michigan,418,,,5150,
+1948,Minnesota,657,,,2998,
+1948,Mississippi,201,,,855,
+1948,Missouri,570,,,4406,
+1948,Montana,112,,,604,
+1948,Nebraska,361,,,1326,
+1948,Nevada,8,,,174,
+1948,New Hampshire,57,,,231,
+1948,New Jersey,333,,,4747,
+1948,New Mexico,49,,,322,
+1948,New York,641,,,33301,
+1948,North Carolina,225,,,1929,
+1948,North Dakota,145,,,526,
+1948,Ohio,653,,,7584,
+1948,Oklahoma,375,,,1707,
+1948,Oregon,69,,,1406,
+1948,Pennsylvania,967,,,10896,
+1948,Rhode Island,14,,,688,
+1948,South Carolina,129,,,699,
+1948,South Dakota,170,,,542,
+1948,Tennessee,287,,,2061,
+1948,Texas,839,,,6637,
+1948,Utah,55,,,599,
+1948,Vermont,69,,,270,
+1948,US Virgin Islands,1,,,,
+1948,Virginia,314,,,1946,
+1948,Washington,119,,,2003,
+1948,West Virginia,177,,,1021,
+1948,Wisconsin,542,,,3123,
+1948,Wyoming,55,,,272,
+1949,Alabama,224,,,1297,
+1949,Alaska,5,,,,
+1949,Arizona,9,,,440,
+1949,Arkansas,221,,,852,
+1949,California,195,,,14133,
+1949,Colorado,140,,,1194,
+1949,Connecticut,95,,,1560,
+1949,Delaware,37,,,526,
+1949,District of Columbia,19,,,1116,
+1949,Florida,189,,,1859,
+1949,Georgia,328,,,1742,
+1949,Hawaii,1,,,,
+1949,Idaho,42,,,443,
+1949,Illinois,874,,,13221,
+1949,Indiana,477,,,3248,
+1949,Iowa,604,,,2288,
+1949,Kansas,461,,,1547,
+1949,Kentucky,362,,,1643,
+1949,Louisiana,161,,,1842,
+1949,Maine,54,,,442,
+1949,Maryland,162,,,1617,
+1949,Massachusetts,175,,,4446,
+1949,Michigan,418,,,5437,
+1949,Minnesota,660,,,3002,
+1949,Mississippi,198,,,807,
+1949,Missouri,571,,,4471,
+1949,Montana,111,,,614,
+1949,Nebraska,361,,,1305,
+1949,Nevada,8,,,177,
+1949,New Hampshire,57,,,229,
+1949,New Jersey,328,,,4888,
+1949,New Mexico,51,,,342,
+1949,New York,633,,,33871,
+1949,North Carolina,226,,,1889,
+1949,North Dakota,145,,,496,
+1949,Ohio,649,,,7752,
+1949,Oklahoma,375,,,1766,
+1949,Oregon,68,,,1357,
+1949,Pennsylvania,960,,,11125,
+1949,Rhode Island,13,,,688,
+1949,South Carolina,134,,,689,
+1949,South Dakota,169,,,527,
+1949,Tennessee,288,,,2077,
+1949,Texas,850,,,7010,
+1949,Utah,55,,,602,
+1949,Vermont,69,,,273,
+1949,US Virgin Islands,1,,,,
+1949,Virginia,312,,,2022,
+1949,Washington,119,,,2000,
+1949,West Virginia,176,,,976,
+1949,Wisconsin,543,,,3143,
+1949,Wyoming,53,,,272,
+1950,Alabama,225,,,1375,
+1950,Alaska,5,,,,
+1950,Arizona,10,,,498,
+1950,Arkansas,222,,,905,
+1950,California,191,,,15129,
+1950,Colorado,144,,,1292,
+1950,Connecticut,92,,,1768,
+1950,Delaware,37,,,589,
+1950,District of Columbia,19,,,1246,
+1950,Florida,195,,,2139,
+1950,Georgia,331,,,1907,
+1950,Hawaii,1,,,,
+1950,Idaho,42,,,460,
+1950,Illinois,876,,,13879,
+1950,Indiana,475,,,3477,
+1950,Iowa,606,,,2433,
+1950,Kansas,466,,,1633,
+1950,Kentucky,362,,,1727,
+1950,Louisiana,164,,,1949,
+1950,Maine,53,,,453,
+1950,Maryland,162,,,1704,
+1950,Massachusetts,174,,,4715,
+1950,Michigan,414,,,6035,
+1950,Minnesota,661,,,3140,
+1950,Mississippi,197,,,865,
+1950,Missouri,576,,,4872,
+1950,Montana,110,,,611,
+1950,Nebraska,367,,,1422,
+1950,Nevada,8,,,191,
+1950,New Hampshire,58,,,251,
+1950,New Jersey,320,,,5218,
+1950,New Mexico,51,,,383,
+1950,New York,622,,,36164,
+1950,North Carolina,224,,,2031,
+1950,North Dakota,145,,,492,
+1950,Ohio,650,,,8391,
+1950,Oklahoma,375,,,1861,
+1950,Oregon,68,,,1510,
+1950,Pennsylvania,954,,,11947,
+1950,Puerto Rico,7,,,172,
+1950,Rhode Island,12,,,736,
+1950,South Carolina,131,,,711,
+1950,South Dakota,169,,,537,
+1950,Tennessee,289,,,2205,
+1950,Texas,861,,,7862,
+1950,Utah,55,,,632,
+1950,Vermont,69,,,285,
+1950,US Virgin Islands,1,,,68,
+1950,Virginia,313,,,2189,
+1950,Washington,115,,,2118,
+1950,West Virginia,176,,,1027,
+1950,Wisconsin,543,,,3304,
+1950,Wyoming,53,,,289,
+1951,Alabama,226,,,1488,
+1951,Alaska,6,,,,
+1951,Arizona,12,,,568,
+1951,Arkansas,224,,,943,
+1951,California,190,,,16310,
+1951,Colorado,147,,,1398,
+1951,Connecticut,94,,,1938,
+1951,Delaware,35,,,590,
+1951,District of Columbia,19,,,1348,
+1951,Florida,204,,,2357,
+1951,Georgia,337,,,2132,
+1951,Hawaii,2,,,,
+1951,Idaho,41,,,495,
+1951,Illinois,882,,,14651,
+1951,Indiana,471,,,3709,
+1951,Iowa,606,,,2478,
+1951,Kansas,468,,,1792,
+1951,Kentucky,361,,,1916,
+1951,Louisiana,165,,,2150,
+1951,Maine,54,,,490,
+1951,Maryland,158,,,1843,
+1951,Massachusetts,173,,,4962,
+1951,Michigan,414,,,6249,
+1951,Minnesota,663,,,3244,
+1951,Mississippi,198,,,931,
+1951,Missouri,575,,,5167,
+1951,Montana,110,,,647,
+1951,Nebraska,367,,,1506,
+1951,Nevada,8,,,216,
+1951,New Hampshire,58,,,268,
+1951,New Jersey,314,,,5472,
+1951,New Mexico,51,,,427,
+1951,New York,610,,,38015,
+1951,North Carolina,224,,,2263,
+1951,North Dakota,145,,,520,
+1951,Ohio,649,,,8951,
+1951,Oklahoma,374,,,2018,
+1951,Oregon,68,,,1594,
+1951,Pennsylvania,944,,,12478,
+1951,Puerto Rico,7,,,198,
+1951,Rhode Island,11,,,841,
+1951,South Carolina,134,,,840,
+1951,South Dakota,169,,,567,
+1951,Tennessee,291,,,2361,
+1951,Texas,870,,,8491,
+1951,Utah,54,,,699,
+1951,Vermont,68,,,304,
+1951,US Virgin Islands,1,,,100,
+1951,Virginia,315,,,2396,
+1951,Washington,114,,,2220,
+1951,West Virginia,177,,,1104,
+1951,Wisconsin,545,,,3485,
+1951,Wyoming,52,,,325,
+1952,Alabama,229,,,1569,
+1952,Alaska,7,,,,
+1952,Arizona,13,,,651,
+1952,Arkansas,224,,,995,
+1952,California,189,,,17698,
+1952,Colorado,148,,,1503,
+1952,Connecticut,95,,,2037,
+1952,Delaware,34,,,559,
+1952,District of Columbia,19,,,1367,
+1952,Florida,209,,,2633,
+1952,Georgia,341,,,2234,
+1952,Hawaii,2,,,,
+1952,Idaho,39,,,534,
+1952,Illinois,883,,,15461,
+1952,Indiana,471,,,3956,
+1952,Iowa,609,,,2585,
+1952,Kansas,474,,,1905,
+1952,Kentucky,362,,,1989,
+1952,Louisiana,166,,,2239,
+1952,Maine,55,,,527,
+1952,Maryland,154,,,1950,
+1952,Massachusetts,173,,,5006,
+1952,Michigan,412,,,6874,
+1952,Minnesota,664,,,3467,
+1952,Mississippi,199,,,967,
+1952,Missouri,576,,,5382,
+1952,Montana,109,,,690,
+1952,Nebraska,369,,,1588,
+1952,Nevada,8,,,240,
+1952,New Hampshire,58,,,275,
+1952,New Jersey,308,,,5682,
+1952,New Mexico,51,,,470,
+1952,New York,595,,,39054,
+1952,North Carolina,225,,,2379,
+1952,North Dakota,146,,,530,
+1952,Ohio,644,,,9462,
+1952,Oklahoma,376,,,2154,
+1952,Oregon,66,,,1731,
+1952,Pennsylvania,923,,,12851,
+1952,Puerto Rico,7,,,291,
+1952,Rhode Island,10,,,856,
+1952,South Carolina,134,,,891,
+1952,South Dakota,170,,,593,
+1952,Tennessee,290,,,2479,
+1952,Texas,877,,,9098,
+1952,Utah,55,,,745,
+1952,Vermont,66,,,313,
+1952,US Virgin Islands,1,,,136,
+1952,Virginia,315,,,2578,
+1952,Washington,114,,,2339,
+1952,West Virginia,178,,,1124,
+1952,Wisconsin,545,,,3711,
+1952,Wyoming,52,,,334,
+1953,Alabama,231,,,1617,
+1953,Alaska,8,,,,
+1953,Arizona,13,,,682,
+1953,Arkansas,224,,,1018,
+1953,California,197,,,18191,
+1953,Colorado,152,,,1535,
+1953,Connecticut,94,,,2099,
+1953,Delaware,34,,,586,
+1953,District of Columbia,19,,,1365,
+1953,Florida,213,,,2822,
+1953,Georgia,345,,,2281,
+1953,Hawaii,2,,,,
+1953,Idaho,38,,,543,
+1953,Illinois,889,,,15829,
+1953,Indiana,469,,,4175,
+1953,Iowa,612,,,2755,
+1953,Kansas,477,,,1935,
+1953,Kentucky,360,,,2004,
+1953,Louisiana,170,,,2388,
+1953,Maine,55,,,530,
+1953,Maryland,153,,,1961,
+1953,Massachusetts,173,,,4973,
+1953,Michigan,419,,,7329,
+1953,Minnesota,665,,,3593,
+1953,Mississippi,197,,,1014,
+1953,Missouri,580,,,5503,
+1953,Montana,109,,,701,
+1953,Nebraska,373,,,1626,
+1953,Nevada,8,,,263,
+1953,New Hampshire,62,,,294,
+1953,New Jersey,307,,,5848,
+1953,New Mexico,51,,,491,
+1953,New York,572,,,38997,
+1953,North Carolina,225,,,2406,
+1953,North Dakota,148,,,529,
+1953,Ohio,638,,,9884,
+1953,Oklahoma,376,,,2215,
+1953,Oregon,65,,,1754,
+1953,Pennsylvania,888,,,13050,
+1953,Puerto Rico,8,,,274,
+1953,Rhode Island,9,,,842,
+1953,South Carolina,136,,,900,
+1953,South Dakota,169,,,606,
+1953,Tennessee,291,,,2621,
+1953,Texas,882,,,9536,
+1953,Utah,54,,,777,
+1953,Vermont,66,,,316,
+1953,US Virgin Islands,2,,,151,
+1953,Virginia,316,,,2608,
+1953,Washington,109,,,2359,
+1953,West Virginia,178,,,1157,
+1953,Wisconsin,548,,,3791,
+1953,Wyoming,53,,,341,
+1954,Alabama,234,,,1692,
+1954,Alaska,9,,,,
+1954,Arizona,12,,,749,
+1954,Arkansas,225,,,1066,
+1954,California,162,,,19547,
+1954,Colorado,152,,,1666,
+1954,Connecticut,92,,,2168,
+1954,Delaware,33,,,618,
+1954,District of Columbia,17,,,1441,
+1954,Florida,221,,,3159,
+1954,Georgia,347,,,2392,
+1954,Hawaii,3,,,,
+1954,Idaho,38,,,569,
+1954,Illinois,902,,,16296,
+1954,Indiana,466,,,4307,
+1954,Iowa,615,,,2835,
+1954,Kansas,487,,,2057,
+1954,Kentucky,354,,,2119,
+1954,Louisiana,171,,,2573,
+1954,Maine,54,,,547,
+1954,Maryland,151,,,2057,
+1954,Massachusetts,171,,,5150,
+1954,Michigan,419,,,7748,
+1954,Minnesota,667,,,3751,
+1954,Mississippi,194,,,1033,
+1954,Missouri,581,,,5686,
+1954,Montana,110,,,727,
+1954,Nebraska,375,,,1636,
+1954,Nevada,8,,,299,
+1954,New Hampshire,63,,,303,
+1954,New Jersey,304,,,6047,
+1954,New Mexico,52,,,519,
+1954,New York,549,,,41183,
+1954,North Carolina,223,,,2523,
+1954,North Dakota,149,,,542,
+1954,Ohio,629,,,10061,
+1954,Oklahoma,376,,,2317,
+1954,Oregon,45,,,1883,
+1954,Pennsylvania,843,,,13531,
+1954,Puerto Rico,7,,,297,
+1954,Rhode Island,8,,,855,
+1954,South Carolina,139,,,904,
+1954,South Dakota,170,,,637,
+1954,Tennessee,290,,,2768,
+1954,Texas,886,,,10249,
+1954,Utah,54,,,845,
+1954,Vermont,64,,,325,
+1954,US Virgin Islands,2,,,168,
+1954,Virginia,316,,,2798,
+1954,Washington,104,,,2499,
+1954,West Virginia,179,,,1160,
+1954,Wisconsin,548,,,3926,
+1954,Wyoming,53,,,357,
+1955,Alabama,237,,,1828,
+1955,Alaska,10,,,,
+1955,Arizona,10,,,818,
+1955,Arkansas,228,,,1132,
+1955,California,140,,,20753,
+1955,Colorado,154,,,1726,
+1955,Connecticut,87,,,2343,
+1955,Delaware,29,,,674,
+1955,District of Columbia,17,,,1493,
+1955,Florida,233,,,3535,
+1955,Georgia,349,,,2540,
+1955,Hawaii,3,,,,
+1955,Idaho,36,,,578,
+1955,Illinois,913,,,16749,
+1955,Indiana,466,,,4465,
+1955,Iowa,619,,,2826,
+1955,Kansas,502,,,2063,
+1955,Kentucky,353,,,2173,
+1955,Louisiana,174,,,2767,
+1955,Maine,52,,,580,
+1955,Maryland,151,,,2132,
+1955,Massachusetts,170,,,5402,
+1955,Michigan,412,,,8394,
+1955,Minnesota,669,,,3773,
+1955,Mississippi,194,,,1089,
+1955,Missouri,585,,,5837,
+1955,Montana,113,,,747,
+1955,Nebraska,379,,,1603,
+1955,Nevada,6,,,313,
+1955,New Hampshire,63,,,330,
+1955,New Jersey,294,,,6325,
+1955,New Mexico,51,,,559,
+1955,New York,499,,,42634,
+1955,North Carolina,219,,,2661,
+1955,North Dakota,149,,,537,
+1955,Ohio,620,,,10610,
+1955,Oklahoma,377,,,2433,
+1955,Oregon,47,,,1979,
+1955,Pennsylvania,804,,,13918,
+1955,Puerto Rico,7,,,350,
+1955,Rhode Island,8,,,900,
+1955,South Carolina,139,,,921,
+1955,South Dakota,171,,,638,
+1955,Tennessee,292,,,2856,
+1955,Texas,899,,,10697,
+1955,Utah,51,,,881,
+1955,Vermont,61,,,342,
+1955,US Virgin Islands,2,,,193,
+1955,Virginia,316,,,2904,
+1955,Washington,100,,,2598,
+1955,West Virginia,177,,,1200,
+1955,Wisconsin,547,,,3987,
+1955,Wyoming,53,,,359,
+1956,Alabama,237,,,1884,
+1956,Alaska,12,,,,
+1956,Arizona,9,,,923,
+1956,Arkansas,231,,,1152,
+1956,California,132,,,21548,
+1956,Colorado,156,,,1777,
+1956,Connecticut,85,,,2452,
+1956,Delaware,27,,,689,
+1956,District of Columbia,17,,,1536,
+1956,Florida,256,,,3961,
+1956,Georgia,352,,,2659,
+1956,Hawaii,3,,,,
+1956,Idaho,33,,,593,
+1956,Illinois,922,,,17191,
+1956,Indiana,463,,,4622,
+1956,Iowa,622,,,2884,
+1956,Kansas,548,,,2198,
+1956,Kentucky,352,,,2271,
+1956,Louisiana,179,,,2991,
+1956,Maine,51,,,596,
+1956,Maryland,149,,,2247,
+1956,Massachusetts,167,,,5449,
+1956,Michigan,401,,,8544,
+1956,Minnesota,672,,,3946,
+1956,Mississippi,193,,,1120,
+1956,Missouri,588,,,6052,
+1956,Montana,113,,,778,
+1956,Nebraska,382,,,1604,
+1956,Nevada,6,,,332,
+1956,New Hampshire,62,,,345,
+1956,New Jersey,273,,,6636,
+1956,New Mexico,52,,,610,
+1956,New York,472,,,43225,
+1956,North Carolina,213,,,2727,
+1956,North Dakota,149,,,577,
+1956,Ohio,615,,,11023,
+1956,Oklahoma,378,,,2511,
+1956,Oregon,49,,,1982,
+1956,Pennsylvania,778,,,14411,
+1956,Puerto Rico,7,,,397,
+1956,Rhode Island,8,,,888,
+1956,South Carolina,139,,,938,
+1956,South Dakota,171,,,640,
+1956,Tennessee,290,,,2975,
+1956,Texas,917,,,11198,
+1956,Utah,47,,,910,
+1956,Vermont,60,,,359,
+1956,US Virgin Islands,2,,,241,
+1956,Virginia,312,,,3078,
+1956,Washington,90,,,2673,
+1956,West Virginia,178,,,1263,
+1956,Wisconsin,545,,,4164,
+1956,Wyoming,53,,,373,
+1957,Alabama,239,,,1949,
+1957,Alaska,13,,,,
+1957,Arizona,6,,,985,
+1957,Arkansas,232,,,1164,
+1957,California,122,,,22757,
+1957,Colorado,157,,,1845,
+1957,Connecticut,77,,,2444,
+1957,Delaware,26,,,703,
+1957,District of Columbia,16,,,1532,
+1957,Florida,265,,,4394,
+1957,Georgia,353,,,2751,
+1957,Hawaii,3,,,,
+1957,Idaho,28,,,614,
+1957,Illinois,933,,,17341,
+1957,Indiana,457,,,4660,
+1957,Iowa,624,,,3030,
+1957,Kansas,552,,,2236,
+1957,Kentucky,351,,,2339,
+1957,Louisiana,181,,,3002,
+1957,Maine,51,,,615,
+1957,Maryland,147,,,2267,
+1957,Massachusetts,166,,,5506,
+1957,Michigan,393,,,8608,
+1957,Minnesota,673,,,4093,
+1957,Mississippi,192,,,1165,
+1957,Missouri,589,,,6080,
+1957,Montana,114,,,809,
+1957,Nebraska,382,,,1570,
+1957,Nevada,6,,,357,
+1957,New Hampshire,63,,,359,
+1957,New Jersey,268,,,6835,
+1957,New Mexico,52,,,637,
+1957,New York,449,,,44414,
+1957,North Carolina,209,,,2710,
+1957,North Dakota,150,,,629,
+1957,Ohio,610,,,11217,
+1957,Oklahoma,379,,,2591,
+1957,Oregon,53,,,1945,
+1957,Pennsylvania,758,,,14615,
+1957,Puerto Rico,7,,,436,
+1957,Rhode Island,8,,,882,
+1957,South Carolina,137,,,959,
+1957,South Dakota,172,,,684,
+1957,Tennessee,291,,,3054,
+1957,Texas,931,,,11309,
+1957,Utah,44,,,914,
+1957,Vermont,58,,,369,
+1957,US Virgin Islands,2,,,254,
+1957,Virginia,312,,,3195,
+1957,Washington,86,,,2689,
+1957,West Virginia,179,,,1318,
+1957,Wisconsin,546,,,4307,
+1957,Wyoming,53,,,394,
+1958,Alabama,239,,,2137,
+1958,Alaska,13,,,,
+1958,Arizona,7,,,1125,
+1958,Arkansas,232,,,1271,
+1958,California,119,,,24859,
+1958,Colorado,157,,,2027,
+1958,Connecticut,70,,,2513,
+1958,Delaware,26,,,720,
+1958,District of Columbia,13,,,1630,
+1958,Florida,275,,,4869,
+1958,Georgia,356,,,2985,
+1958,Hawaii,3,,,,
+1958,Idaho,28,,,686,
+1958,Illinois,940,,,18342,
+1958,Indiana,452,,,4900,
+1958,Iowa,628,,,3352,
+1958,Kansas,557,,,2434,
+1958,Kentucky,349,,,2451,
+1958,Louisiana,185,,,3049,
+1958,Maine,49,,,657,
+1958,Maryland,141,,,2380,
+1958,Massachusetts,165,,,5804,
+1958,Michigan,391,,,8940,
+1958,Minnesota,676,,,4432,
+1958,Mississippi,191,,,1327,
+1958,Missouri,595,,,6475,
+1958,Montana,114,,,874,
+1958,Nebraska,384,,,1785,
+1958,Nevada,6,,,402,
+1958,New Hampshire,66,,,392,
+1958,New Jersey,259,,,7236,
+1958,New Mexico,53,,,714,
+1958,New York,422,,,47681,
+1958,North Carolina,202,,,2993,
+1958,North Dakota,152,,,699,
+1958,Ohio,605,,,11581,
+1958,Oklahoma,380,,,2794,
+1958,Oregon,53,,,2140,
+1958,Pennsylvania,730,,,15255,
+1958,Puerto Rico,7,,,487,
+1958,Rhode Island,7,,,915,
+1958,South Carolina,137,,,1038,
+1958,South Dakota,172,,,788,
+1958,Tennessee,291,,,3328,
+1958,Texas,946,,,12534,
+1958,Utah,44,,,988,
+1958,Vermont,57,,,421,
+1958,US Virgin Islands,2,,,285,
+1958,Virginia,312,,,3420,
+1958,Washington,87,,,2868,
+1958,West Virginia,180,,,1355,
+1958,Wisconsin,547,,,4705,
+1958,Wyoming,52,,,433,
+1959,Alabama,237,,,2222,
+1959,Alaska,13,,,171,
+1959,Arizona,8,,,1271,
+1959,Arkansas,231,,,1364,
+1959,California,110,,,26061,
+1959,Colorado,160,,,2073,
+1959,Connecticut,63,,,2558,
+1959,Delaware,19,,,748,
+1959,District of Columbia,12,,,1607,
+1959,Florida,288,,,5193,
+1959,Georgia,357,,,3135,
+1959,Hawaii,6,,,705,
+1959,Idaho,32,,,695,
+1959,Illinois,949,,,18462,
+1959,Indiana,443,,,5026,
+1959,Iowa,632,,,3283,
+1959,Kansas,585,,,2503,
+1959,Kentucky,348,,,2521,
+1959,Louisiana,186,,,3198,
+1959,Maine,48,,,675,
+1959,Maryland,139,,,2406,
+1959,Massachusetts,163,,,5877,
+1959,Michigan,381,,,9197,
+1959,Minnesota,677,,,4464,
+1959,Mississippi,191,,,1436,
+1959,Missouri,607,,,6548,
+1959,Montana,115,,,874,
+1959,Nebraska,388,,,1750,
+1959,Nevada,7,,,445,
+1959,New Hampshire,71,,,443,
+1959,New Jersey,255,,,7606,
+1959,New Mexico,52,,,750,
+1959,New York,403,,,47285,
+1959,North Carolina,191,,,3090,
+1959,North Dakota,153,,,708,
+1959,Ohio,587,,,12145,
+1959,Oklahoma,382,,,2847,
+1959,Oregon,51,,,2193,
+1959,Pennsylvania,710,,,15460,
+1959,Puerto Rico,7,,,556,
+1959,Rhode Island,8,,,951,
+1959,South Carolina,138,,,1108,
+1959,South Dakota,173,,,790,
+1959,Tennessee,290,,,3523,
+1959,Texas,967,,,12808,
+1959,Utah,46,,,1031,
+1959,Vermont,56,,,435,
+1959,US Virgin Islands,1,,,57,
+1959,Virginia,309,,,3526,
+1959,Washington,85,,,2963,
+1959,West Virginia,181,,,1402,
+1959,Wisconsin,550,,,4832,
+1959,Wyoming,53,,,442,
+1960,Alabama,238,,,2350,
+1960,Alaska,9,,,205,
+1960,Arizona,9,,,1404,
+1960,Arkansas,232,,,1416,
+1960,California,112,,,26888,
+1960,Colorado,162,,,2199,
+1960,Connecticut,61,,,2664,
+1960,Delaware,19,,,820,
+1960,District of Columbia,12,,,1679,
+1960,Florida,304,,,5352,
+1960,Georgia,363,,,3280,
+1960,Hawaii,7,,,785,
+1960,Idaho,32,,,708,
+1960,Illinois,960,,,19302,
+1960,Indiana,437,,,5253,
+1960,Iowa,635,,,3385,
+1960,Kansas,583,,,2658,
+1960,Kentucky,345,,,2545,
+1960,Louisiana,189,,,3254,
+1960,Maine,42,,,710,
+1960,Maryland,132,,,2584,
+1960,Massachusetts,166,,,6227,
+1960,Michigan,378,,,9716,
+1960,Minnesota,679,,,4621,
+1960,Mississippi,191,,,1472,
+1960,Missouri,610,,,6785,
+1960,Montana,119,,,906,
+1960,Nebraska,392,,,1834,
+1960,Nevada,7,,,482,
+1960,New Hampshire,70,,,462,
+1960,New Jersey,250,,,7977,
+1960,New Mexico,55,,,776,
+1960,New York,390,,,51741,
+1960,North Carolina,182,,,3299,
+1960,North Dakota,153,,,715,
+1960,Ohio,584,,,12525,
+1960,Oklahoma,386,,,2998,
+1960,Oregon,49,,,2226,
+1960,Pennsylvania,691,,,16180,
+1960,Puerto Rico,7,,,611,
+1960,Rhode Island,8,,,988,
+1960,South Carolina,139,,,1148,
+1960,South Dakota,174,,,822,
+1960,Tennessee,291,,,3656,
+1960,Texas,990,,,13502,
+1960,Utah,46,,,1097,
+1960,Vermont,55,,,450,
+1960,US Virgin Islands,1,,,64,
+1960,Virginia,305,,,3643,
+1960,Washington,85,,,3007,
+1960,West Virginia,181,,,1438,
+1960,Wisconsin,554,,,5051,
+1960,Wyoming,55,,,462,
+1961,Alabama,238,,,2440,
+1961,Alaska,10,,,208,
+1961,Arizona,11,,,1599,
+1961,Arkansas,233,,,1556,
+1961,California,117,,,29845,
+1961,Colorado,164,,,2509,
+1961,Connecticut,58,,,2854,
+1961,Delaware,19,,,840,
+1961,District of Columbia,11,,,1803,
+1961,Florida,318,,,5771,
+1961,Georgia,362,,,3479,
+1961,Hawaii,7,,,850,
+1961,Idaho,32,,,746,
+1961,Illinois,970,,,21023,
+1961,Indiana,437,,,5589,
+1961,Iowa,649,,,3645,
+1961,Kansas,587,,,2871,
+1961,Kentucky,342,,,2884,
+1961,Louisiana,191,,,3458,
+1961,Maine,43,,,756,
+1961,Maryland,131,,,2782,
+1961,Massachusetts,163,,,6649,
+1961,Michigan,371,,,10259,
+1961,Minnesota,680,,,4960,
+1961,Mississippi,191,,,1565,
+1961,Missouri,612,,,7186,
+1961,Montana,122,,,945,
+1961,Nebraska,394,,,1955,
+1961,Nevada,7,,,540,
+1961,New Hampshire,71,,,499,
+1961,New Jersey,244,,,8573,
+1961,New Mexico,57,,,837,
+1961,New York,374,,,56684,
+1961,North Carolina,170,,,3606,
+1961,North Dakota,153,,,740,
+1961,Ohio,575,,,13232,
+1961,Oklahoma,385,,,3225,
+1961,Oregon,47,,,2384,
+1961,Pennsylvania,666,,,17076,
+1961,Puerto Rico,7,,,727,
+1961,Rhode Island,8,,,1050,
+1961,South Carolina,138,,,1245,
+1961,South Dakota,174,,,884,
+1961,Tennessee,290,,,3971,
+1961,Texas,1001,,,14746,
+1961,Utah,46,,,1158,
+1961,Vermont,52,,,473,
+1961,US Virgin Islands,1,,,69,
+1961,Virginia,302,,,3955,
+1961,Washington,88,,,3241,
+1961,West Virginia,180,,,1513,
+1961,Wisconsin,561,,,5420,
+1961,Wyoming,55,,,499,
+1962,Alabama,239,,,2659,
+1962,Alaska,9,,,264,
+1962,Arizona,10,,,1751,
+1962,Arkansas,237,,,1705,
+1962,California,123,,,32344,
+1962,Colorado,173,,,2591,
+1962,Connecticut,58,,,3065,
+1962,Delaware,19,,,918,
+1962,District of Columbia,12,,,1952,
+1962,Florida,340,,,6143,
+1962,Georgia,364,,,3717,
+1962,Hawaii,7,,,887,
+1962,Idaho,31,,,788,
+1962,Illinois,993,,,22501,
+1962,Indiana,434,,,5808,
+1962,Iowa,652,,,3891,
+1962,Kansas,590,,,3068,
+1962,Kentucky,342,,,3046,
+1962,Louisiana,195,,,3624,
+1962,Maine,41,,,794,
+1962,Maryland,120,,,2960,
+1962,Massachusetts,158,,,6906,
+1962,Michigan,369,,,11490,
+1962,Minnesota,686,,,5338,
+1962,Mississippi,190,,,1694,
+1962,Missouri,614,,,7595,
+1962,Montana,122,,,1018,
+1962,Nebraska,396,,,2100,
+1962,Nevada,7,,,627,
+1962,New Hampshire,71,,,533,
+1962,New Jersey,239,,,9205,
+1962,New Mexico,60,,,879,
+1962,New York,355,,,59749,
+1962,North Carolina,161,,,3843,
+1962,North Dakota,153,,,842,
+1962,Ohio,563,,,14187,
+1962,Oklahoma,390,,,3348,
+1962,Oregon,47,,,2562,
+1962,Pennsylvania,628,,,18109,
+1962,Puerto Rico,7,,,833,
+1962,Rhode Island,8,,,1089,
+1962,South Carolina,138,,,1331,
+1962,South Dakota,171,,,962,
+1962,Tennessee,289,,,4253,
+1962,Texas,1030,,,15705,
+1962,Utah,45,,,1253,
+1962,Vermont,50,,,508,
+1962,US Virgin Islands,1,,,81,
+1962,Virginia,292,,,4256,
+1962,Washington,91,,,3475,
+1962,West Virginia,181,,,1582,
+1962,Wisconsin,567,,,5636,
+1962,Wyoming,56,,,518,
+1963,Alabama,242,,,2854,
+1963,Alaska,9,,,266,
+1963,Arizona,12,,,1929,
+1963,Arkansas,238,,,1872,
+1963,California,149,,,34860,
+1963,Colorado,194,,,2785,
+1963,Connecticut,58,,,3229,
+1963,Delaware,20,,,915,
+1963,District of Columbia,14,,,2134,
+1963,Florida,382,,,6706,
+1963,Georgia,370,,,4050,
+1963,Hawaii,7,,,898,
+1963,Idaho,27,,,831,
+1963,Illinois,1003,,,23642,
+1963,Indiana,432,,,6006,
+1963,Iowa,657,,,4073,
+1963,Kansas,591,,,3213,
+1963,Kentucky,341,,,3141,
+1963,Louisiana,198,,,3834,
+1963,Maine,40,,,808,
+1963,Maryland,117,,,3223,
+1963,Massachusetts,157,,,6957,
+1963,Michigan,365,,,12358,
+1963,Minnesota,699,,,5600,
+1963,Mississippi,192,,,1854,
+1963,Missouri,624,,,7980,
+1963,Montana,124,,,1082,
+1963,Nebraska,418,,,2257,
+1963,Nevada,7,,,681,
+1963,New Hampshire,73,,,566,
+1963,New Jersey,232,,,9539,
+1963,New Mexico,61,,,980,
+1963,New York,336,,,61348,
+1963,North Carolina,155,,,4028,
+1963,North Dakota,155,,,904,
+1963,Ohio,551,,,14690,
+1963,Oklahoma,400,,,3519,
+1963,Oregon,49,,,2716,
+1963,Pennsylvania,611,,,19244,
+1963,Puerto Rico,7,,,986,
+1963,Rhode Island,8,,,1151,
+1963,South Carolina,134,,,1388,
+1963,South Dakota,172,,,1021,
+1963,Tennessee,289,,,4644,
+1963,Texas,1083,,,16688,
+1963,Utah,50,,,1319,
+1963,Vermont,48,,,535,
+1963,US Virgin Islands,1,,,99,
+1963,Virginia,280,,,4567,
+1963,Washington,92,,,3578,
+1963,West Virginia,181,,,1687,
+1963,Wisconsin,573,,,5996,
+1963,Wyoming,63,,,560,
+1964,Alabama,252,,,3156,
+1964,Alaska,10,,,329,
+1964,Arizona,15,,,2194,
+1964,Arkansas,241,,,2057,
+1964,California,194,,,37730,
+1964,Colorado,207,,,2991,
+1964,Connecticut,61,,,3546,
+1964,Delaware,20,,,986,
+1964,District of Columbia,15,,,2310,
+1964,Florida,421,,,7562,
+1964,Georgia,381,,,4542,
+1964,Hawaii,7,,,1023,
+1964,Idaho,24,,,906,
+1964,Illinois,1024,,,26229,
+1964,Indiana,426,,,6914,
+1964,Iowa,659,,,4493,
+1964,Kansas,593,,,3493,
+1964,Kentucky,342,,,3525,
+1964,Louisiana,208,,,4331,
+1964,Maine,40,,,872,
+1964,Maryland,120,,,3568,
+1964,Massachusetts,154,,,7631,
+1964,Michigan,359,,,13915,
+1964,Minnesota,714,,,6189,
+1964,Mississippi,194,,,2052,
+1964,Missouri,632,,,8874,
+1964,Montana,128,,,1142,
+1964,Nebraska,427,,,2436,
+1964,Nevada,8,,,725,
+1964,New Hampshire,70,,,599,
+1964,New Jersey,233,,,10502,
+1964,New Mexico,63,,,1004,
+1964,New York,326,,,69088,
+1964,North Carolina,151,,,4601,
+1964,North Dakota,159,,,965,
+1964,Ohio,546,,,15968,
+1964,Oklahoma,416,,,3897,
+1964,Oregon,49,,,2958,
+1964,Pennsylvania,581,,,21015,
+1964,Puerto Rico,7,,,1184,
+1964,Rhode Island,8,,,1269,
+1964,South Carolina,129,,,1504,
+1964,South Dakota,172,,,1083,
+1964,Tennessee,290,,,5211,
+1964,Texas,1115,,,18499,
+1964,Utah,54,,,1409,
+1964,Vermont,48,,,571,
+1964,US Virgin Islands,1,,,98,
+1964,Virginia,277,,,5114,
+1964,Washington,96,,,3876,
+1964,West Virginia,183,,,1849,
+1964,Wisconsin,575,,,6545,
+1964,Wyoming,68,,,598,
+1965,Alabama,263,,,3586,
+1965,Alaska,10,,,362,
+1965,Arizona,17,,,2338,
+1965,Arkansas,242,,,2240,
+1965,California,193,,,39847,
+1965,Colorado,210,,,3189,
+1965,Connecticut,64,,,3835,
+1965,Delaware,20,,,1100,
+1965,District of Columbia,15,,,2520,
+1965,Florida,439,,,8526,
+1965,Georgia,387,,,5218,
+1965,Hawaii,7,,,1137,
+1965,Idaho,25,,,984,
+1965,Illinois,1044,,,28466,
+1965,Indiana,418,,,7765,
+1965,Iowa,659,,,4927,
+1965,Kansas,596,,,3740,
+1965,Kentucky,340,,,3796,
+1965,Louisiana,213,,,4772,
+1965,Maine,39,,,929,
+1965,Maryland,121,,,3868,
+1965,Massachusetts,156,,,8372,
+1965,Michigan,352,,,15457,
+1965,Minnesota,717,,,6742,
+1965,Mississippi,196,,,2264,
+1965,Missouri,644,,,9393,
+1965,Montana,129,,,1232,
+1965,Nebraska,430,,,2564,
+1965,Nevada,9,,,777,
+1965,New Hampshire,71,,,658,
+1965,New Jersey,230,,,11204,
+1965,New Mexico,64,,,1047,
+1965,New York,316,,,75973,
+1965,North Carolina,145,,,5041,
+1965,North Dakota,163,,,1044,
+1965,Ohio,540,,,17506,
+1965,Oklahoma,420,,,4265,
+1965,Oregon,48,,,3251,
+1965,Pennsylvania,561,,,22640,
+1965,Puerto Rico,7,,,1220,
+1965,Rhode Island,9,,,1398,
+1965,South Carolina,125,,,1658,
+1965,South Dakota,169,,,1163,
+1965,Tennessee,294,,,5623,
+1965,Texas,1130,,,19903,
+1965,Utah,56,,,1561,
+1965,Vermont,47,,,629,
+1965,US Virgin Islands,1,,,98,
+1965,Virginia,262,,,5635,
+1965,Washington,99,,,4218,
+1965,West Virginia,186,,,2026,
+1965,Wisconsin,577,,,7011,
+1965,Wyoming,69,,,617,
+1966,Alabama,267,,,3936,
+1966,Alaska,10,,,373,
+1966,Arizona,17,,,2516,
+1966,Arkansas,243,,,2429,
+1966,California,187,,,42649,
+1966,Colorado,215,,,3360,
+1966,Connecticut,63,,,4174,
+1966,Delaware,20,,,1092,
+1966,District of Columbia,14,,,2601,
+1966,Florida,443,,,9247,
+1966,Georgia,394,,,5746,
+1966,Hawaii,7,,,1175,
+1966,Idaho,25,,,1038,
+1966,Illinois,1053,,,30117,
+1966,Indiana,415,,,8427,
+1966,Iowa,661,,,5201,
+1966,Kansas,599,,,4054,
+1966,Kentucky,342,,,4050,
+1966,Louisiana,219,,,5328,
+1966,Maine,41,,,1035,
+1966,Maryland,121,,,4150,
+1966,Massachusetts,157,,,9030,
+1966,Michigan,345,,,16977,
+1966,Minnesota,719,,,7155,
+1966,Mississippi,190,,,2465,
+1966,Missouri,652,,,10054,
+1966,Montana,131,,,1312,
+1966,Nebraska,433,,,2760,
+1966,Nevada,9,,,813,
+1966,New Hampshire,72,,,733,
+1966,New Jersey,229,,,11891,
+1966,New Mexico,64,,,1107,
+1966,New York,311,,,81634,
+1966,North Carolina,136,,,5600,
+1966,North Dakota,164,,,1124,
+1966,Ohio,535,,,18794,
+1966,Oklahoma,419,,,4578,
+1966,Oregon,49,,,3430,
+1966,Pennsylvania,536,,,24251,
+1966,Puerto Rico,8,,,1426,
+1966,Rhode Island,9,,,1435,
+1966,South Carolina,124,,,1797,
+1966,South Dakota,166,,,1231,
+1966,Tennessee,294,,,6031,
+1966,Texas,1137,,,20980,
+1966,Utah,55,,,1636,
+1966,Vermont,47,,,665,
+1966,US Virgin Islands,1,,,99,
+1966,Virginia,251,,,5984,
+1966,Washington,94,,,4671,
+1966,West Virginia,189,,,2189,
+1966,Wisconsin,587,,,7640,
+1966,Wyoming,69,,,658,
+1967,Alabama,266,,,4310,
+1967,Alaska,10,,,412,
+1967,Arizona,17,,,2844,
+1967,Arkansas,245,,,2639,
+1967,California,172,,,46694,
+1967,Colorado,217,,,3806,
+1967,Connecticut,64,,,4814,
+1967,Delaware,19,,,1197,
+1967,District of Columbia,14,,,2869,
+1967,Florida,446,,,10703,
+1967,Georgia,408,,,6451,
+1967,Hawaii,7,,,1307,
+1967,Idaho,26,,,1154,
+1967,Illinois,1062,,,33199,
+1967,Indiana,413,,,9300,
+1967,Iowa,661,,,5758,
+1967,Kansas,600,,,4487,
+1967,Kentucky,340,,,4645,
+1967,Louisiana,225,,,5853,
+1967,Maine,41,,,1121,
+1967,Maryland,121,,,4600,
+1967,Massachusetts,154,,,10466,
+1967,Michigan,339,,,19108,
+1967,Minnesota,719,,,8135,
+1967,Mississippi,188,,,2718,
+1967,Missouri,656,,,11168,
+1967,Montana,132,,,1425,
+1967,Nebraska,433,,,3114,
+1967,Nevada,9,,,957,
+1967,New Hampshire,73,,,818,
+1967,New Jersey,225,,,13245,
+1967,New Mexico,64,,,1218,
+1967,New York,303,,,92923,
+1967,North Carolina,127,,,6368,
+1967,North Dakota,166,,,1232,
+1967,Ohio,529,,,20810,
+1967,Oklahoma,421,,,5086,
+1967,Oregon,47,,,3730,
+1967,Pennsylvania,512,,,26971,
+1967,Puerto Rico,7,,,1700,
+1967,Rhode Island,12,,,1644,
+1967,South Carolina,122,,,1987,
+1967,South Dakota,165,,,1336,
+1967,Tennessee,295,,,6610,
+1967,Texas,1139,,,23315,
+1967,Utah,55,,,1721,
+1967,Vermont,45,,,733,
+1967,US Virgin Islands,1,,,128,
+1967,Virginia,250,,,6845,
+1967,Washington,94,,,5260,
+1967,West Virginia,194,,,2421,
+1967,Wisconsin,595,,,8536,
+1967,Wyoming,69,,,707,
+1968,Alabama,268,,,4763,
+1968,Alaska,10,,,425,
+1968,Arizona,13,,,3231,
+1968,Arkansas,245,,,2898,
+1968,California,156,,,52092,
+1968,Colorado,219,,,4299,
+1968,Connecticut,63,,,5407,
+1968,Delaware,19,,,1304,
+1968,District of Columbia,14,,,3009,
+1968,Florida,455,,,12743,
+1968,Georgia,417,,,7376,
+1968,Hawaii,7,,,1510,
+1968,Idaho,26,,,1259,
+1968,Illinois,1069,,,36723,
+1968,Indiana,411,,,10657,
+1968,Iowa,661,,,6356,
+1968,Kansas,600,,,4889,
+1968,Kentucky,341,,,5126,
+1968,Louisiana,228,,,6364,
+1968,Maine,40,,,1243,
+1968,Maryland,121,,,5054,
+1968,Massachusetts,153,,,11842,
+1968,Michigan,336,,,21190,
+1968,Minnesota,720,,,9479,
+1968,Mississippi,185,,,3004,
+1968,Missouri,659,,,12299,
+1968,Montana,134,,,1555,
+1968,Nebraska,435,,,3440,
+1968,Nevada,9,,,1057,
+1968,New Hampshire,74,,,913,
+1968,New Jersey,226,,,14761,
+1968,New Mexico,63,,,1344,
+1968,New York,296,,,101639,
+1968,North Carolina,120,,,7201,
+1968,North Dakota,166,,,1378,
+1968,Ohio,523,,,22570,
+1968,Oklahoma,423,,,5412,
+1968,Oregon,48,,,4256,
+1968,Pennsylvania,500,,,29798,
+1968,Puerto Rico,7,,,2018,
+1968,Rhode Island,11,,,1759,
+1968,South Carolina,117,,,2250,
+1968,South Dakota,164,,,1457,
+1968,Tennessee,299,,,7215,
+1968,Texas,1142,,,26491,
+1968,Utah,54,,,1882,
+1968,Vermont,44,,,823,
+1968,US Virgin Islands,1,,,154,
+1968,Virginia,237,,,7674,
+1968,Washington,94,,,5759,
+1968,West Virginia,195,,,2626,
+1968,Wisconsin,599,,,9338,
+1968,Wyoming,70,,,784,
+1969,Alabama,268,,,5014,
+1969,Alaska,9,,,526,
+1969,Arizona,12,,,3486,
+1969,Arkansas,246,,,3091,
+1969,California,148,,,53156,
+1969,Colorado,223,,,4564,
+1969,Connecticut,59,,,5362,
+1969,Delaware,19,,,1368,
+1969,District of Columbia,14,,,3038,
+1969,Florida,469,,,13799,
+1969,Georgia,423,,,8063,
+1969,Hawaii,7,,,1682,
+1969,Idaho,26,,,1365,
+1969,Illinois,1085,,,37253,
+1969,Indiana,407,,,11535,
+1969,Iowa,658,,,6860,
+1969,Kansas,602,,,5229,
+1969,Kentucky,340,,,5492,
+1969,Louisiana,230,,,6646,
+1969,Maine,41,,,1288,
+1969,Maryland,121,,,5335,
+1969,Massachusetts,156,,,12309,
+1969,Michigan,330,,,22444,
+1969,Minnesota,721,,,9659,
+1969,Mississippi,181,,,3223,
+1969,Missouri,661,,,12537,
+1969,Montana,135,,,1662,
+1969,Nebraska,437,,,3748,
+1969,Nevada,8,,,1125,
+1969,New Hampshire,73,,,964,
+1969,New Jersey,226,,,15497,
+1969,New Mexico,64,,,1455,
+1969,New York,295,,,107516,
+1969,North Carolina,108,,,7537,
+1969,North Dakota,166,,,1465,
+1969,Ohio,519,,,23733,
+1969,Oklahoma,425,,,5583,
+1969,Oregon,49,,,4333,
+1969,Pennsylvania,483,,,31136,
+1969,Puerto Rico,8,,,2406,
+1969,Rhode Island,11,,,1709,
+1969,South Carolina,104,,,2437,
+1969,South Dakota,163,,,1592,
+1969,Tennessee,301,,,7592,
+1969,Texas,1157,,,27552,
+1969,Utah,51,,,1881,
+1969,Vermont,43,,,871,
+1969,US Virgin Islands,1,,,624,
+1969,Virginia,233,,,8261,
+1969,Washington,92,,,5973,
+1969,West Virginia,195,,,2876,
+1969,Wisconsin,600,,,9880,
+1969,Wyoming,70,,,827,
+1970,Alabama,272,,,5681,
+1970,Alaska,10,,,631,
+1970,Arizona,12,,,4027,
+1970,Arkansas,248,,,3469,
+1970,California,144,,,57988,
+1970,Colorado,227,,,4999,
+1970,Connecticut,58,,,5987,
+1970,Delaware,18,,,1464,
+1970,District of Columbia,14,,,3206,
+1970,Florida,494,,,15662,
+1970,Georgia,434,,,8767,
+1970,Hawaii,7,,,1887,
+1970,Idaho,24,,,1512,
+1970,Illinois,1105,,,41296,
+1970,Indiana,404,,,12514,
+1970,Iowa,658,,,7389,
+1970,Kansas,600,,,5693,
+1970,Kentucky,339,,,6118,
+1970,Louisiana,230,,,7419,
+1970,Maine,39,,,1437,
+1970,Maryland,114,,,5907,
+1970,Massachusetts,158,,,13666,
+1970,Michigan,329,,,24207,
+1970,Minnesota,726,,,10478,
+1970,Mississippi,182,,,3559,
+1970,Missouri,664,,,13339,
+1970,Montana,139,,,1848,
+1970,Nebraska,437,,,4045,
+1970,Nevada,8,,,1286,
+1970,New Hampshire,72,,,1195,
+1970,New Jersey,215,,,16976,
+1970,New Mexico,66,,,1708,
+1970,New York,287,,,111236,
+1970,North Carolina,97,,,8407,
+1970,North Dakota,166,,,1581,
+1970,Ohio,514,,,25180,
+1970,Oklahoma,433,,,6465,
+1970,Oregon,47,,,4574,
+1970,Pennsylvania,463,,,33844,
+1970,Puerto Rico,8,,,2826,
+1970,Rhode Island,11,,,1840,
+1970,South Carolina,102,,,2772,
+1970,South Dakota,161,,,1739,
+1970,Tennessee,304,,,8578,
+1970,Texas,1183,,,30707,
+1970,Utah,48,,,2096,
+1970,Vermont,42,,,970,
+1970,US Virgin Islands,1,,,729,
+1970,Virginia,233,,,9181,
+1970,Washington,90,,,6801,
+1970,West Virginia,200,,,3354,
+1970,Wisconsin,604,,,10904,
+1970,Wyoming,70,,,911,
+1971,Alabama,273,,,6556,
+1971,Alaska,10,,,715,
+1971,Arizona,13,,,5197,
+1971,Arkansas,251,,,4091,
+1971,California,144,,,66851,
+1971,Colorado,235,,,5753,
+1971,Connecticut,62,,,6329,
+1971,Delaware,18,,,1673,
+1971,District of Columbia,14,,,3343,
+1971,Florida,534,,,18196,
+1971,Georgia,428,,,10052,
+1971,Hawaii,7,,,2125,
+1971,Idaho,24,,,1719,
+1971,Illinois,1131,,,45843,
+1971,Indiana,405,,,13906,
+1971,Iowa,658,,,8193,
+1971,Kansas,602,,,6504,
+1971,Kentucky,339,,,6914,
+1971,Louisiana,234,,,8767,
+1971,Maine,40,,,1583,
+1971,Maryland,112,,,6816,
+1971,Massachusetts,154,,,14318,
+1971,Michigan,329,,,26317,
+1971,Minnesota,728,,,12127,
+1971,Mississippi,183,,,4055,
+1971,Missouri,666,,,14820,
+1971,Montana,143,,,2097,
+1971,Nebraska,438,,,4697,
+1971,Nevada,8,,,1525,
+1971,New Hampshire,72,,,1340,
+1971,New Jersey,209,,,19231,
+1971,New Mexico,68,,,2071,
+1971,New York,285,,,116303,
+1971,North Carolina,94,,,9813,
+1971,North Dakota,166,,,1782,
+1971,Ohio,512,,,27340,
+1971,Oklahoma,435,,,7330,
+1971,Oregon,44,,,5122,
+1971,Pennsylvania,447,,,37335,
+1971,Puerto Rico,8,,,3428,
+1971,Rhode Island,11,,,2050,
+1971,South Carolina,99,,,3214,
+1971,South Dakota,159,,,1961,
+1971,Tennessee,307,,,10016,
+1971,Texas,1207,,,35117,
+1971,Utah,50,,,2413,
+1971,Vermont,41,,,1096,
+1971,US Virgin Islands,2,,,531,
+1971,Virginia,245,,,10496,
+1971,Washington,91,,,7305,
+1971,West Virginia,199,,,3820,
+1971,Wisconsin,607,,,12198,
+1971,Wyoming,71,,,1043,
+1972,Alabama,277,,,7737,
+1972,Alaska,10,,,826,
+1972,Arizona,15,,,6171,
+1972,Arkansas,251,,,4794,
+1972,California,156,,,76318,
+1972,Colorado,243,,,6888,
+1972,Connecticut,63,,,7372,
+1972,Delaware,18,,,1998,
+1972,District of Columbia,14,,,3687,
+1972,Florida,575,,,22247,
+1972,Georgia,431,,,12066,
+1972,Guam,1,,,251,
+1972,Hawaii,7,,,2358,
+1972,Idaho,24,,,2084,
+1972,Illinois,1149,,,54065,
+1972,Indiana,405,,,15655,
+1972,Iowa,661,,,9492,
+1972,Kansas,606,,,7391,
+1972,Kentucky,337,,,7977,
+1972,Louisiana,237,,,10255,
+1972,Maine,43,,,1785,
+1972,Maryland,112,,,7788,
+1972,Massachusetts,151,,,15908,
+1972,Michigan,330,,,28818,
+1972,Minnesota,734,,,13441,
+1972,Mississippi,181,,,4792,
+1972,Missouri,671,,,16503,
+1972,Montana,146,,,2422,
+1972,Nebraska,440,,,5324,
+1972,Nevada,8,,,1741,
+1972,New Hampshire,76,,,1475,
+1972,New Jersey,210,,,21548,
+1972,New Mexico,71,,,2489,
+1972,New York,278,,,134452,
+1972,North Carolina,86,,,11814,
+1972,North Dakota,167,,,1977,
+1972,Ohio,503,,,31051,
+1972,Oklahoma,436,,,8553,
+1972,Oregon,43,,,5966,
+1972,Pennsylvania,430,,,43187,
+1972,Puerto Rico,9,,,4181,
+1972,Rhode Island,14,,,2502,
+1972,South Carolina,94,,,3700,
+1972,South Dakota,159,,,2229,
+1972,Tennessee,310,,,12016,
+1972,Texas,1231,,,40859,
+1972,Utah,52,,,2833,
+1972,Vermont,40,,,1246,
+1972,US Virgin Islands,2,,,498,
+1972,Virginia,256,,,12327,
+1972,Washington,88,,,8294,
+1972,West Virginia,203,,,4468,
+1972,Wisconsin,608,,,13847,
+1972,Wyoming,71,,,1235,
+1973,Alabama,287,,,8923,
+1973,Alaska,10,,,912,
+1973,Arizona,15,,,7002,
+1973,Arkansas,254,,,5636,
+1973,California,174,,,87300,
+1973,Colorado,255,,,7757,
+1973,Connecticut,67,,,7888,
+1973,Delaware,18,,,2240,
+1973,District of Columbia,15,,,4031,
+1973,Florida,641,,,26172,
+1973,Georgia,432,,,14333,
+1973,Guam,1,,,446,
+1973,Hawaii,8,,,2657,
+1973,Idaho,24,,,2415,
+1973,Illinois,1165,,,63111,
+1973,Indiana,407,,,18119,
+1973,Iowa,661,,,10894,
+1973,Kansas,611,,,8520,
+1973,Kentucky,341,,,9111,
+1973,Louisiana,244,,,11647,
+1973,Maine,44,,,1986,
+1973,Maryland,112,,,8805,
+1973,Massachusetts,148,,,17380,
+1973,Michigan,338,,,31334,
+1973,Minnesota,737,,,15488,
+1973,Mississippi,181,,,5559,
+1973,Missouri,681,,,18239,
+1973,Montana,149,,,2712,
+1973,Nebraska,444,,,6251,
+1973,Nevada,8,,,1959,
+1973,New Hampshire,80,,,1629,
+1973,New Jersey,221,,,23092,
+1973,New Mexico,73,,,2827,
+1973,New York,276,,,148031,
+1973,North Carolina,89,,,13930,
+1973,North Dakota,167,,,2274,
+1973,Ohio,496,,,33786,
+1973,Oklahoma,447,,,9627,
+1973,Oregon,44,,,6582,
+1973,Pennsylvania,415,,,48844,
+1973,Puerto Rico,9,,,4714,
+1973,Rhode Island,14,,,2831,
+1973,South Carolina,91,,,4332,
+1973,South Dakota,159,,,2615,
+1973,Tennessee,317,,,13824,
+1973,Texas,1259,,,46487,
+1973,Utah,53,,,3145,
+1973,Vermont,38,,,1332,
+1973,US Virgin Islands,2,,,409,
+1973,Virginia,271,,,14471,
+1973,Washington,86,,,9646,
+1973,West Virginia,210,,,5171,
+1973,Wisconsin,616,,,15110,
+1973,Wyoming,71,,,1429,
+1974,Alabama,293,,,9768,
+1974,Alaska,10,,,1163,
+1974,Arizona,17,,,7029,
+1974,Arkansas,258,,,6242,
+1974,California,186,,,95867,
+1974,Colorado,263,,,8266,
+1974,Connecticut,70,,,8179,
+1974,Delaware,17,,,2333,
+1974,District of Columbia,16,,,4265,
+1974,Florida,711,,,27948,
+1974,Georgia,443,,,15277,
+1974,Guam,1,,,641,
+1974,Hawaii,8,,,2816,
+1974,Idaho,24,,,2746,
+1974,Illinois,1183,,,70859,
+1974,Indiana,408,,,19754,
+1974,Iowa,657,,,12015,
+1974,Kansas,612,,,9225,
+1974,Kentucky,341,,,10700,
+1974,Louisiana,249,,,13239,
+1974,Maine,45,,,2115,
+1974,Maryland,114,,,9485,
+1974,Massachusetts,147,,,18267,
+1974,Michigan,346,,,32829,
+1974,Minnesota,742,,,16855,
+1974,Mississippi,181,,,5852,
+1974,Missouri,694,,,19903,
+1974,Montana,152,,,2968,
+1974,Nebraska,448,,,6735,
+1974,Nevada,8,,,1981,
+1974,New Hampshire,80,,,1709,
+1974,New Jersey,218,,,24017,
+1974,New Mexico,76,,,3035,
+1974,New York,271,,,169356,
+1974,North Carolina,91,,,14218,
+1974,North Dakota,168,,,2528,
+1974,Ohio,496,,,36187,
+1974,Oklahoma,455,,,10734,
+1974,Oregon,47,,,6891,
+1974,Pennsylvania,399,,,53535,
+1974,Puerto Rico,9,,,5028,
+1974,Rhode Island,14,,,3657,
+1974,South Carolina,91,,,4584,
+1974,South Dakota,158,,,2895,
+1974,Tennessee,334,,,14553,
+1974,Texas,1306,,,50295,
+1974,Utah,54,,,3384,
+1974,Vermont,33,,,1375,
+1974,US Virgin Islands,2,,,464,
+1974,Virginia,288,,,15396,
+1974,Washington,88,,,10943,
+1974,West Virginia,214,,,6020,
+1974,Wisconsin,620,,,16237,
+1974,Wyoming,74,,,1620,
+1975,Alabama,299,,,10773,
+1975,Alaska,11,,,1426,
+1975,Arizona,15,,,7543,
+1975,Arkansas,258,,,6894,
+1975,California,200,,,103198,
+1975,Colorado,277,,,8696,
+1975,Connecticut,71,,,8633,
+1975,Delaware,17,,,2431,
+1975,District of Columbia,16,,,4389,
+1975,Florida,742,,,28572,
+1975,Georgia,440,,,15646,
+1975,Guam,1,,,723,
+1975,Hawaii,8,,,2928,
+1975,Idaho,24,,,3003,
+1975,Illinois,1206,,,73708,
+1975,Indiana,405,,,21162,
+1975,Iowa,654,,,13265,
+1975,Kansas,615,,,10135,
+1975,Kentucky,341,,,11363,
+1975,Louisiana,254,,,14101,
+1975,Maine,45,,,2261,
+1975,Maryland,115,,,10227,
+1975,Massachusetts,145,,,18331,
+1975,Michigan,350,,,34262,
+1975,Minnesota,745,,,17628,
+1975,Mississippi,185,,,6449,
+1975,Missouri,700,,,21034,
+1975,Montana,154,,,3320,
+1975,Nebraska,448,,,7193,
+1975,Nevada,8,,,2120,
+1975,New Hampshire,77,,,1886,
+1975,New Jersey,209,,,25110,
+1975,New Mexico,80,,,3384,
+1975,New York,267,,,162337,
+1975,North Carolina,93,,,15163,
+1975,North Dakota,169,,,2925,
+1975,Ohio,495,,,37411,
+1975,Oklahoma,462,,,11727,
+1975,Oregon,45,,,7689,
+1975,Pennsylvania,392,,,55036,
+1975,Puerto Rico,9,,,6467,
+1975,Rhode Island,14,,,3817,
+1975,South Carolina,90,,,4831,
+1975,South Dakota,158,,,3243,
+1975,Tennessee,342,,,15318,
+1975,Texas,1336,,,56423,
+1975,Utah,63,,,3889,
+1975,Vermont,31,,,1506,
+1975,US Virgin Islands,2,,,593,
+1975,Virginia,290,,,15940,
+1975,Washington,92,,,11763,
+1975,West Virginia,219,,,6503,
+1975,Wisconsin,623,,,17377,
+1975,Wyoming,77,,,1857,
+1976,Alabama,303,,,11873,
+1976,Alaska,12,,,1593,
+1976,Arizona,16,,,7539,
+1976,Arkansas,257,,,7586,
+1976,California,210,,,108705,
+1976,Colorado,281,,,9675,
+1976,Connecticut,71,,,8991,
+1976,Delaware,17,,,2770,
+1976,District of Columbia,16,,,4551,
+1976,Florida,752,,,30500,
+1976,Georgia,441,,,15965,
+1976,Guam,1,,,445,
+1976,Hawaii,8,,,3245,
+1976,Idaho,24,,,3303,
+1976,Illinois,1225,,,78647,
+1976,Indiana,406,,,23085,
+1976,Iowa,652,,,14606,
+1976,Kansas,615,,,11127,
+1976,Kentucky,342,,,12291,
+1976,Louisiana,254,,,15369,
+1976,Maine,43,,,2451,
+1976,Maryland,113,,,11204,
+1976,Massachusetts,143,,,18789,
+1976,Michigan,359,,,36914,
+1976,Minnesota,750,,,19619,
+1976,Mississippi,183,,,7260,
+1976,Missouri,706,,,23132,
+1976,Montana,155,,,3569,
+1976,Nebraska,450,,,7702,
+1976,Nevada,8,,,2372,
+1976,New Hampshire,77,,,2110,
+1976,New Jersey,195,,,26808,
+1976,New Mexico,82,,,3699,
+1976,New York,230,,,170496,
+1976,North Carolina,91,,,15867,
+1976,North Dakota,169,,,3136,
+1976,Ohio,489,,,40070,
+1976,Oklahoma,469,,,13290,
+1976,Oregon,46,,,8300,
+1976,Pennsylvania,386,,,58817,
+1976,Puerto Rico,11,,,6287,
+1976,Rhode Island,14,,,4229,
+1976,South Carolina,90,,,5108,
+1976,South Dakota,156,,,3559,
+1976,Tennessee,346,,,16422,
+1976,Texas,1357,,,63381,
+1976,Utah,66,,,4294,
+1976,Vermont,29,,,1638,
+1976,US Virgin Islands,1,,,577,
+1976,Virginia,283,,,16994,
+1976,Washington,85,,,12993,
+1976,West Virginia,222,,,7253,
+1976,Wisconsin,625,,,19022,
+1976,Wyoming,78,,,2099,
+1977,Alabama,310,,,13579,
+1977,Alaska,12,,,1769,
+1977,Arizona,17,,,8730,
+1977,Arkansas,259,,,8552,
+1977,California,220,,,124788,
+1977,Colorado,288,,,11231,
+1977,Connecticut,71,,,10383,
+1977,Delaware,17,,,3075,
+1977,District of Columbia,16,,,5379,
+1977,Florida,675,,,33986,
+1977,Georgia,440,,,17970,
+1977,Guam,1,,,309,
+1977,Hawaii,8,,,3492,
+1977,Idaho,24,,,3777,
+1977,Illinois,1235,,,87225,
+1977,Indiana,407,,,25556,
+1977,Iowa,649,,,16094,
+1977,Kansas,615,,,12476,
+1977,Kentucky,343,,,14104,
+1977,Louisiana,254,,,17214,
+1977,Maine,43,,,2731,
+1977,Maryland,108,,,12478,
+1977,Massachusetts,145,,,20704,
+1977,Michigan,361,,,41776,
+1977,Minnesota,752,,,21742,
+1977,Mississippi,184,,,8341,
+1977,Missouri,712,,,26049,
+1977,Montana,157,,,4006,
+1977,Nebraska,451,,,8568,
+1977,Nevada,8,,,2719,
+1977,New Hampshire,78,,,2434,
+1977,New Jersey,188,,,29504,
+1977,New Mexico,83,,,4303,
+1977,New York,231,,,194203,
+1977,North Carolina,89,,,17324,
+1977,North Dakota,170,,,3476,
+1977,Ohio,486,,,43278,
+1977,Oklahoma,476,,,15102,
+1977,Oregon,53,,,9715,
+1977,Pennsylvania,381,,,64866,
+1977,Puerto Rico,13,,,6958,
+1977,Rhode Island,14,,,4733,
+1977,South Carolina,88,,,5779,
+1977,South Dakota,157,,,3822,
+1977,Tennessee,346,,,18127,
+1977,Texas,1377,,,71760,
+1977,Utah,71,,,5006,
+1977,Vermont,30,,,1844,
+1977,Virginia,279,,,18882,
+1977,Washington,87,,,15054,
+1977,West Virginia,227,,,8129,
+1977,Wisconsin,623,,,21449,
+1977,Wyoming,82,,,2425,
+1978,Alabama,312,,,14737,
+1978,Alaska,12,,,1922,
+1978,Arizona,20,,,10176,
+1978,Arkansas,259,,,9266,
+1978,California,229,,,191881,
+1978,Colorado,299,,,13009,
+1978,Connecticut,65,,,11992,
+1978,Delaware,17,,,3410,
+1978,District of Columbia,17,,,7087,
+1978,Florida,612,,,37419,
+1978,Georgia,440,,,20793,
+1978,Guam,1,,,60,
+1978,Hawaii,8,,,4190,
+1978,Idaho,24,,,4296,
+1978,Illinois,1241,,,117185,
+1978,Indiana,404,,,28221,
+1978,Iowa,650,,,17858,
+1978,Kansas,616,,,13567,
+1978,Kentucky,343,,,16045,
+1978,Louisiana,256,,,19156,
+1978,Maine,43,,,3009,
+1978,Maryland,106,,,14041,
+1978,Massachusetts,146,,,27916,
+1978,Michigan,364,,,48152,
+1978,Minnesota,758,,,24985,
+1978,Mississippi,184,,,9440,
+1978,Missouri,714,,,29211,
+1978,Montana,160,,,4457,
+1978,Nebraska,452,,,9550,
+1978,Nevada,9,,,3287,
+1978,New Hampshire,78,,,2711,
+1978,New Jersey,184,,,32197,
+1978,New Mexico,86,,,4905,
+1978,New York,225,,,359119,
+1978,North Carolina,88,,,20556,
+1978,North Dakota,171,,,3858,
+1978,Ohio,481,,,49271,
+1978,Oklahoma,478,,,16989,
+1978,Oregon,60,,,11186,
+1978,Pennsylvania,370,,,78473,
+1978,Puerto Rico,12,,,4436,
+1978,Rhode Island,14,,,5507,
+1978,South Carolina,87,,,6281,
+1978,South Dakota,155,,,4215,
+1978,Tennessee,348,,,20042,
+1978,Texas,1395,,,88907,
+1978,Utah,66,,,5848,
+1978,Vermont,29,,,2039,
+1978,Virginia,262,,,20936,
+1978,Washington,94,,,18930,
+1978,West Virginia,231,,,8617,
+1978,Wisconsin,628,,,23880,
+1978,Wyoming,88,,,2712,
+1979,Alabama,317,,,15785,
+1979,Alaska,12,,,1981,
+1979,Arizona,22,,,12153,
+1979,Arkansas,258,,,10256,
+1979,California,242,,,219233,
+1979,Colorado,307,,,14715,
+1979,Connecticut,65,,,12945,
+1979,Delaware,18,,,3484,
+1979,District of Columbia,17,,,7816,
+1979,Florida,576,,,42185,
+1979,Georgia,439,,,22007,
+1979,Guam,1,,,62,
+1979,Hawaii,9,,,4871,
+1979,Idaho,27,,,4609,
+1979,Illinois,1250,,,132790,
+1979,Indiana,404,,,30511,
+1979,Iowa,651,,,19697,
+1979,Kansas,616,,,15289,
+1979,Kentucky,342,,,17877,
+1979,Louisiana,262,,,21811,
+1979,Maine,41,,,3222,
+1979,Maryland,102,,,15490,
+1979,Massachusetts,143,,,32079,
+1979,Michigan,371,,,50201,
+1979,Minnesota,759,,,28411,
+1979,Mississippi,182,,,10580,
+1979,Missouri,721,,,32485,
+1979,Montana,162,,,4890,
+1979,Nebraska,454,,,10501,
+1979,Nevada,9,,,3632,
+1979,New Hampshire,78,,,3023,
+1979,New Jersey,176,,,34307,
+1979,New Mexico,86,,,5422,
+1979,New York,219,,,410911,
+1979,North Carolina,82,,,23526,
+1979,North Dakota,172,,,4230,
+1979,Ohio,407,,,52888,
+1979,Oklahoma,489,,,19711,
+1979,Oregon,75,,,12339,
+1979,Pennsylvania,367,,,84910,
+1979,Puerto Rico,12,,,5520,
+1979,Rhode Island,14,,,6245,
+1979,South Carolina,85,,,6965,
+1979,South Dakota,154,,,4675,
+1979,Tennessee,350,,,22056,
+1979,Texas,1422,,,102840,
+1979,Utah,74,,,6334,
+1979,Vermont,29,,,2212,
+1979,Virginia,233,,,22359,
+1979,Washington,101,,,21350,
+1979,West Virginia,235,,,9484,
+1979,Wisconsin,631,,,25828,
+1979,Wyoming,94,,,3083,
+1980,Alabama,317,,,16859,
+1980,Alaska,12,,,2251,
+1980,Arizona,24,,,13354,
+1980,Arkansas,260,,,11090,
+1980,California,281,,,237971,
+1980,Colorado,323,,,16145,
+1980,Connecticut,64,,,13950,
+1980,Delaware,18,,,3685,
+1980,District of Columbia,17,,,8648,
+1980,Florida,556,,,48005,
+1980,Georgia,435,,,23266,
+1980,Guam,1,,,104,
+1980,Hawaii,9,,,5381,
+1980,Idaho,26,,,5106,
+1980,Illinois,1253,,,141157,
+1980,Indiana,405,,,32725,
+1980,Iowa,651,,,21744,
+1980,Kansas,619,,,16598,
+1980,Kentucky,344,,,19440,
+1980,Louisiana,269,,,24945,
+1980,Maine,41,,,3465,
+1980,Maryland,102,,,16546,
+1980,Massachusetts,138,,,36205,
+1980,Michigan,375,,,53388,
+1980,Minnesota,760,,,31790,
+1980,Mississippi,177,,,11467,
+1980,Missouri,725,,,34874,
+1980,Montana,163,,,5317,
+1980,Nebraska,457,,,10502,
+1980,Nevada,9,,,3761,
+1980,New Hampshire,75,,,3298,
+1980,New Jersey,169,,,36126,
+1980,New Mexico,89,,,6107,
+1980,New York,214,,,461596,
+1980,North Carolina,79,,,25555,
+1980,North Dakota,175,,,4628,
+1980,Ohio,384,,,56268,
+1980,Oklahoma,495,,,22837,
+1980,Oregon,80,,,12957,
+1980,Pennsylvania,355,,,89471,
+1980,Puerto Rico,12,,,6192,
+1980,Rhode Island,14,,,6969,
+1980,South Carolina,85,,,7635,
+1980,South Dakota,152,,,5084,
+1980,Tennessee,350,,,23803,
+1980,Texas,1467,,,118879,
+1980,Utah,76,,,6744,
+1980,Vermont,28,,,2401,
+1980,Virginia,229,,,24194,
+1980,Washington,101,,,23638,
+1980,West Virginia,237,,,10315,
+1980,Wisconsin,635,,,26801,
+1980,Wyoming,102,,,3450,
+1981,Alabama,308,,,18719,
+1981,Alaska,12,,,2461,
+1981,Arizona,26,,,14703,
+1981,Arkansas,262,,,12313,
+1981,California,312,,,262383,
+1981,Colorado,340,,,18281,
+1981,Connecticut,57,,,14743,
+1981,Delaware,19,,,4403,
+1981,District of Columbia,17,,,9852,
+1981,Florida,495,,,51838,
+1981,Georgia,426,,,25598,
+1981,Guam,1,,,123,
+1981,Hawaii,9,,,6178,
+1981,Idaho,27,,,5477,
+1981,Illinois,1252,,,156571,
+1981,Indiana,405,,,34514,
+1981,Iowa,649,,,23789,
+1981,Kansas,618,,,18162,
+1981,Kentucky,343,,,22060,
+1981,Louisiana,273,,,26402,
+1981,Maine,36,,,3676,
+1981,Maryland,94,,,18057,
+1981,Massachusetts,138,,,39908,
+1981,Michigan,375,,,56504,
+1981,Minnesota,759,,,34572,
+1981,Mississippi,170,,,12771,
+1981,Missouri,728,,,38548,
+1981,Montana,164,,,5732,
+1981,Nebraska,457,,,12899,
+1981,Nevada,12,,,4055,
+1981,New Hampshire,71,,,3616,
+1981,New Jersey,161,,,38233,
+1981,New Mexico,88,,,6801,
+1981,New York,212,,,482709,
+1981,North Carolina,71,,,29132,
+1981,North Dakota,175,,,5225,
+1981,Ohio,379,,,59558,
+1981,Oklahoma,501,,,27768,
+1981,Oregon,84,,,13961,
+1981,Pennsylvania,350,,,97613,
+1981,Puerto Rico,12,,,7071,
+1981,Rhode Island,14,,,8003,
+1981,South Carolina,83,,,8695,
+1981,South Dakota,153,,,7993,
+1981,Tennessee,351,,,26103,
+1981,Texas,1523,,,143225,
+1981,Utah,66,,,7553,
+1981,Vermont,27,,,2523,
+1981,Virginia,223,,,26738,
+1981,Washington,99,,,25711,
+1981,West Virginia,243,,,11253,
+1981,Wisconsin,636,,,28415,
+1981,Wyoming,108,,,3789,
+1982,Alabama,294,,,20427,
+1982,Alaska,14,,,3374,
+1982,American Samoa,1,,,9,
+1982,Arizona,30,,,16657,
+1982,Arkansas,260,,,13619,
+1982,California,361,,,275446,
+1982,Colorado,374,,,20286,
+1982,Connecticut,54,,,15551,
+1982,Delaware,27,,,7759,
+1982,District of Columbia,17,,,10577,
+1982,Florida,476,,,59845,
+1982,Georgia,416,,,30363,
+1982,Guam,1,,,113,
+1982,Hawaii,10,,,6702,
+1982,Idaho,27,,,5884,
+1982,Illinois,1250,,,158088,
+1982,Indiana,400,,,36529,
+1982,Iowa,643,,,25488,
+1982,Kansas,620,,,19619,
+1982,Kentucky,342,,,23576,
+1982,Louisiana,278,,,30894,
+1982,Maine,35,,,3890,
+1982,Maryland,91,,,20179,
+1982,Massachusetts,136,,,44688,
+1982,Michigan,374,,,58949,
+1982,Minnesota,759,,,38821,
+1982,Mississippi,167,,,13695,
+1982,Missouri,732,,,41483,
+1982,Montana,166,,,6207,
+1982,Nebraska,461,,,13965,
+1982,Nevada,13,,,4584,
+1982,New Hampshire,71,,,3986,
+1982,New Jersey,148,,,42228,
+1982,New Mexico,92,,,7766,
+1982,New York,205,,,520011,
+1982,North Carolina,69,,,32452,
+1982,North Dakota,176,,,5784,
+1982,Ohio,355,,,63381,
+1982,Oklahoma,509,,,29636,
+1982,Oregon,88,,,14215,
+1982,Pennsylvania,340,,,105812,
+1982,Puerto Rico,14,,,7465,
+1982,Rhode Island,15,,,8416,
+1982,South Carolina,78,,,10267,
+1982,South Dakota,152,,,8783,
+1982,Tennessee,346,,,28292,
+1982,Texas,1598,,,163424,
+1982,Utah,61,,,8230,
+1982,Vermont,27,,,2870,
+1982,Virginia,202,,,30212,
+1982,Washington,100,,,26334,
+1982,West Virginia,241,,,11951,
+1982,Wisconsin,624,,,30450,
+1982,Wyoming,111,,,4108,
+1983,Alabama,273,,,22252,
+1983,Alaska,14,,,3949,
+1983,American Samoa,1,,,14,
+1983,Arizona,38,,,18998,
+1983,Arkansas,259,,,15052,
+1983,California,407,,,276102,
+1983,Colorado,401,,,22254,
+1983,Connecticut,51,,,19288,
+1983,Delaware,29,,,13249,
+1983,District of Columbia,19,,,12537,
+1983,Florida,460,,,69501,
+1983,Georgia,393,,,34551,
+1983,Guam,1,,,160,
+1983,Hawaii,14,,,7686,
+1983,Idaho,26,,,6438,
+1983,Illinois,1247,,,163946,
+1983,Indiana,390,,,39818,
+1983,Iowa,637,,,26924,
+1983,Kansas,623,,,21045,
+1983,Kentucky,336,,,25634,
+1983,Louisiana,286,,,33021,
+1983,Maine,31,,,4206,
+1983,Maryland,89,,,22540,
+1983,Massachusetts,127,,,51494,
+1983,Michigan,371,,,63958,
+1983,Minnesota,751,,,44395,
+1983,Mississippi,161,,,14675,
+1983,Missouri,733,,,43281,
+1983,Montana,166,,,6881,
+1983,Nebraska,474,,,14651,
+1983,Nevada,14,,,4999,
+1983,New Hampshire,65,,,4761,
+1983,New Jersey,136,,,47003,
+1983,New Mexico,93,,,8432,
+1983,New York,200,,,534058,
+1983,North Carolina,70,,,36658,
+1983,North Dakota,177,,,6356,
+1983,Ohio,343,,,67209,
+1983,Oklahoma,525,,,30672,
+1983,Oregon,80,,,15612,
+1983,Pennsylvania,332,,,113333,
+1983,Puerto Rico,13,,,8638,
+1983,Rhode Island,15,,,9524,
+1983,South Carolina,72,,,11520,
+1983,South Dakota,145,,,10434,
+1983,Tennessee,332,,,30188,
+1983,Texas,1727,,,181908,
+1983,Utah,61,,,8912,
+1983,Vermont,27,,,3247,
+1983,Virginia,189,,,33902,
+1983,Washington,100,,,26260,
+1983,West Virginia,231,,,12604,
+1983,Wisconsin,603,,,33073,
+1983,Wyoming,111,,,4298,
+1984,Alabama,269,36,5,24661,6607
+1984,Alaska,15,6,1,4436,631
+1984,American Samoa,1,0,0,18,
+1984,Arizona,46,10,10,21475,15035
+1984,Arkansas,258,39,2,16389,7812
+1984,California,453,200,45,279211,250595
+1984,Colorado,447,37,28,24248,13241
+1984,Connecticut,50,87,2,22061,29278
+1984,Delaware,32,6,3,19064,1445
+1984,District of Columbia,19,7,0,13903,3898
+1984,Florida,430,124,30,77158,75095
+1984,Georgia,384,65,7,39961,13401
+1984,Guam,1,2,0,171,84
+1984,Hawaii,21,6,0,8820,3464
+1984,Idaho,25,9,0,6823,1444
+1984,Illinois,1241,273,4,159010,57585
+1984,Indiana,378,120,1,42538,12041
+1984,Iowa,632,52,2,27963,8781
+1984,Kansas,628,62,13,22624,12327
+1984,Kentucky,336,69,2,27744,7302
+1984,Louisiana,302,109,17,35260,14077
+1984,Maine,26,36,1,4588,4568
+1984,Maryland,88,58,2,27982,11472
+1984,Massachusetts,125,80,1,58076,21728
+1984,Michigan,365,53,2,67769,26824
+1984,Minnesota,738,40,2,48875,13466
+1984,Mississippi,153,45,0,15689,3590
+1984,Missouri,713,85,9,45942,20089
+1984,Montana,167,11,1,7139,1179
+1984,Nebraska,473,24,4,15600,7629
+1984,Nevada,16,6,1,5514,3144
+1984,New Hampshire,62,37,0,5440,5626
+1984,New Jersey,125,156,2,52332,54224
+1984,New Mexico,95,25,2,8940,4298
+1984,New York,194,171,7,571339,130434
+1984,North Carolina,63,115,1,41126,14070
+1984,North Dakota,177,6,0,6625,3248
+1984,Ohio,320,218,0,72336,44355
+1984,Oklahoma,539,54,22,32169,9268
+1984,Oregon,72,22,0,16614,9440
+1984,Pennsylvania,326,185,2,122882,51058
+1984,Puerto Rico,11,12,0,9297,4531
+1984,Rhode Island,13,10,0,7917,5465
+1984,South Carolina,73,46,2,13048,9092
+1984,South Dakota,141,14,1,13273,1354
+1984,Tennessee,296,66,2,32741,9511
+1984,Texas,1854,267,137,197882,77064
+1984,Utah,60,15,2,9866,6288
+1984,Vermont,27,9,0,3628,1338
+1984,Virginia,176,67,2,37934,19361
+1984,Washington,102,50,3,29025,17959
+1984,West Virginia,227,19,3,13352,2210
+1984,Wisconsin,594,85,0,35864,14955
+1984,Wyoming,117,12,8,4534,1265
+1985,Alabama,240,37,6,26117,7640
+1985,Alaska,15,6,0,4909,680
+1985,American Samoa,1,0,0,23,
+1985,Arizona,52,14,6,24553,18615
+1985,Arkansas,259,39,2,17199,8303
+1985,California,481,219,21,294246,272673
+1985,Colorado,469,37,15,25592,14147
+1985,Connecticut,57,91,9,26022,31809
+1985,Delaware,36,6,4,28045,1561
+1985,District of Columbia,19,6,0,15101,3809
+1985,Florida,422,144,38,87987,80767
+1985,Georgia,373,65,12,46952,14638
+1985,Guam,1,2,0,230,83
+1985,Hawaii,22,6,0,9961,3562
+1985,Idaho,26,9,1,7208,1549
+1985,Illinois,1234,269,1,163381,59818
+1985,Indiana,371,120,0,45777,12413
+1985,Iowa,625,52,6,29060,8991
+1985,Kansas,624,59,11,23809,14938
+1985,Kentucky,333,68,1,30085,7404
+1985,Louisiana,302,106,2,36796,14560
+1985,Maine,25,35,0,5194,4981
+1985,Maryland,90,94,3,33317,17714
+1985,Massachusetts,116,182,3,69105,37970
+1985,Michigan,361,51,3,72812,30707
+1985,Minnesota,735,37,3,51942,14316
+1985,Mississippi,146,45,1,17065,3954
+1985,Missouri,673,86,11,49047,21141
+1985,Montana,169,11,2,7186,1185
+1985,Nebraska,453,23,3,16197,8218
+1985,Nevada,17,6,1,7568,3403
+1985,New Hampshire,61,37,2,6517,6469
+1985,New Jersey,126,156,4,59599,58392
+1985,New Mexico,96,25,5,9375,4943
+1985,New York,191,170,3,619633,136966
+1985,North Carolina,63,139,4,48669,17186
+1985,North Dakota,177,6,0,6855,3411
+1985,Ohio,320,246,7,81763,47762
+1985,Oklahoma,535,54,10,31966,9774
+1985,Oregon,67,21,0,17684,9837
+1985,Pennsylvania,312,181,3,134107,55891
+1985,Puerto Rico,13,12,1,10528,5059
+1985,Rhode Island,16,9,3,10155,5945
+1985,South Carolina,74,47,2,14723,9590
+1985,South Dakota,137,13,1,16073,1346
+1985,Tennessee,289,62,3,35962,9710
+1985,Texas,1936,273,101,209028,91290
+1985,Utah,59,14,0,10232,6004
+1985,Vermont,25,9,0,4001,1454
+1985,Virginia,167,68,8,43705,21620
+1985,Washington,99,47,2,31445,19605
+1985,West Virginia,218,19,1,13935,2294
+1985,Wisconsin,574,81,3,37687,15274
+1985,Wyoming,115,12,3,4544,1282
+1986,Alabama,228,37,6,29289,8494
+1986,Alaska,15,5,1,5026,630
+1986,American Samoa,1,0,0,24,
+1986,Arizona,54,14,3,27593,21478
+1986,Arkansas,256,39,0,17951,8139
+1986,California,484,216,10,292706,308443
+1986,Colorado,472,38,13,25999,15854
+1986,Connecticut,59,87,4,33088,36879
+1986,Delaware,42,6,6,34617,1664
+1986,District of Columbia,20,6,1,17135,4249
+1986,Federated States of Micronesia,1,0,1,3,
+1986,Florida,419,151,38,103221,84089
+1986,Georgia,369,67,11,51228,16069
+1986,Guam,1,2,0,273,86
+1986,Hawaii,22,6,0,11243,3657
+1986,Idaho,24,9,0,7063,1476
+1986,Illinois,1221,267,1,173066,64956
+1986,Indiana,356,119,0,48926,13042
+1986,Iowa,614,52,3,30106,9021
+1986,Kansas,613,58,4,24564,16732
+1986,Kentucky,331,67,2,33190,7161
+1986,Louisiana,298,102,5,37084,15338
+1986,Maine,22,35,0,6103,6150
+1986,Maryland,93,96,4,38717,19941
+1986,Massachusetts,108,261,2,87150,50567
+1986,Michigan,345,50,0,78887,33846
+1986,Minnesota,733,37,1,56811,15739
+1986,Mississippi,141,45,0,17880,4711
+1986,Missouri,610,85,4,53146,21682
+1986,Montana,169,11,1,7251,1189
+1986,Nebraska,437,23,1,16647,9023
+1986,Nevada,18,7,0,9141,4158
+1986,New Hampshire,60,39,2,7923,8255
+1986,New Jersey,124,154,3,70202,62930
+1986,New Mexico,94,25,0,9867,5822
+1986,New York,199,165,12,666777,148636
+1986,North Carolina,65,139,5,57828,19170
+1986,North Dakota,176,6,0,6932,3877
+1986,Ohio,309,231,3,88739,48864
+1986,Oklahoma,520,53,4,29280,9970
+1986,Oregon,59,21,1,18909,9762
+1986,Pennsylvania,300,178,2,143213,62117
+1986,Puerto Rico,14,10,1,11546,5568
+1986,Rhode Island,15,9,0,12200,7311
+1986,South Carolina,73,49,5,17049,10281
+1986,South Dakota,135,12,3,18202,1371
+1986,Tennessee,283,64,5,38922,10524
+1986,Texas,1972,281,72,207669,96323
+1986,Utah,61,14,3,11195,5907
+1986,Vermont,25,9,0,4652,1681
+1986,Virginia,171,67,8,51264,23420
+1986,Washington,94,44,2,33116,21345
+1986,West Virginia,213,18,2,14866,2102
+1986,Wisconsin,566,80,1,40842,15882
+1986,Wyoming,106,11,1,4381,1284
+1987,Alabama,225,36,10,30816,8904
+1987,Alaska,11,4,0,4954,611
+1987,American Samoa,1,0,0,27,
+1987,Arizona,50,12,2,27678,24065
+1987,Arkansas,257,37,1,17759,6706
+1987,California,484,207,12,283002,346251
+1987,Colorado,462,36,3,25029,14624
+1987,Connecticut,64,89,9,35838,43367
+1987,Delaware,45,6,4,44600,1919
+1987,District of Columbia,21,6,1,18419,4409
+1987,Federated States of Micronesia,1,0,0,5,
+1987,Florida,411,149,37,110976,79918
+1987,Georgia,358,69,14,53343,18148
+1987,Guam,1,2,0,324,95
+1987,Hawaii,22,6,0,12472,5504
+1987,Idaho,23,7,0,7170,904
+1987,Illinois,1211,264,5,178874,68191
+1987,Indiana,345,116,0,49966,13991
+1987,Iowa,597,50,2,30250,8616
+1987,Kansas,601,55,2,24701,20366
+1987,Kentucky,330,67,0,34897,7452
+1987,Louisiana,271,96,1,35584,15462
+1987,Maine,23,35,1,6809,7190
+1987,Maryland,95,95,2,44888,20688
+1987,Massachusetts,108,265,10,97618,57602
+1987,Michigan,312,50,5,82035,36374
+1987,Minnesota,705,36,3,56016,15995
+1987,Mississippi,128,42,0,18263,5019
+1987,Missouri,596,81,8,53250,23817
+1987,Montana,169,11,3,7277,1208
+1987,Nebraska,428,23,0,16804,11299
+1987,Nevada,17,6,1,10053,4699
+1987,New Hampshire,56,44,1,9121,9766
+1987,New Jersey,125,154,6,75695,67047
+1987,New Mexico,94,25,0,9761,5987
+1987,New York,196,166,6,667740,168924
+1987,North Carolina,68,137,6,62597,20052
+1987,North Dakota,174,6,0,6991,4183
+1987,Ohio,304,223,2,94092,49906
+1987,Oklahoma,487,53,2,27036,9974
+1987,Oregon,54,17,0,18617,9665
+1987,Pennsylvania,295,178,7,147993,67179
+1987,Puerto Rico,15,10,0,13004,6221
+1987,Rhode Island,12,8,0,13210,7220
+1987,South Carolina,74,49,5,17929,10771
+1987,South Dakota,137,12,8,20531,1395
+1987,Tennessee,282,63,6,41160,11423
+1987,Texas,1771,279,22,189566,99080
+1987,Utah,55,13,0,11063,7070
+1987,Vermont,26,9,1,4934,1907
+1987,US Virgin Islands,0,1,0,,4
+1987,Virginia,174,67,6,56171,26039
+1987,Washington,90,45,0,33078,25221
+1987,West Virginia,207,18,1,15242,2002
+1987,Wisconsin,553,76,4,40519,16488
+1987,Wyoming,102,11,0,4205,1194
+1988,Alabama,221,37,8,33607,10623
+1988,Alaska,10,4,1,4527,461
+1988,American Samoa,1,0,0,31,
+1988,Arizona,47,11,0,28201,24151
+1988,Arkansas,256,36,0,18549,6406
+1988,California,473,195,10,300564,395460
+1988,Colorado,450,35,5,25716,14773
+1988,Connecticut,65,91,6,39542,50726
+1988,Delaware,46,6,4,59214,2125
+1988,District of Columbia,24,5,3,19288,2827
+1988,Federated States of Micronesia,1,0,0,9,
+1988,Florida,417,145,32,120274,88456
+1988,Georgia,379,71,27,59131,20159
+1988,Guam,1,2,0,362,107
+1988,Hawaii,22,6,0,13890,6546
+1988,Idaho,22,5,0,7463,884
+1988,Illinois,1149,247,8,184691,67400
+1988,Indiana,338,108,3,54226,14115
+1988,Iowa,585,46,2,30854,9732
+1988,Kansas,590,55,4,25529,22549
+1988,Kentucky,332,63,3,37281,7715
+1988,Louisiana,253,93,3,35771,14890
+1988,Maine,19,34,0,7754,7261
+1988,Maryland,99,97,4,48560,23406
+1988,Massachusetts,103,261,2,113637,62958
+1988,Michigan,287,46,1,85071,37536
+1988,Minnesota,653,32,2,52221,15210
+1988,Mississippi,125,42,0,19131,5184
+1988,Missouri,577,80,9,54820,24704
+1988,Montana,169,10,1,7075,1171
+1988,Nebraska,412,24,2,17470,12240
+1988,Nevada,17,6,0,13333,5211
+1988,New Hampshire,52,47,0,10457,11396
+1988,New Jersey,129,151,13,84717,69836
+1988,New Mexico,93,24,0,10168,5368
+1988,New York,198,164,8,665893,179996
+1988,North Carolina,71,133,3,66264,21101
+1988,North Dakota,159,6,0,6905,4577
+1988,Ohio,299,222,4,102434,51980
+1988,Oklahoma,466,38,7,26115,10616
+1988,Oregon,52,13,1,19494,11363
+1988,Pennsylvania,293,178,10,160400,68446
+1988,Puerto Rico,15,10,0,14092,6807
+1988,Rhode Island,12,8,0,14436,7375
+1988,South Carolina,77,48,5,20198,11836
+1988,South Dakota,133,11,0,22323,1414
+1988,Tennessee,272,60,5,43609,12081
+1988,Texas,1501,205,13,170978,110931
+1988,Utah,55,13,4,11168,7617
+1988,Vermont,26,9,0,5445,2103
+1988,US Virgin Islands,0,1,0,,15
+1988,Virginia,184,63,11,61552,30383
+1988,Washington,90,42,5,33582,27484
+1988,West Virginia,199,16,0,16092,2074
+1988,Wisconsin,523,73,0,42483,17081
+1988,Wyoming,95,10,0,4202,1305
+1989,Alabama,221,32,5,36182,8214
+1989,Alaska,7,2,0,4338,212
+1989,American Samoa,1,0,0,33,
+1989,Arizona,43,6,3,26428,12839
+1989,Arkansas,257,24,1,19493,3077
+1989,California,479,163,10,323612,357605
+1989,Colorado,451,22,12,26277,11314
+1989,Connecticut,69,89,7,40332,49894
+1989,Delaware,48,6,3,70815,2208
+1989,District of Columbia,25,4,1,20546,2870
+1989,Federated States of Micronesia,1,0,0,16,
+1989,Florida,431,130,29,133087,76115
+1989,Georgia,392,65,18,65175,17930
+1989,Guam,1,2,0,402,118
+1989,Hawaii,21,6,0,16789,7251
+1989,Idaho,23,5,1,8280,898
+1989,Illinois,1119,219,8,192367,60754
+1989,Indiana,312,103,0,56312,13689
+1989,Iowa,576,43,0,32181,8796
+1989,Kansas,573,39,1,26706,18278
+1989,Kentucky,335,62,3,39591,7787
+1989,Louisiana,232,62,3,36798,10192
+1989,Maine,20,34,1,8207,7626
+1989,Maryland,106,100,7,53133,21700
+1989,Massachusetts,99,260,1,112844,63147
+1989,Michigan,268,43,3,91186,35015
+1989,Minnesota,637,30,1,51304,10968
+1989,Mississippi,123,34,0,20092,3981
+1989,Missouri,551,74,3,58333,21314
+1989,Montana,167,10,1,7046,1179
+1989,Nebraska,392,19,1,18557,9786
+1989,Nevada,17,6,0,17032,4971
+1989,New Hampshire,48,46,2,10419,10912
+1989,New Jersey,126,144,4,93376,58357
+1989,New Mexico,93,18,0,10726,3689
+1989,New York,192,163,6,677278,175072
+1989,North Carolina,78,128,8,75549,20966
+1989,North Dakota,158,6,1,7012,4186
+1989,Ohio,294,214,3,110031,48691
+1989,Oklahoma,430,30,2,26278,7714
+1989,Oregon,49,13,0,22132,10930
+1989,Pennsylvania,298,172,7,167761,57300
+1989,Puerto Rico,15,11,0,15079,7068
+1989,Rhode Island,13,8,0,16585,7049
+1989,South Carolina,82,47,5,23734,10941
+1989,South Dakota,129,12,0,20106,1439
+1989,Tennessee,268,53,5,45697,11176
+1989,Texas,1318,116,9,174056,68789
+1989,Utah,57,10,4,12154,4818
+1989,Vermont,27,9,1,5834,2156
+1989,US Virgin Islands,0,1,0,,34
+1989,Virginia,182,59,3,67697,29115
+1989,Washington,92,40,6,38554,26640
+1989,West Virginia,188,16,0,16661,2167
+1989,Wisconsin,510,69,3,44800,16973
+1989,Wyoming,71,9,0,4352,1141
+1990,Alabama,220,30,1,38903,7877
+1990,Alaska,8,2,1,4450,212
+1990,American Samoa,1,0,0,40,
+1990,Arizona,38,2,1,32652,220
+1990,Arkansas,256,20,2,21501,2582
+1990,California,482,139,15,345361,333476
+1990,Colorado,446,20,10,26917,9855
+1990,Connecticut,68,84,1,36070,47501
+1990,Delaware,47,6,1,74320,2119
+1990,District of Columbia,26,3,2,18103,1661
+1990,Federated States of Micronesia,1,0,0,23,
+1990,Florida,432,114,9,137246,53642
+1990,Georgia,409,62,20,70290,17730
+1990,Guam,1,2,0,510,130
+1990,Hawaii,21,6,0,19414,7314
+1990,Idaho,22,5,0,8583,926
+1990,Illinois,1087,195,5,196886,53822
+1990,Indiana,301,96,0,58254,13545
+1990,Iowa,562,37,0,34567,5819
+1990,Kansas,555,36,4,29541,8943
+1990,Kentucky,332,61,5,41426,7854
+1990,Louisiana,231,47,5,37369,8154
+1990,Maine,21,33,1,8174,7258
+1990,Maryland,103,93,3,57012,21561
+1990,Massachusetts,85,249,0,97878,54621
+1990,Michigan,235,42,2,93822,32709
+1990,Minnesota,626,27,5,55519,7127
+1990,Mississippi,123,26,1,21411,2923
+1990,Missouri,544,69,3,64685,18134
+1990,Montana,156,10,1,7331,1199
+1990,Nebraska,392,17,4,20182,9062
+1990,Nevada,19,5,2,14388,4599
+1990,New Hampshire,45,42,2,10032,10225
+1990,New Jersey,131,130,12,94183,53407
+1990,New Mexico,91,14,0,11061,1458
+1990,New York,193,151,6,682199,152971
+1990,North Carolina,78,123,4,80245,19276
+1990,North Dakota,150,5,1,7551,5237
+1990,Ohio,289,207,3,113772,46671
+1990,Oklahoma,419,27,0,26863,6724
+1990,Oregon,50,11,3,22950,7212
+1990,Pennsylvania,300,163,6,172427,45083
+1990,Puerto Rico,15,10,0,19358,5431
+1990,Rhode Island,11,8,0,14673,7143
+1990,South Carolina,85,46,3,25217,10882
+1990,South Dakota,125,12,0,19109,1351
+1990,Tennessee,253,49,4,47403,10863
+1990,Texas,1184,80,4,170822,58587
+1990,Utah,55,8,1,13799,3851
+1990,Vermont,27,9,0,6051,2221
+1990,US Virgin Islands,0,1,0,,41
+1990,Virginia,178,56,3,69599,26781
+1990,Washington,94,39,5,39742,28642
+1990,West Virginia,180,15,1,17445,1918
+1990,Wisconsin,473,65,3,47507,17596
+1990,Wyoming,71,7,0,4649,913
+1991,Alabama,219,27,1,41191,4945
+1991,Alaska,8,2,0,4611,218
+1991,American Samoa,1,0,0,35,
+1991,Arizona,41,1,4,35570,73
+1991,Arkansas,262,18,7,23550,2358
+1991,California,480,118,13,352796,295107
+1991,Colorado,387,20,2,28111,8466
+1991,Connecticut,56,75,3,33161,41906
+1991,Delaware,42,6,2,74449,1939
+1991,District of Columbia,24,2,0,14820,475
+1991,Federated States of Micronesia,1,0,0,32,
+1991,Florida,421,94,4,138899,41546
+1991,Georgia,405,50,7,70992,14986
+1991,Guam,2,2,1,639,145
+1991,Hawaii,20,6,0,20765,7330
+1991,Idaho,22,3,1,9760,459
+1991,Illinois,1061,180,11,199140,45578
+1991,Indiana,284,92,0,59162,13726
+1991,Iowa,553,32,1,36341,4541
+1991,Kansas,528,33,1,29750,8715
+1991,Kentucky,320,58,1,42538,7537
+1991,Louisiana,226,44,3,37505,5718
+1991,Maine,21,32,2,8828,6112
+1991,Maryland,102,90,1,54727,19904
+1991,Massachusetts,73,240,1,91981,54256
+1991,Michigan,230,36,2,98798,29705
+1991,Minnesota,608,26,1,54907,6881
+1991,Mississippi,123,23,1,22140,2872
+1991,Missouri,532,65,2,65356,15013
+1991,Montana,145,9,1,7548,1246
+1991,Nebraska,389,17,4,21405,8142
+1991,Nevada,19,5,0,15059,3877
+1991,New Hampshire,32,33,1,8465,9884
+1991,New Jersey,117,114,2,95462,50093
+1991,New Mexico,83,13,1,12141,1221
+1991,New York,189,139,0,694828,137603
+1991,North Carolina,81,113,5,79609,17292
+1991,North Dakota,146,4,0,7689,5286
+1991,Ohio,281,193,5,119733,40628
+1991,Oklahoma,411,20,0,28252,5372
+1991,Oregon,51,10,1,25741,1869
+1991,Pennsylvania,289,151,1,171853,40992
+1991,Puerto Rico,14,10,0,16491,5346
+1991,Rhode Island,13,7,1,14412,6382
+1991,South Carolina,83,45,0,25567,10695
+1991,South Dakota,125,10,0,17452,1171
+1991,Tennessee,250,44,2,49091,9546
+1991,Texas,1122,68,2,168880,48864
+1991,Utah,55,6,2,13851,3018
+1991,Vermont,24,9,0,6027,2160
+1991,US Virgin Islands,0,1,0,,47
+1991,Virginia,174,51,2,68502,19109
+1991,Washington,93,36,2,39639,29304
+1991,West Virginia,169,12,0,18564,1228
+1991,Wisconsin,458,61,2,49042,17810
+1991,Wyoming,62,6,0,4825,812
+1992,Alabama,217,25,1,43845,4893
+1992,Alaska,8,2,0,4739,224
+1992,American Samoa,1,0,0,43,
+1992,Arizona,38,2,1,36264,180
+1992,Arkansas,259,18,1,25032,2641
+1992,California,456,104,1,329680,272529
+1992,Colorado,350,19,2,29588,4643
+1992,Connecticut,48,70,0,32840,40048
+1992,Delaware,40,6,1,77498,2063
+1992,District of Columbia,20,2,0,13662,465
+1992,Federated States of Micronesia,1,0,0,39,
+1992,Florida,407,88,3,147530,38245
+1992,Georgia,403,43,4,77613,13633
+1992,Guam,2,2,0,662,189
+1992,Hawaii,17,6,0,22437,7180
+1992,Idaho,20,3,0,10062,477
+1992,Illinois,1006,171,6,200875,45069
+1992,Indiana,270,89,0,59808,14209
+1992,Iowa,542,31,1,37357,4638
+1992,Kansas,508,31,0,30142,8476
+1992,Kentucky,311,56,3,43807,7275
+1992,Louisiana,221,40,0,39271,4494
+1992,Maine,21,31,1,8781,6037
+1992,Maryland,96,85,0,53083,15948
+1992,Massachusetts,61,227,0,94457,51851
+1992,Michigan,219,34,0,100288,29255
+1992,Minnesota,593,24,1,59838,6739
+1992,Mississippi,121,22,0,23093,2591
+1992,Missouri,510,61,1,67688,14796
+1992,Montana,120,9,2,7722,1319
+1992,Nebraska,374,16,2,22730,7091
+1992,Nevada,18,5,0,14397,3762
+1992,New Hampshire,28,32,0,7281,10232
+1992,New Jersey,106,106,0,99402,39463
+1992,New Mexico,84,13,1,12420,1213
+1992,New York,177,131,1,700055,127582
+1992,North Carolina,78,106,1,88369,15089
+1992,North Dakota,143,4,0,7899,6751
+1992,Ohio,271,183,0,124662,36580
+1992,Oklahoma,394,19,0,30432,5510
+1992,Oregon,48,9,0,25823,2025
+1992,Pennsylvania,281,137,4,182885,35159
+1992,Puerto Rico,13,9,0,19296,4267
+1992,Rhode Island,12,6,0,13324,5810
+1992,South Carolina,81,39,0,26190,10148
+1992,South Dakota,121,9,0,16404,968
+1992,Tennessee,251,38,3,52849,8228
+1992,Texas,1089,64,3,175486,47565
+1992,Utah,54,5,0,14344,1277
+1992,Vermont,22,9,0,5578,2239
+1992,US Virgin Islands,0,1,0,,49
+1992,Virginia,170,44,2,71268,14958
+1992,Washington,94,31,5,40826,28971
+1992,West Virginia,164,11,1,19362,1218
+1992,Wisconsin,445,57,0,52105,18072
+1992,Wyoming,63,6,1,5037,823
+1993,Alabama,214,21,0,46907,4182
+1993,Alaska,8,2,0,4979,219
+1993,American Samoa,1,0,0,50,
+1993,Arizona,37,2,1,37104,218
+1993,Arkansas,257,19,0,26051,3124
+1993,California,425,97,3,328493,268287
+1993,Colorado,322,16,3,34436,2179
+1993,Connecticut,46,68,0,32922,41784
+1993,Delaware,37,4,1,86780,1264
+1993,District of Columbia,18,2,0,13292,480
+1993,Federated States of Micronesia,1,0,0,57,
+1993,Florida,375,79,2,150389,32891
+1993,Georgia,399,39,4,90090,6601
+1993,Guam,2,2,0,630,207
+1993,Hawaii,17,6,0,22261,8364
+1993,Idaho,21,4,1,10942,498
+1993,Illinois,958,166,4,211980,43425
+1993,Indiana,239,84,2,61740,13677
+1993,Iowa,530,31,1,38717,4658
+1993,Kansas,490,25,1,30318,7305
+1993,Kentucky,309,55,2,45545,7310
+1993,Louisiana,217,39,0,40063,4465
+1993,Maine,20,31,0,8699,6378
+1993,Maryland,94,83,1,51993,16711
+1993,Massachusetts,61,224,1,97715,53017
+1993,Michigan,208,33,0,105956,29951
+1993,Minnesota,573,24,2,62292,6546
+1993,Mississippi,118,18,1,24419,2331
+1993,Missouri,490,60,1,68544,16445
+1993,Montana,117,9,0,7931,1422
+1993,Nebraska,361,15,2,24133,7590
+1993,Nevada,21,4,3,17998,3323
+1993,New Hampshire,26,30,0,7366,10328
+1993,New Jersey,100,101,1,100112,40250
+1993,New Mexico,81,12,0,12790,1253
+1993,New York,175,125,2,770459,117422
+1993,North Carolina,71,86,0,103973,11695
+1993,North Dakota,141,4,1,8121,7607
+1993,Ohio,263,172,2,132915,36561
+1993,Oklahoma,371,15,1,30975,5071
+1993,Oregon,45,8,0,27387,1829
+1993,Pennsylvania,261,135,0,190389,37622
+1993,Puerto Rico,12,8,0,21481,4556
+1993,Rhode Island,10,5,0,13527,4457
+1993,South Carolina,78,38,0,27691,9467
+1993,South Dakota,121,7,0,19185,788
+1993,Tennessee,250,32,4,57028,6323
+1993,Texas,1011,62,4,183953,42982
+1993,Utah,48,4,3,15392,989
+1993,Vermont,20,9,1,5831,2313
+1993,US Virgin Islands,0,1,0,,48
+1993,Virginia,165,43,0,74375,14346
+1993,Washington,87,29,2,41436,31537
+1993,West Virginia,148,11,0,19880,1281
+1993,Wisconsin,436,58,2,54241,19831
+1993,Wyoming,55,6,0,5154,856
+1994,Alabama,208,20,1,51346,2341
+1994,Alaska,8,2,0,5316,223
+1994,American Samoa,1,0,0,55,
+1994,Arizona,34,2,0,42943,298
+1994,Arkansas,257,17,1,27086,3292
+1994,California,404,88,1,345412,260889
+1994,Colorado,279,16,0,35265,2404
+1994,Connecticut,43,63,1,34679,39971
+1994,Delaware,39,4,3,93093,1435
+1994,District of Columbia,16,1,0,8917,256
+1994,Federated States of Micronesia,1,0,0,52,
+1994,Florida,356,80,2,164210,31042
+1994,Georgia,386,37,1,99535,6642
+1994,Guam,2,2,0,640,225
+1994,Hawaii,16,6,0,22390,10331
+1994,Idaho,19,4,0,12223,519
+1994,Illinois,906,161,4,224764,44870
+1994,Indiana,222,82,2,64606,14527
+1994,Iowa,517,33,2,39750,5349
+1994,Kansas,458,24,1,30662,7630
+1994,Kentucky,287,52,1,49034,5990
+1994,Louisiana,200,40,0,42175,4517
+1994,Maine,20,30,0,9506,6620
+1994,Maryland,93,82,0,87317,16480
+1994,Massachusetts,53,212,0,109149,50557
+1994,Michigan,200,31,2,116582,30542
+1994,Minnesota,563,22,2,61785,6581
+1994,Mississippi,111,17,0,25411,2489
+1994,Missouri,473,56,0,73051,16239
+1994,Montana,112,9,0,7847,1649
+1994,Nebraska,352,15,3,24340,8019
+1994,Nevada,22,2,2,23356,3376
+1994,New Hampshire,24,31,0,7568,11044
+1994,New Jersey,90,95,1,87555,40874
+1994,New Mexico,70,12,1,14172,1263
+1994,New York,167,120,1,875062,117079
+1994,North Carolina,68,74,1,117564,9703
+1994,North Dakota,139,4,0,8314,8551
+1994,Ohio,258,167,0,146750,37875
+1994,Oklahoma,350,12,0,33080,5368
+1994,Oregon,44,9,1,28892,2189
+1994,Pennsylvania,245,130,1,185402,37811
+1994,Puerto Rico,16,3,0,26662,217
+1994,Rhode Island,9,6,0,15733,6156
+1994,South Carolina,75,37,0,31182,8024
+1994,South Dakota,120,6,1,24354,757
+1994,Tennessee,251,30,7,60924,6959
+1994,Texas,980,60,1,188088,56354
+1994,Utah,44,4,0,17143,929
+1994,Vermont,20,8,0,5854,2365
+1994,US Virgin Islands,1,1,1,51,48
+1994,Virginia,164,38,2,75734,13524
+1994,Washington,86,27,1,44847,34379
+1994,West Virginia,122,10,0,20239,1399
+1994,Wisconsin,399,54,1,57817,21742
+1994,Wyoming,53,5,0,6624,342
+1995,Alabama,186,18,4,56322,2357
+1995,Alaska,8,2,0,5475,235
+1995,American Samoa,1,0,0,50,
+1995,Arizona,34,2,3,51394,433
+1995,Arkansas,243,17,1,29157,3407
+1995,California,383,78,3,368224,243867
+1995,Colorado,231,16,3,37357,2714
+1995,Connecticut,39,59,1,33999,38822
+1995,Delaware,41,4,2,110855,1720
+1995,District of Columbia,13,1,0,9837,265
+1995,Federated States of Micronesia,1,0,0,54,
+1995,Florida,333,70,4,150762,25562
+1995,Georgia,383,36,4,132672,6636
+1995,Guam,2,2,0,742,245
+1995,Hawaii,14,5,0,21723,6348
+1995,Idaho,19,4,0,12975,570
+1995,Illinois,864,150,14,238711,52977
+1995,Indiana,211,79,1,68808,14446
+1995,Iowa,491,32,1,42018,5934
+1995,Kansas,433,22,4,31428,7539
+1995,Kentucky,276,51,1,49638,7761
+1995,Louisiana,185,39,0,45244,4787
+1995,Maine,20,29,1,9036,7114
+1995,Maryland,91,79,0,68881,17440
+1995,Massachusetts,51,209,0,117887,50947
+1995,Michigan,180,30,1,118903,23847
+1995,Minnesota,525,22,0,70201,5680
+1995,Mississippi,110,16,2,27084,2689
+1995,Missouri,459,53,3,80481,16670
+1995,Montana,104,9,5,8194,1766
+1995,Nebraska,336,14,2,26688,8735
+1995,Nevada,25,2,3,26334,3342
+1995,New Hampshire,23,26,0,10061,9397
+1995,New Jersey,83,94,1,104285,47421
+1995,New Mexico,68,10,0,14774,1259
+1995,New York,166,112,3,922834,129496
+1995,North Carolina,61,65,2,180504,8906
+1995,North Dakota,127,4,1,8034,6687
+1995,Ohio,261,160,4,157797,47412
+1995,Oklahoma,342,13,0,34533,5790
+1995,Oregon,43,10,2,30438,10494
+1995,Pennsylvania,224,124,1,188412,40592
+1995,Puerto Rico,15,2,0,28966,189
+1995,Rhode Island,8,6,0,16968,6126
+1995,South Carolina,71,33,2,24589,7310
+1995,South Dakota,116,6,2,28615,924
+1995,Tennessee,240,25,4,66596,6849
+1995,Texas,935,58,2,202718,59652
+1995,Utah,45,3,2,19913,630
+1995,Vermont,20,8,0,5968,2678
+1995,US Virgin Islands,2,1,1,82,57
+1995,Virginia,157,32,1,77781,9083
+1995,Washington,86,23,3,49089,34704
+1995,West Virginia,118,10,3,21358,1471
+1995,Wisconsin,387,52,5,61381,23503
+1995,Wyoming,53,4,0,8349,303
+1996,Alabama,183,14,0,63221,1970
+1996,Alaska,8,2,0,5816,243
+1996,American Samoa,1,0,0,55,
+1996,Arizona,35,2,4,48052,515
+1996,Arkansas,234,16,1,30721,3412
+1996,California,360,66,3,417224,248123
+1996,Colorado,223,15,4,41012,2519
+1996,Connecticut,28,57,0,10881,39593
+1996,Delaware,40,5,2,119006,2162
+1996,District of Columbia,8,1,0,3411,261
+1996,Federated States of Micronesia,1,0,0,48,
+1996,Florida,289,57,8,160708,16804
+1996,Georgia,354,35,5,147075,5835
+1996,Guam,2,2,0,757,261
+1996,Hawaii,14,5,0,22066,6567
+1996,Idaho,17,4,1,6657,589
+1996,Illinois,833,141,9,247069,49828
+1996,Indiana,204,76,1,66537,15353
+1996,Iowa,467,30,7,42514,5906
+1996,Kansas,416,22,2,28607,7798
+1996,Kentucky,275,46,8,52685,7035
+1996,Louisiana,172,38,0,46966,4958
+1996,Maine,20,28,0,9024,7562
+1996,Maryland,90,71,1,38913,9807
+1996,Massachusetts,50,208,1,153975,53386
+1996,Michigan,176,26,5,112182,26474
+1996,Minnesota,519,23,7,72124,6093
+1996,Mississippi,111,14,2,28522,2642
+1996,Missouri,430,49,5,88301,15347
+1996,Montana,100,10,2,8670,1827
+1996,Nebraska,329,13,5,27764,8735
+1996,Nevada,26,1,3,32416,2772
+1996,New Hampshire,20,25,1,10724,9272
+1996,New Jersey,66,92,0,70031,48616
+1996,New Mexico,68,10,1,15416,1433
+1996,New York,160,105,1,1032230,121295
+1996,North Carolina,56,60,3,191424,7732
+1996,North Dakota,123,3,1,8544,5569
+1996,Ohio,257,159,2,172673,51882
+1996,Oklahoma,332,13,4,36134,6204
+1996,Oregon,43,9,4,22244,14283
+1996,Pennsylvania,217,122,2,243683,45178
+1996,Puerto Rico,14,2,0,29881,310
+1996,Rhode Island,8,6,1,6451,5569
+1996,South Carolina,79,34,7,26353,7721
+1996,South Dakota,117,5,2,29333,844
+1996,Tennessee,238,24,5,75930,3961
+1996,Texas,878,52,5,205184,62308
+1996,Utah,48,2,4,35969,571
+1996,Vermont,22,7,0,6221,2358
+1996,US Virgin Islands,2,1,0,82,57
+1996,Virginia,154,31,5,89893,15472
+1996,Washington,82,22,3,44646,37378
+1996,West Virginia,113,9,3,22267,1106
+1996,Wisconsin,364,52,4,65690,25181
+1996,Wyoming,54,4,1,8184,340
+1997,Alabama,175,12,1,101184,1979
+1997,Alaska,6,2,0,4848,252
+1997,American Samoa,1,0,0,52,
+1997,Arizona,41,2,7,39330,600
+1997,Arkansas,226,13,7,28734,3446
+1997,California,336,58,10,474812,273609
+1997,Colorado,215,12,5,33875,2487
+1997,Connecticut,26,52,0,4772,38828
+1997,Delaware,35,6,0,131572,3543
+1997,District of Columbia,6,1,0,1152,270
+1997,Federated States of Micronesia,1,0,0,48,
+1997,Florida,266,47,9,116932,18300
+1997,Georgia,353,32,12,69244,5912
+1997,Guam,2,2,0,849,276
+1997,Hawaii,14,4,0,22891,7951
+1997,Idaho,17,4,4,1427,675
+1997,Illinois,784,129,9,265401,45082
+1997,Indiana,185,71,3,66523,15060
+1997,Iowa,453,26,6,43307,4931
+1997,Kansas,403,19,0,31317,8276
+1997,Kentucky,271,42,8,50998,6789
+1997,Louisiana,158,34,4,46726,4084
+1997,Maine,17,28,0,4921,9067
+1997,Maryland,83,65,0,35196,8321
+1997,Massachusetts,46,200,1,123437,56647
+1997,Michigan,163,23,7,118829,25970
+1997,Minnesota,520,22,6,131877,2352
+1997,Mississippi,107,13,0,34363,1437
+1997,Missouri,404,46,8,63418,6947
+1997,Montana,96,9,1,9029,1950
+1997,Nebraska,326,13,3,25855,9229
+1997,Nevada,25,0,2,25812,
+1997,New Hampshire,21,21,2,11687,9910
+1997,New Jersey,71,87,6,79904,46283
+1997,New Mexico,58,10,2,11307,1831
+1997,New York,153,97,2,1119205,115108
+1997,North Carolina,61,58,9,433190,7939
+1997,North Dakota,117,3,1,8938,955
+1997,Ohio,235,150,2,230595,59411
+1997,Oklahoma,320,12,2,34071,6395
+1997,Oregon,41,7,1,5778,14792
+1997,Pennsylvania,212,117,4,267581,52320
+1997,Puerto Rico,13,1,0,33655,30
+1997,Rhode Island,9,6,1,77287,1552
+1997,South Carolina,80,31,5,17476,7949
+1997,South Dakota,106,5,3,30324,886
+1997,Tennessee,232,24,6,75068,4301
+1997,Texas,839,49,12,235098,48233
+1997,Utah,49,2,4,39601,1265
+1997,Vermont,21,5,0,7113,870
+1997,US Virgin Islands,2,1,0,83,54
+1997,Virginia,151,28,2,77805,15927
+1997,Washington,79,20,6,11647,42606
+1997,West Virginia,100,8,0,21598,1102
+1997,Wisconsin,360,47,4,72479,21841
+1997,Wyoming,53,4,1,8310,358
+1998,Alabama,160,12,1,140861,2183
+1998,Alaska,6,2,0,5147,259
+1998,American Samoa,1,0,0,56,
+1998,Arizona,43,3,6,42261,688
+1998,Arkansas,202,12,2,25128,3347
+1998,California,335,49,18,515969,287430
+1998,Colorado,195,11,5,36142,982
+1998,Connecticut,28,49,4,6494,40572
+1998,Delaware,35,5,3,131525,4721
+1998,District of Columbia,7,1,1,1346,267
+1998,Federated States of Micronesia,1,0,0,48,
+1998,Florida,250,42,12,81197,17878
+1998,Georgia,349,28,15,76668,6726
+1998,Guam,2,2,0,803,283
+1998,Hawaii,12,3,0,24150,6783
+1998,Idaho,17,3,0,1810,533
+1998,Illinois,745,124,7,297307,49842
+1998,Indiana,169,69,3,73367,15551
+1998,Iowa,443,23,5,46594,3186
+1998,Kansas,393,18,3,34013,8346
+1998,Kentucky,261,40,3,52309,3537
+1998,Louisiana,150,33,5,48963,4092
+1998,Maine,17,28,0,5001,10391
+1998,Maryland,80,66,1,44547,8004
+1998,Massachusetts,44,190,1,137540,61424
+1998,Michigan,165,24,7,117213,30830
+1998,Minnesota,514,22,5,147791,2474
+1998,Mississippi,96,12,3,26897,1358
+1998,Missouri,382,42,3,79579,6626
+1998,Montana,89,5,1,9882,1498
+1998,Nebraska,315,13,2,27968,14299
+1998,Nevada,27,0,3,27577,
+1998,New Hampshire,19,20,0,16191,8070
+1998,New Jersey,72,78,5,96871,43028
+1998,New Mexico,58,10,3,15272,2378
+1998,New York,153,91,2,1145018,120214
+1998,North Carolina,68,55,8,665756,8161
+1998,North Dakota,114,3,0,10834,917
+1998,Ohio,220,140,3,267360,59726
+1998,Oklahoma,309,12,1,35637,7883
+1998,Oregon,42,7,4,6294,27770
+1998,Pennsylvania,197,116,2,198352,60779
+1998,Puerto Rico,12,0,0,41419,
+1998,Rhode Island,7,6,0,90523,1695
+1998,South Carolina,77,30,6,18974,7994
+1998,South Dakota,104,4,0,29719,893
+1998,Tennessee,204,25,3,102552,5582
+1998,Texas,799,53,12,179694,52863
+1998,Utah,50,3,3,45217,1306
+1998,Vermont,21,5,0,7602,938
+1998,US Virgin Islands,2,1,0,90,55
+1998,Virginia,152,22,9,75001,15714
+1998,Washington,77,22,5,12684,50635
+1998,West Virginia,89,7,3,23540,775
+1998,Wisconsin,344,45,1,81706,16571
+1998,Wyoming,52,4,0,10146,364
+1999,Alabama,156,12,2,177727,2031
+1999,Alaska,6,2,0,5431,277
+1999,American Samoa,1,0,0,61,
+1999,Arizona,44,3,3,47665,935
+1999,Arkansas,195,10,2,26725,3364
+1999,California,325,46,10,286743,311630
+1999,Colorado,189,11,3,41658,1106
+1999,Connecticut,24,47,2,3156,43459
+1999,Delaware,34,4,2,133335,9144
+1999,District of Columbia,6,1,0,649,260
+1999,Federated States of Micronesia,1,0,0,52,
+1999,Florida,272,47,37,86255,20607
+1999,Georgia,345,28,14,86244,8056
+1999,Guam,2,2,0,789,286
+1999,Hawaii,10,3,0,23568,7079
+1999,Idaho,17,2,0,2114,504
+1999,Illinois,725,119,16,328727,49987
+1999,Indiana,158,68,3,65040,15969
+1999,Iowa,440,24,8,44897,3646
+1999,Kansas,387,17,3,34762,10284
+1999,Kentucky,248,38,2,51438,3318
+1999,Louisiana,153,33,9,50781,4285
+1999,Maine,16,28,0,5118,11117
+1999,Maryland,77,64,1,45384,8349
+1999,Massachusetts,45,185,0,169672,60451
+1999,Michigan,172,23,7,123780,30973
+1999,Minnesota,497,22,5,157436,2724
+1999,Mississippi,99,8,5,29515,838
+1999,Missouri,365,42,5,80377,7099
+1999,Montana,85,5,0,10138,1570
+1999,Nebraska,301,14,1,28534,15731
+1999,Nevada,27,2,3,32137,595
+1999,New Hampshire,19,19,1,22046,8578
+1999,New Jersey,75,72,10,107881,41940
+1999,New Mexico,54,10,1,15954,2869
+1999,New York,150,88,5,1170268,130814
+1999,North Carolina,71,46,3,936935,6465
+1999,North Dakota,114,3,0,11578,905
+1999,Ohio,219,135,3,309241,69470
+1999,Oklahoma,300,10,2,39628,6753
+1999,Oregon,44,6,3,7155,2697
+1999,Pennsylvania,193,116,8,195328,66975
+1999,Puerto Rico,12,0,1,46164,
+1999,Rhode Island,6,6,0,102991,1802
+1999,South Carolina,77,31,6,20760,8963
+1999,South Dakota,102,4,0,32015,988
+1999,Tennessee,201,25,8,90421,6305
+1999,Texas,754,53,8,181144,58994
+1999,Utah,51,4,3,59231,1052
+1999,Vermont,20,5,0,7600,991
+1999,US Virgin Islands,2,1,0,97,56
+1999,Virginia,147,21,13,80683,22077
+1999,Washington,80,23,8,13305,54961
+1999,West Virginia,82,7,2,23085,839
+1999,Wisconsin,337,43,3,74227,17988
+1999,Wyoming,50,4,1,7491,366
+2000,Alabama,158,12,4,181456,2217
+2000,Alaska,6,2,0,6174,304
+2000,American Samoa,1,0,0,61,
+2000,Arizona,45,4,7,61830,826
+2000,Arkansas,185,9,3,25677,3272
+2000,California,304,46,8,320007,353531
+2000,Colorado,181,10,2,46551,838
+2000,Connecticut,23,46,0,3414,46185
+2000,Delaware,33,6,1,151687,12743
+2000,District of Columbia,6,1,0,754,255
+2000,Federated States of Micronesia,1,0,0,49,
+2000,Florida,265,46,16,58881,23739
+2000,Georgia,338,23,17,168190,7076
+2000,Guam,2,2,0,794,280
+2000,Hawaii,8,2,0,24393,6469
+2000,Idaho,18,2,1,2507,590
+2000,Illinois,711,117,13,355510,39330
+2000,Indiana,153,66,3,84622,16863
+2000,Iowa,431,25,5,44588,4409
+2000,Kansas,376,17,2,37881,11452
+2000,Kentucky,233,34,6,52511,3141
+2000,Louisiana,149,33,1,51651,4486
+2000,Maine,15,26,0,7734,7316
+2000,Maryland,74,63,2,46666,8496
+2000,Massachusetts,43,186,0,111334,62321
+2000,Michigan,169,21,5,138989,31025
+2000,Minnesota,491,22,10,187086,2880
+2000,Mississippi,101,8,5,34023,1030
+2000,Missouri,362,39,4,64511,7076
+2000,Montana,84,5,0,10945,1548
+2000,Nebraska,276,15,1,30100,15071
+2000,Nevada,32,2,5,37718,942
+2000,New Hampshire,16,19,0,22352,9294
+2000,New Jersey,81,71,8,100823,42308
+2000,New Mexico,54,10,5,15364,3205
+2000,New York,148,82,3,1304240,132403
+2000,North Carolina,75,43,9,981790,6228
+2000,North Dakota,110,3,0,17603,912
+2000,Ohio,211,128,3,363180,72335
+2000,Oklahoma,286,8,1,43215,6541
+2000,Oregon,42,5,3,17257,2215
+2000,Pennsylvania,187,116,1,189582,75746
+2000,Puerto Rico,12,0,0,52278,
+2000,Rhode Island,7,6,1,182090,1944
+2000,South Carolina,79,29,4,23620,8037
+2000,South Dakota,97,4,1,37238,1070
+2000,Tennessee,197,24,8,86863,5135
+2000,Texas,709,50,3,166352,67028
+2000,Utah,56,5,6,102924,1540
+2000,Vermont,18,5,0,7592,1029
+2000,US Virgin Islands,2,0,0,129,
+2000,Virginia,143,19,3,59617,31572
+2000,Washington,80,22,4,19400,52716
+2000,West Virginia,70,7,1,17455,884
+2000,Wisconsin,315,39,5,78813,19100
+2000,Wyoming,46,4,0,7490,387
+2001,Alabama,158,12,3,189687,2334
+2001,Alaska,6,2,0,6272,334
+2001,American Samoa,1,0,0,63,
+2001,Arizona,43,3,4,43794,425
+2001,Arkansas,178,9,0,28165,3399
+2001,California,301,42,16,360841,407312
+2001,Colorado,176,10,5,49975,909
+2001,Connecticut,25,44,3,3776,47280
+2001,Delaware,34,7,2,163224,25313
+2001,District of Columbia,4,1,0,430,259
+2001,Federated States of Micronesia,1,0,0,58,
+2001,Florida,261,45,11,62194,26610
+2001,Georgia,324,23,9,175533,7993
+2001,Guam,2,2,0,763,257
+2001,Hawaii,8,2,0,23417,6572
+2001,Idaho,17,3,1,2840,808
+2001,Illinois,692,113,4,435928,38383
+2001,Indiana,154,63,2,113666,14083
+2001,Iowa,417,24,3,47387,4927
+2001,Kansas,373,17,4,36503,11946
+2001,Kentucky,230,28,5,55736,2919
+2001,Louisiana,143,32,0,42805,4700
+2001,Maine,15,24,0,8492,7831
+2001,Maryland,74,59,1,49155,7977
+2001,Massachusetts,43,182,1,116973,68261
+2001,Michigan,162,19,6,163832,11259
+2001,Minnesota,481,23,3,107333,3120
+2001,Mississippi,99,8,0,35443,971
+2001,Missouri,351,36,1,71322,5387
+2001,Montana,82,4,1,13945,418
+2001,Nebraska,275,15,3,30882,15718
+2001,Nevada,34,2,2,34327,1051
+2001,New Hampshire,15,19,0,25050,10386
+2001,New Jersey,80,71,2,74057,47268
+2001,New Mexico,53,10,1,15108,3587
+2001,New York,141,79,2,1351482,146407
+2001,North Carolina,75,40,3,956109,6403
+2001,North Dakota,104,3,0,18699,955
+2001,Ohio,201,123,0,471090,80683
+2001,Oklahoma,283,6,1,46059,6924
+2001,Oregon,33,5,0,17385,2792
+2001,Pennsylvania,180,114,4,176180,97400
+2001,Puerto Rico,12,0,0,59501,
+2001,Rhode Island,8,7,1,205511,2115
+2001,South Carolina,77,26,3,26838,7063
+2001,South Dakota,93,4,0,51078,1102
+2001,Tennessee,189,24,5,100111,5824
+2001,Texas,687,49,6,144677,54663
+2001,Utah,55,4,3,131250,1521
+2001,Vermont,18,5,0,7906,1083
+2001,US Virgin Islands,2,0,0,114,
+2001,Virginia,138,16,1,69893,36924
+2001,Washington,76,22,1,21858,50681
+2001,West Virginia,72,7,2,18116,954
+2001,Wisconsin,281,41,2,82425,20943
+2001,Wyoming,45,4,0,7034,349
+2002,Alabama,151,12,0,201363,2225
+2002,Alaska,6,2,0,6844,338
+2002,American Samoa,1,0,0,76,
+2002,Arizona,43,3,3,48365,523
+2002,Arkansas,169,8,0,31875,3552
+2002,California,286,39,9,428718,424356
+2002,Colorado,169,10,2,47774,2582
+2002,Connecticut,26,41,2,3778,50658
+2002,Delaware,28,7,0,150872,42740
+2002,District of Columbia,4,1,0,499,251
+2002,Federated States of Micronesia,1,0,0,86,
+2002,Florida,260,41,6,72084,27854
+2002,Georgia,319,22,10,184921,7396
+2002,Guam,2,1,0,814,83
+2002,Hawaii,7,2,0,23319,7077
+2002,Idaho,17,3,0,3302,912
+2002,Illinois,677,110,2,486432,32042
+2002,Indiana,151,59,0,114124,14581
+2002,Iowa,410,23,2,49806,5310
+2002,Kansas,363,17,1,39212,12150
+2002,Kentucky,221,28,1,52068,3380
+2002,Louisiana,140,32,0,45116,4935
+2002,Maine,15,24,0,27754,8386
+2002,Maryland,73,56,0,50033,8558
+2002,Massachusetts,39,175,1,131667,70297
+2002,Michigan,160,20,2,153143,13259
+2002,Minnesota,465,22,2,107867,3308
+2002,Mississippi,97,8,1,37244,967
+2002,Missouri,349,33,3,74775,5553
+2002,Montana,80,4,1,13781,489
+2002,Nebraska,268,13,2,31970,16290
+2002,Nevada,34,2,2,39164,1361
+2002,New Hampshire,14,18,0,17885,11455
+2002,New Jersey,82,68,3,84559,53003
+2002,New Mexico,51,9,0,16469,2377
+2002,New York,136,75,5,1488691,130868
+2002,North Carolina,71,37,1,1000784,6106
+2002,North Dakota,104,3,0,18558,981
+2002,Ohio,198,117,2,553886,45972
+2002,Oklahoma,274,6,2,47321,8946
+2002,Oregon,32,5,2,17928,2886
+2002,Pennsylvania,173,110,1,177614,107847
+2002,Puerto Rico,11,0,0,67186,
+2002,Rhode Island,7,7,0,198513,2264
+2002,South Carolina,77,25,1,29233,7583
+2002,South Dakota,93,4,0,73138,1220
+2002,Tennessee,192,21,4,110006,5446
+2002,Texas,669,46,6,157396,59510
+2002,Utah,56,4,2,136547,1662
+2002,Vermont,15,5,0,6069,1146
+2002,US Virgin Islands,2,0,0,121,
+2002,Virginia,130,16,4,84156,67167
+2002,Washington,80,22,5,24502,47733
+2002,West Virginia,69,7,0,19246,1047
+2002,Wisconsin,273,41,0,81116,22022
+2002,Wyoming,47,3,1,7073,362
+2003,Alabama,151,11,3,212616,2134
+2003,Alaska,5,2,0,3502,361
+2003,American Samoa,1,0,0,73,
+2003,Arizona,46,4,6,59954,819
+2003,Arkansas,163,7,0,36186,1942
+2003,California,281,37,17,494709,468262
+2003,Colorado,169,11,4,32689,2658
+2003,Connecticut,24,39,0,6048,49837
+2003,Delaware,27,7,1,159335,56847
+2003,District of Columbia,4,1,0,608,212
+2003,Federated States of Micronesia,1,0,0,83,
+2003,Florida,262,42,10,79301,31389
+2003,Georgia,323,22,13,205406,8695
+2003,Guam,2,1,0,829,86
+2003,Hawaii,6,2,0,24393,7536
+2003,Idaho,15,3,0,3691,1037
+2003,Illinois,664,105,2,538582,36782
+2003,Indiana,148,58,1,102324,15106
+2003,Iowa,400,22,1,49922,6009
+2003,Kansas,362,18,1,40982,12074
+2003,Kentucky,217,26,1,44446,3020
+2003,Louisiana,139,31,0,48944,4786
+2003,Maine,16,24,1,31243,9023
+2003,Maryland,70,52,2,33958,8784
+2003,Massachusetts,37,172,0,141237,72930
+2003,Michigan,158,20,0,180810,15854
+2003,Minnesota,464,22,8,105090,3590
+2003,Mississippi,95,8,0,39059,996
+2003,Missouri,345,32,2,81543,5294
+2003,Montana,77,3,1,13254,279
+2003,Nebraska,259,11,0,30206,15449
+2003,Nevada,35,2,1,57931,1275
+2003,New Hampshire,13,18,0,17048,12615
+2003,New Jersey,79,67,1,94267,57907
+2003,New Mexico,51,9,0,17899,2631
+2003,New York,135,71,0,1595462,138204
+2003,North Carolina,68,36,2,1095396,6407
+2003,North Dakota,101,3,0,19780,982
+2003,Ohio,191,113,0,595576,51927
+2003,Oklahoma,273,5,1,47334,9448
+2003,Oregon,35,3,2,19339,2056
+2003,Pennsylvania,169,101,3,179063,118012
+2003,Puerto Rico,11,0,0,78474,
+2003,Rhode Island,8,7,1,214056,2426
+2003,South Carolina,75,22,1,33759,6951
+2003,South Dakota,90,4,0,84191,1229
+2003,Tennessee,188,20,4,112921,5651
+2003,Texas,653,44,9,136451,63735
+2003,Utah,60,4,6,149339,1565
+2003,Vermont,14,5,0,6232,1221
+2003,US Virgin Islands,2,0,0,146,
+2003,Virginia,125,16,3,107562,74033
+2003,Washington,78,22,0,26318,52078
+2003,West Virginia,67,7,1,17802,1176
+2003,Wisconsin,272,39,1,88449,20955
+2003,Wyoming,43,3,0,5183,379
+2004,Alabama,153,11,4,234972,2325
+2004,Alaska,5,2,0,3521,372
+2004,American Samoa,1,0,0,87,
+2004,Arizona,45,4,1,58624,697
+2004,Arkansas,161,7,0,38802,1885
+2004,California,263,33,12,279987,558945
+2004,Colorado,166,11,4,36523,2871
+2004,Connecticut,23,34,1,23731,36996
+2004,Delaware,27,7,1,339797,96477
+2004,District of Columbia,5,1,1,721,177
+2004,Federated States of Micronesia,1,0,0,79,
+2004,Florida,256,39,14,89238,38094
+2004,Georgia,325,19,14,216155,8535
+2004,Guam,2,1,0,870,83
+2004,Hawaii,6,2,0,26194,7981
+2004,Idaho,14,3,0,4234,1228
+2004,Illinois,645,101,3,300819,39816
+2004,Indiana,140,57,1,87187,15553
+2004,Iowa,395,19,0,45969,5123
+2004,Kansas,355,17,0,45340,12479
+2004,Kentucky,214,23,2,48711,2755
+2004,Louisiana,138,28,1,54921,4856
+2004,Maine,16,23,0,33793,9212
+2004,Maryland,67,49,3,37126,9100
+2004,Massachusetts,36,164,0,162221,61968
+2004,Michigan,153,20,2,176066,18563
+2004,Minnesota,457,21,5,60028,3456
+2004,Mississippi,94,8,0,41082,968
+2004,Missouri,342,31,3,86194,5592
+2004,Montana,77,3,0,14369,276
+2004,Nebraska,252,11,0,30547,15561
+2004,Nevada,36,2,2,54420,1666
+2004,New Hampshire,12,18,0,17540,13622
+2004,New Jersey,75,64,1,104546,63173
+2004,New Mexico,49,9,0,12870,2952
+2004,New York,132,68,4,1010074,156066
+2004,North Carolina,73,35,7,1295543,6685
+2004,North Dakota,100,3,1,14381,1032
+2004,Ohio,181,109,0,1525684,54035
+2004,Oklahoma,269,5,1,46513,9909
+2004,Oregon,38,2,4,22995,606
+2004,Pennsylvania,165,97,5,200019,130960
+2004,Puerto Rico,10,0,0,95002,
+2004,Rhode Island,8,7,0,243539,2530
+2004,South Carolina,75,21,1,37390,7086
+2004,South Dakota,87,4,0,441131,1323
+2004,Tennessee,188,20,6,127742,5752
+2004,Texas,639,42,8,151467,63988
+2004,Utah,62,5,4,151652,41998
+2004,Vermont,14,5,0,6570,1296
+2004,US Virgin Islands,2,0,0,159,
+2004,Virginia,125,15,4,137331,83889
+2004,Washington,77,21,2,26322,52181
+2004,West Virginia,66,6,0,18981,864
+2004,Wisconsin,270,38,0,95028,23333
+2004,Wyoming,41,3,0,5296,393
+2005,Alabama,150,11,4,216238,3933
+2005,Alaska,5,2,0,3686,416
+2005,American Samoa,1,0,0,102,
+2005,Arizona,48,4,4,80451,799
+2005,Arkansas,154,7,2,42324,2037
+2005,California,274,29,26,320279,336058
+2005,Colorado,161,11,1,40824,3095
+2005,Connecticut,24,34,1,26146,39693
+2005,Delaware,27,8,1,343654,127222
+2005,District of Columbia,6,1,1,927,167
+2005,Federated States of Micronesia,1,0,0,81,
+2005,Florida,262,38,18,97524,44718
+2005,Georgia,331,18,13,265501,8946
+2005,Guam,2,1,0,933,82
+2005,Hawaii,5,2,0,28154,8085
+2005,Idaho,15,3,1,5087,1389
+2005,Illinois,611,96,10,334962,42185
+2005,Indiana,131,55,1,85823,15910
+2005,Iowa,392,19,3,48262,5486
+2005,Kansas,354,17,2,48236,12312
+2005,Kentucky,205,22,1,50048,2536
+2005,Louisiana,136,28,1,67434,5243
+2005,Maine,14,23,0,37735,9961
+2005,Maryland,65,48,1,41087,9645
+2005,Massachusetts,35,159,0,168485,62646
+2005,Michigan,156,18,4,191174,21011
+2005,Minnesota,444,22,6,62753,3767
+2005,Mississippi,93,7,0,46973,967
+2005,Missouri,342,31,6,92067,6023
+2005,Montana,78,3,2,15631,285
+2005,Nebraska,248,10,1,32446,4400
+2005,Nevada,37,3,2,59415,332579
+2005,New Hampshire,9,18,0,4187,15210
+2005,New Jersey,72,64,4,86844,70944
+2005,New Mexico,48,8,0,13590,3140
+2005,New York,134,71,6,1067456,131261
+2005,North Carolina,74,34,3,1700525,7335
+2005,North Dakota,96,3,0,15630,1088
+2005,Ohio,175,103,2,1583424,50482
+2005,Oklahoma,267,6,1,51552,10525
+2005,Oregon,38,2,2,25342,585
+2005,Pennsylvania,161,93,4,241452,142246
+2005,Puerto Rico,10,0,0,104064,
+2005,Rhode Island,7,6,1,27141,2615
+2005,South Carolina,74,21,3,41073,7655
+2005,South Dakota,88,4,1,469818,1418
+2005,Tennessee,186,18,7,77465,4905
+2005,Texas,623,38,5,173165,64476
+2005,Utah,63,6,4,161745,63691
+2005,Vermont,14,5,0,6922,1373
+2005,US Virgin Islands,2,0,0,158,
+2005,Virginia,128,16,4,168761,100643
+2005,Washington,78,18,4,38165,19664
+2005,West Virginia,64,6,1,20120,898
+2005,Wisconsin,265,37,3,108136,20154
+2005,Wyoming,40,3,0,5770,414
+2006,Alabama,148,11,4,228248,5013
+2006,Alaska,5,2,0,3836,438
+2006,American Samoa,1,0,0,116,
+2006,Arizona,52,3,8,17963,973
+2006,Arkansas,149,7,0,46463,2034
+2006,California,279,25,23,350267,223325
+2006,Colorado,153,11,1,43934,3235
+2006,Connecticut,24,33,2,22036,41277
+2006,Delaware,26,8,1,452693,106860
+2006,District of Columbia,5,2,0,998,189
+2006,Federated States of Micronesia,1,0,0,78,
+2006,Florida,269,37,21,113036,52778
+2006,Georgia,333,19,21,276268,8430
+2006,Guam,2,1,0,923,84
+2006,Hawaii,7,2,2,29365,8110
+2006,Idaho,16,3,1,5354,1570
+2006,Illinois,592,93,7,338793,42089
+2006,Indiana,122,50,1,60133,11620
+2006,Iowa,383,18,2,50579,5981
+2006,Kansas,346,16,1,47038,12185
+2006,Kentucky,198,22,3,42959,2772
+2006,Louisiana,139,27,3,71173,5198
+2006,Maine,14,22,0,46130,10150
+2006,Maryland,65,47,1,44148,10013
+2006,Massachusetts,36,158,1,178581,66112
+2006,Michigan,154,17,2,209933,21546
+2006,Minnesota,426,22,2,76029,4010
+2006,Mississippi,92,6,1,49822,791
+2006,Missouri,337,31,5,99413,7502
+2006,Montana,80,3,2,16748,311
+2006,Nebraska,244,10,1,34985,4641
+2006,Nevada,35,3,2,1069111,347199
+2006,New Hampshire,9,17,1,3856,15805
+2006,New Jersey,69,62,4,60097,79600
+2006,New Mexico,47,7,0,14733,3016
+2006,New York,129,70,3,394091,130861
+2006,North Carolina,77,33,9,1905752,7849
+2006,North Dakota,93,3,0,17252,1163
+2006,Ohio,176,100,3,1821269,53450
+2006,Oklahoma,258,6,0,55697,11602
+2006,Oregon,38,2,1,34844,600
+2006,Pennsylvania,159,92,4,247170,167875
+2006,Puerto Rico,10,0,0,99144,
+2006,Rhode Island,7,6,0,26924,2715
+2006,South Carolina,72,23,6,37385,8079
+2006,South Dakota,85,4,0,497501,1528
+2006,Tennessee,183,18,5,83482,5150
+2006,Texas,608,42,6,181855,74089
+2006,Utah,63,6,1,220909,71459
+2006,Vermont,14,5,0,7032,1578
+2006,US Virgin Islands,3,0,1,179,
+2006,Virginia,111,15,5,168916,78372
+2006,Washington,82,17,8,44797,20666
+2006,West Virginia,64,6,0,20332,924
+2006,Wisconsin,265,37,1,120761,20850
+2006,Wyoming,42,3,3,6613,446
+2007,Alabama,149,11,5,242935,5663
+2007,Alaska,4,2,0,3954,448
+2007,American Samoa,1,0,0,118,
+2007,Arizona,55,2,9,18497,523
+2007,Arkansas,143,7,0,49028,2629
+2007,California,288,24,21,377170,75183
+2007,Colorado,148,11,5,47746,3205
+2007,Connecticut,24,32,0,24424,40439
+2007,Delaware,25,8,1,485131,120038
+2007,District of Columbia,6,2,0,1522,200
+2007,Federated States of Micronesia,1,0,0,77,
+2007,Florida,281,36,24,112921,47266
+2007,Georgia,332,20,11,279655,5059
+2007,Guam,2,1,0,987,92
+2007,Hawaii,7,2,0,30078,8024
+2007,Idaho,16,3,1,5997,1598
+2007,Illinois,581,89,8,351044,44517
+2007,Indiana,114,48,0,60230,11601
+2007,Iowa,372,19,0,52696,6911
+2007,Kansas,340,17,3,50564,12039
+2007,Kentucky,186,20,0,45500,2669
+2007,Louisiana,136,26,0,44158,5368
+2007,Maine,13,21,0,70140,10940
+2007,Maryland,55,42,1,29726,10379
+2007,Massachusetts,31,150,0,169171,68866
+2007,Michigan,148,16,3,143817,21976
+2007,Minnesota,420,23,3,99518,5649
+2007,Mississippi,91,6,0,53606,801
+2007,Missouri,331,30,1,106053,8377
+2007,Montana,76,3,2,17270,323
+2007,Nebraska,237,11,1,37145,5353
+2007,Nevada,39,5,8,1280703,398849
+2007,New Hampshire,8,16,1,3853,6017
+2007,New Jersey,69,58,7,58471,89261
+2007,New Mexico,48,5,0,16552,2181
+2007,New York,127,68,8,338989,153569
+2007,North Carolina,79,33,4,2176257,8450
+2007,North Dakota,95,2,2,19138,1243
+2007,Ohio,167,98,3,1953856,55009
+2007,Oklahoma,254,5,0,59367,13482
+2007,Oregon,37,3,1,37048,628
+2007,Pennsylvania,154,92,6,307516,171243
+2007,Puerto Rico,10,0,0,100697,
+2007,Rhode Island,7,6,0,168716,3245
+2007,South Carolina,69,24,2,45749,7204
+2007,South Dakota,85,4,1,570047,1529
+2007,Tennessee,185,18,5,88807,5536
+2007,Texas,612,47,18,261544,84293
+2007,Utah,61,7,0,282551,83333
+2007,Vermont,11,5,0,6654,1590
+2007,US Virgin Islands,3,0,0,194,
+2007,Virginia,104,15,4,181336,194047
+2007,Washington,80,17,3,52326,22720
+2007,West Virginia,62,6,0,22112,898
+2007,Wisconsin,260,36,4,131203,21103
+2007,Wyoming,40,3,0,7336,466
+2008,Alabama,148,9,3,266206,5733
+2008,Alaska,5,2,0,31009,475
+2008,American Samoa,1,0,0,136,
+2008,Arizona,55,2,3,15654,539
+2008,Arkansas,137,6,0,50155,2787
+2008,California,288,22,9,408004,26966
+2008,Colorado,142,11,3,49847,3456
+2008,Connecticut,25,33,2,24759,49713
+2008,Delaware,24,7,0,437185,115533
+2008,District of Columbia,5,1,0,1385,183
+2008,Federated States of Micronesia,1,0,0,86,
+2008,Florida,270,37,9,116359,51052
+2008,Georgia,314,20,10,293283,7038
+2008,Guam,2,1,0,1003,92
+2008,Hawaii,7,2,0,30385,6660
+2008,Idaho,16,3,1,6448,1623
+2008,Illinois,570,85,2,332563,34211
+2008,Indiana,111,47,1,58668,11701
+2008,Iowa,361,18,0,56207,7287
+2008,Kansas,331,17,0,50745,12236
+2008,Kentucky,179,19,0,48167,2797
+2008,Louisiana,134,26,1,48918,5789
+2008,Maine,8,23,0,27623,12573
+2008,Maryland,53,42,1,28133,12089
+2008,Massachusetts,28,147,1,194958,73633
+2008,Michigan,143,16,0,108049,20929
+2008,Minnesota,408,23,1,72265,5818
+2008,Mississippi,90,5,1,56325,790
+2008,Missouri,321,31,2,116219,12756
+2008,Montana,74,3,0,18740,365
+2008,Nebraska,231,11,0,40438,8059
+2008,Nevada,37,4,2,1255565,97692
+2008,New Hampshire,8,17,2,2294,8602
+2008,New Jersey,68,58,5,55641,103710
+2008,New Mexico,49,5,1,17239,2179
+2008,New York,129,67,5,590640,159699
+2008,North Carolina,79,31,6,2340435,8873
+2008,North Dakota,94,2,0,20600,1381
+2008,Ohio,156,96,0,2432916,55561
+2008,Oklahoma,248,5,1,64534,15222
+2008,Oregon,37,3,1,34636,670
+2008,Pennsylvania,145,87,3,257114,157163
+2008,Puerto Rico,10,0,0,99237,
+2008,Rhode Island,7,6,0,169779,3389
+2008,South Carolina,66,22,1,48281,7663
+2008,South Dakota,83,4,0,651473,1693
+2008,Tennessee,181,17,1,92845,5806
+2008,Texas,594,50,5,273428,91561
+2008,Utah,63,6,3,298735,53096
+2008,Vermont,9,6,0,3515,5512
+2008,US Virgin Islands,2,0,0,163,
+2008,Virginia,103,15,3,391406,184605
+2008,Washington,81,16,1,55567,24341
+2008,West Virginia,61,5,0,24171,822
+2008,Wisconsin,249,34,1,136816,21892
+2008,Wyoming,36,3,0,6189,516
+2009,Alabama,144,7,0,239707,870
+2009,Alaska,4,2,0,4341,461
+2009,American Samoa,1,0,0,150,
+2009,Arizona,42,2,0,14519,526
+2009,Arkansas,128,6,0,52731,2756
+2009,California,271,22,2,408312,43051
+2009,Colorado,135,10,2,47728,3782
+2009,Connecticut,23,32,0,25537,52013
+2009,Delaware,24,7,0,714267,118538
+2009,District of Columbia,5,1,0,1491,157
+2009,Federated States of Micronesia,1,0,0,85,
+2009,Florida,253,33,3,114432,46933
+2009,Georgia,287,19,1,263730,7720
+2009,Guam,2,1,0,1108,98
+2009,Hawaii,7,2,0,32401,6332
+2009,Idaho,16,2,0,6380,1235
+2009,Illinois,546,84,1,297158,33926
+2009,Indiana,104,44,0,56492,11129
+2009,Iowa,352,15,0,58440,6493
+2009,Kansas,323,16,0,50213,12106
+2009,Kentucky,180,19,1,50662,2899
+2009,Louisiana,133,25,0,54452,5967
+2009,Maine,8,21,0,15991,11712
+2009,Maryland,50,40,0,23646,11520
+2009,Massachusetts,28,143,1,178707,73831
+2009,Michigan,131,15,3,50966,21206
+2009,Minnesota,391,24,0,56426,8634
+2009,Mississippi,89,5,0,57779,773
+2009,Missouri,317,28,0,122530,15009
+2009,Montana,71,3,0,20781,390
+2009,Nebraska,225,11,0,41006,8183
+2009,Nevada,34,3,1,1194986,45671
+2009,New Hampshire,8,16,0,2568,6819
+2009,New Jersey,66,57,0,62325,114325
+2009,New Mexico,49,5,0,17541,2061
+2009,New York,128,64,1,484340,136739
+2009,North Carolina,74,31,1,2219463,8875
+2009,North Dakota,92,2,0,21850,1547
+2009,Ohio,149,94,0,2215927,40221
+2009,Oklahoma,247,5,1,65462,13423
+2009,Oregon,34,3,0,39902,695
+2009,Pennsylvania,140,84,0,127949,155018
+2009,Puerto Rico,10,0,0,92559,
+2009,Rhode Island,7,7,0,145176,3446
+2009,South Carolina,67,22,1,48566,8174
+2009,South Dakota,80,4,0,744277,1700
+2009,Tennessee,178,16,0,83284,5674
+2009,Texas,581,48,5,316444,54910
+2009,Utah,58,6,0,270862,51881
+2009,Vermont,9,5,0,3727,1810
+2009,US Virgin Islands,2,0,0,192,
+2009,Virginia,106,13,3,392684,50857
+2009,Washington,79,16,1,51238,24922
+2009,West Virginia,60,5,0,24483,849
+2009,Wisconsin,246,35,0,132201,21578
+2009,Wyoming,34,3,0,6610,549
+2010,Alabama,136,8,0,224106,1160
+2010,Alaska,4,2,0,4497,482
+2010,American Samoa,1,0,0,130,
+2010,Arizona,39,1,0,13574,228
+2010,Arkansas,124,6,0,55432,2775
+2010,California,251,20,1,430592,42704
+2010,Colorado,107,10,0,45319,3831
+2010,Connecticut,22,32,1,25314,57615
+2010,Delaware,21,6,0,849493,111336
+2010,District of Columbia,5,1,0,1626,111
+2010,Federated States of Micronesia,1,0,0,93,
+2010,Florida,220,27,2,102581,48200
+2010,Georgia,250,18,1,261861,7912
+2010,Guam,2,1,0,1160,103
+2010,Hawaii,7,2,0,33656,6240
+2010,Idaho,16,2,0,6253,1814
+2010,Illinois,527,80,1,294851,32261
+2010,Indiana,102,44,0,55139,11165
+2010,Iowa,345,15,0,59297,6771
+2010,Kansas,311,15,1,50166,12796
+2010,Kentucky,179,19,0,51671,2992
+2010,Louisiana,132,24,1,56432,6295
+2010,Maine,8,21,0,17274,12038
+2010,Maryland,48,39,0,23241,11130
+2010,Massachusetts,26,139,0,181238,75377
+2010,Michigan,123,13,0,49586,18538
+2010,Minnesota,381,24,0,55657,9438
+2010,Mississippi,87,4,0,58683,518
+2010,Missouri,308,28,1,113105,16169
+2010,Montana,70,3,0,21673,410
+2010,Nebraska,214,10,0,48068,6079
+2010,Nevada,26,3,0,1190610,56813
+2010,New Hampshire,8,16,0,2784,7128
+2010,New Jersey,62,55,0,63446,110966
+2010,New Mexico,48,5,0,17286,1676
+2010,New York,122,63,0,524302,115545
+2010,North Carolina,71,29,0,1719427,8922
+2010,North Dakota,90,2,0,23174,1629
+2010,Ohio,148,91,0,2244890,40937
+2010,Oklahoma,243,5,0,68186,11376
+2010,Oregon,31,3,0,37460,721
+2010,Pennsylvania,135,82,0,127700,153498
+2010,Puerto Rico,7,0,0,77786,
+2010,Rhode Island,7,7,0,132668,3455
+2010,South Carolina,63,20,0,30926,7290
+2010,South Dakota,79,4,0,1286311,1747
+2010,Tennessee,176,15,0,81107,5462
+2010,Texas,567,48,0,312079,62546
+2010,Utah,53,5,1,287600,58315
+2010,Vermont,9,5,0,3846,1836
+2010,US Virgin Islands,2,0,0,194,
+2010,Virginia,104,11,0,443046,48932
+2010,Washington,65,14,0,42647,23416
+2010,West Virginia,60,5,0,24492,884
+2010,Wisconsin,242,34,0,128727,19324
+2010,Wyoming,34,3,0,6982,573
+2011,Alabama,134,7,1,222606,1080
+2011,Alaska,4,2,0,4652,478
+2011,Arizona,30,1,0,11962,313
+2011,Arkansas,122,5,0,57413,1087
+2011,California,235,18,0,449684,42019
+2011,Colorado,99,9,1,41092,2528
+2011,Connecticut,22,31,0,26462,52708
+2011,Delaware,20,7,0,837184,192205
+2011,District of Columbia,4,1,0,1534,94
+2011,Federated States of Micronesia,1,0,0,89,
+2011,Florida,204,23,1,95519,42610
+2011,Georgia,226,16,1,261726,7482
+2011,Guam,2,1,0,1428,113
+2011,Hawaii,7,2,0,35163,6448
+2011,Idaho,17,1,0,7369,472
+2011,Illinois,498,79,0,370166,30411
+2011,Indiana,101,41,0,55635,10797
+2011,Iowa,333,12,0,63018,5577
+2011,Kansas,304,14,0,49885,12035
+2011,Kentucky,178,16,0,52621,2630
+2011,Louisiana,124,22,0,62299,5664
+2011,Maine,8,21,0,19617,12260
+2011,Maryland,49,35,0,24840,8029
+2011,Massachusetts,25,135,0,241950,75225
+2011,Michigan,120,12,0,48877,17030
+2011,Minnesota,367,23,0,56524,10323
+2011,Mississippi,84,4,0,56770,522
+2011,Missouri,303,28,0,119582,21515
+2011,Montana,70,3,0,21942,412
+2011,Nebraska,207,10,0,50886,6786
+2011,Nevada,23,2,0,37140,66644
+2011,New Hampshire,7,16,0,2864,7353
+2011,New Jersey,58,53,0,73622,97622
+2011,New Mexico,45,4,0,13701,880
+2011,New York,118,60,0,653734,115750
+2011,North Carolina,68,28,0,1714024,8575
+2011,North Dakota,88,2,0,25464,1843
+2011,Ohio,148,88,0,2457902,41064
+2011,Oklahoma,235,5,0,78354,10297
+2011,Oregon,31,3,0,34032,731
+2011,Pennsylvania,130,78,0,128587,80229
+2011,Puerto Rico,7,0,0,73280,
+2011,Rhode Island,7,7,0,129524,3681
+2011,South Carolina,59,17,1,31679,5798
+2011,South Dakota,78,4,0,2493021,1738
+2011,Tennessee,173,15,0,79408,5499
+2011,Texas,552,44,0,330017,67401
+2011,Utah,51,5,0,314627,61160
+2011,Vermont,9,5,0,4108,1900
+2011,US Virgin Islands,2,0,0,221,
+2011,Virginia,101,11,0,474377,50758
+2011,Washington,58,14,0,40296,23250
+2011,West Virginia,58,5,0,25581,935
+2011,Wisconsin,237,34,0,79017,18340
+2011,Wyoming,34,3,0,7391,575
+2012,Alabama,133,7,0,228410,972
+2012,Alaska,4,2,0,4891,509
+2012,Arizona,28,1,0,12185,244
+2012,Arkansas,121,5,0,60269,1021
+2012,California,222,18,0,466045,42449
+2012,Colorado,94,10,0,42415,3288
+2012,Connecticut,20,31,0,27175,54344
+2012,Delaware,20,3,0,975709,5840
+2012,District of Columbia,4,1,0,1807,75
+2012,Federated States of Micronesia,1,0,0,104,
+2012,Florida,192,17,0,118829,23827
+2012,Georgia,212,16,0,259543,7406
+2012,Guam,2,1,0,1533,121
+2012,Hawaii,7,2,0,36103,6616
+2012,Idaho,15,1,0,6147,507
+2012,Illinois,485,75,0,369964,29342
+2012,Indiana,99,35,0,59975,8536
+2012,Iowa,329,9,0,67559,5066
+2012,Kansas,286,14,0,51263,12303
+2012,Kentucky,176,16,0,52893,2542
+2012,Louisiana,123,22,0,64561,5694
+2012,Maine,7,21,0,21676,12792
+2012,Maryland,46,34,1,25995,7711
+2012,Massachusetts,24,129,0,251570,79602
+2012,Michigan,118,12,0,49633,17520
+2012,Minnesota,360,19,0,59005,4083
+2012,Mississippi,83,4,0,59595,513
+2012,Missouri,290,27,0,125234,26537
+2012,Montana,62,3,0,26078,604
+2012,Nebraska,204,9,0,55412,7126
+2012,Nevada,21,2,0,38793,86416
+2012,New Hampshire,5,16,0,2681,7667
+2012,New Jersey,58,52,0,60149,94981
+2012,New Mexico,44,4,0,14403,901
+2012,New York,115,52,0,720998,117675
+2012,North Carolina,61,27,0,1710268,7140
+2012,North Dakota,88,2,0,27900,2023
+2012,Ohio,147,86,0,2567268,41796
+2012,Oklahoma,231,3,0,84283,10013
+2012,Oregon,29,3,0,33801,753
+2012,Pennsylvania,128,72,0,136991,79646
+2012,Puerto Rico,6,0,0,70407,
+2012,Rhode Island,6,7,0,130153,3936
+2012,South Carolina,58,13,0,36142,1490
+2012,South Dakota,75,4,0,2623438,1746
+2012,Tennessee,172,12,0,82319,4390
+2012,Texas,520,42,0,362160,74592
+2012,Utah,51,4,0,357545,68444
+2012,Vermont,9,5,0,4306,1966
+2012,US Virgin Islands,2,0,0,216,
+2012,Virginia,99,8,0,585410,49118
+2012,Washington,58,13,0,41280,22603
+2012,West Virginia,57,4,0,26614,930
+2012,Wisconsin,233,33,0,81710,16904
+2012,Wyoming,32,3,0,6689,583
+2013,Alabama,129,7,0,226851,892
+2013,Alaska,4,2,0,5054,516
+2013,Arizona,23,1,0,18269,246
+2013,Arkansas,115,5,0,61052,999
+2013,California,206,17,0,510563,39391
+2013,Colorado,88,9,0,42425,2540
+2013,Connecticut,15,30,0,25256,58179
+2013,Delaware,21,3,0,1012372,5161
+2013,District of Columbia,4,0,0,1929,
+2013,Federated States of Micronesia,1,0,0,112,
+2013,Florida,183,15,0,124376,22935
+2013,Georgia,208,15,0,261908,4832
+2013,Guam,2,1,0,1621,124
+2013,Hawaii,7,2,0,37288,6861
+2013,Idaho,15,1,0,6076,506
+2013,Illinois,469,74,0,371118,30647
+2013,Indiana,96,34,0,62315,7498
+2013,Iowa,322,8,0,68551,4439
+2013,Kansas,277,13,0,51413,11892
+2013,Kentucky,172,13,0,53473,1412
+2013,Louisiana,120,22,0,66205,5854
+2013,Maine,6,21,0,6925,13225
+2013,Maryland,45,28,0,25876,7091
+2013,Massachusetts,24,128,0,273619,85535
+2013,Michigan,113,12,0,41471,12898
+2013,Minnesota,345,15,0,59538,3635
+2013,Mississippi,81,4,0,62092,506
+2013,Missouri,283,24,0,128948,28901
+2013,Montana,61,3,0,26361,611
+2013,Nebraska,200,8,0,57252,7515
+2013,Nevada,17,2,0,22183,100510
+2013,New Hampshire,5,15,0,2923,7985
+2013,New Jersey,55,48,0,52489,95401
+2013,New Mexico,43,3,0,15381,851
+2013,New York,113,52,0,749379,109444
+2013,North Carolina,52,25,0,1670116,6830
+2013,North Dakota,86,2,0,23067,2150
+2013,Ohio,142,85,0,2655463,41350
+2013,Oklahoma,226,3,0,83012,9734
+2013,Oregon,25,3,0,18849,759
+2013,Pennsylvania,124,72,1,143029,74649
+2013,Puerto Rico,6,0,0,67426,
+2013,Rhode Island,5,5,0,99848,3031
+2013,South Carolina,56,13,0,35251,1466
+2013,South Dakota,73,3,0,2773771,1782
+2013,Tennessee,167,12,0,81322,4374
+2013,Texas,493,40,0,355023,78575
+2013,Utah,50,4,0,386145,76446
+2013,Vermont,8,5,0,4177,2007
+2013,US Virgin Islands,2,0,0,253,
+2013,Virginia,99,6,0,567468,47380
+2013,Washington,50,12,0,59717,9888
+2013,West Virginia,57,4,0,27579,945
+2013,Wisconsin,227,33,0,82451,16772
+2013,Wyoming,31,3,0,6427,563
+2014,Alabama,127,6,0,239844,714
+2014,Alaska,4,1,0,5511,354
+2014,Arizona,21,1,0,19594,250
+2014,Arkansas,106,3,0,64756,730
+2014,California,197,13,0,588420,18106
+2014,Colorado,88,9,0,45689,2608
+2014,Connecticut,14,30,0,27643,65215
+2014,Delaware,19,3,0,919056,5340
+2014,District of Columbia,4,0,0,2109,
+2014,Federated States of Micronesia,1,0,0,124,
+2014,Florida,165,14,0,133560,26839
+2014,Georgia,197,13,0,279693,4694
+2014,Guam,2,1,0,1789,136
+2014,Hawaii,7,2,0,39142,7257
+2014,Idaho,11,1,0,4446,547
+2014,Illinois,452,69,0,389336,30889
+2014,Indiana,95,29,0,67542,6246
+2014,Iowa,314,6,0,71192,4767
+2014,Kansas,268,13,0,54126,11891
+2014,Kentucky,168,13,0,55202,1538
+2014,Louisiana,117,21,0,58036,5971
+2014,Maine,6,21,0,7316,13748
+2014,Maryland,43,25,0,27631,6380
+2014,Massachusetts,23,124,0,313013,82945
+2014,Michigan,107,11,0,46194,12905
+2014,Minnesota,323,15,0,65407,3589
+2014,Mississippi,79,4,0,77534,495
+2014,Missouri,280,22,0,133637,27518
+2014,Montana,59,2,0,28381,100
+2014,Nebraska,193,8,0,61312,7794
+2014,Nevada,16,2,0,20794,111966
+2014,New Hampshire,4,15,0,2147,8586
+2014,New Jersey,52,46,0,58811,98122
+2014,New Mexico,40,3,0,16185,959
+2014,New York,109,50,0,791505,111852
+2014,North Carolina,47,21,0,1819754,4939
+2014,North Dakota,82,2,0,22448,2262
+2014,Ohio,134,78,0,2844645,38728
+2014,Oklahoma,218,3,0,85696,9916
+2014,Oregon,25,3,0,31058,771
+2014,Pennsylvania,122,67,0,156316,77097
+2014,Puerto Rico,6,0,0,63471,
+2014,Rhode Island,5,5,0,108628,3123
+2014,South Carolina,52,13,0,35354,1571
+2014,South Dakota,70,3,0,2936259,1822
+2014,Tennessee,163,11,0,86056,3918
+2014,Texas,470,37,0,363522,82284
+2014,Utah,49,4,0,431374,94681
+2014,Vermont,7,5,0,3995,2105
+2014,US Virgin Islands,2,0,0,245,
+2014,Virginia,91,6,0,594355,47046
+2014,Washington,47,12,0,52496,10573
+2014,West Virginia,56,4,0,28579,958
+2014,Wisconsin,220,30,0,86835,15773
+2014,Wyoming,30,2,0,6893,452
+2015,Alabama,124,6,0,255871,659
+2015,Alaska,4,1,0,5842,398
+2015,Arizona,17,1,0,17920,265
+2015,Arkansas,103,1,0,75318,82
+2015,California,182,12,0,641646,19733
+2015,Colorado,82,9,0,48037,2694
+2015,Connecticut,14,29,0,68397,31226
+2015,Delaware,19,3,0,987005,6110
+2015,District of Columbia,4,0,0,2286,
+2015,Federated States of Micronesia,1,0,0,129,
+2015,Florida,148,13,0,144021,32374
+2015,Georgia,183,12,0,286188,3103
+2015,Guam,2,1,0,1893,131
+2015,Hawaii,6,2,0,41201,7836
+2015,Idaho,11,1,0,4636,574
+2015,Illinois,429,63,0,411929,29801
+2015,Indiana,92,27,0,72955,6203
+2015,Iowa,305,5,0,73494,2778
+2015,Kansas,260,11,0,54730,11951
+2015,Kentucky,157,12,0,54490,1548
+2015,Louisiana,114,18,0,65667,4161
+2015,Maine,6,20,0,8566,13570
+2015,Maryland,39,23,0,29729,6168
+2015,Massachusetts,21,117,0,288018,87620
+2015,Michigan,99,11,0,48769,17579
+2015,Minnesota,312,14,0,67644,3751
+2015,Mississippi,76,4,0,83503,496
+2015,Missouri,279,18,0,144000,22177
+2015,Montana,54,2,0,29603,101
+2015,Nebraska,181,8,0,64792,8254
+2015,Nevada,15,2,0,17743,139833
+2015,New Hampshire,5,15,1,2278,8836
+2015,New Jersey,51,42,0,64049,65928
+2015,New Mexico,37,3,0,13426,1048
+2015,New York,103,47,0,880155,115591
+2015,North Carolina,44,21,0,1916881,5107
+2015,North Dakota,76,2,0,23629,2420
+2015,Ohio,126,78,0,2713487,40062
+2015,Oklahoma,209,3,0,90069,11699
+2015,Oregon,22,3,0,32026,813
+2015,Pennsylvania,113,63,0,148388,78727
+2015,Puerto Rico,5,0,0,57323,
+2015,Rhode Island,5,4,0,114080,3190
+2015,South Carolina,48,12,0,26129,1531
+2015,South Dakota,69,3,0,2960770,3604
+2015,Tennessee,158,10,0,91485,3680
+2015,Texas,447,33,0,364324,87362
+2015,Utah,46,2,0,477548,115683
+2015,Vermont,7,5,0,4342,2201
+2015,US Virgin Islands,2,0,0,271,
+2015,Virginia,88,5,0,632931,35418
+2015,Washington,40,12,0,54547,12403
+2015,West Virginia,56,4,0,31401,960
+2015,Wisconsin,214,29,0,90365,16519
+2015,Wyoming,30,2,0,7291,488
+2016,Alabama,123,4,0,257705,507
+2016,Alaska,4,1,0,5914,404
+2016,Arizona,16,1,0,21097,311
+2016,Arkansas,100,1,0,88060,80
+2016,California,167,11,0,699555,17308
+2016,Colorado,79,9,0,54801,2755
+2016,Connecticut,14,28,0,72234,32664
+2016,Delaware,19,3,0,1013425,7271
+2016,District of Columbia,3,0,0,1057,
+2016,Federated States of Micronesia,1,0,0,148,
+2016,Florida,138,11,0,150921,33280
+2016,Georgia,171,12,0,302743,3693
+2016,Guam,2,1,0,2295,142
+2016,Hawaii,6,2,0,42824,8299
+2016,Idaho,11,1,0,4962,585
+2016,Illinois,414,59,0,436032,29873
+2016,Indiana,87,24,0,79818,5534
+2016,Iowa,297,4,0,77293,2751
+2016,Kansas,253,10,0,56876,11961
+2016,Kentucky,152,12,0,56617,1578
+2016,Louisiana,112,18,0,68787,4337
+2016,Maine,6,20,0,9235,14496
+2016,Maryland,35,19,0,32790,5724
+2016,Massachusetts,20,113,0,290159,94430
+2016,Michigan,93,11,0,52728,18604
+2016,Minnesota,298,13,0,68596,3705
+2016,Mississippi,75,4,0,88379,492
+2016,Missouri,266,14,0,150327,24696
+2016,Montana,50,2,0,30260,104
+2016,Nebraska,175,7,0,67390,8867
+2016,Nevada,15,2,0,19676,176535
+2016,New Hampshire,5,14,0,2507,9334
+2016,New Jersey,46,40,0,67670,70893
+2016,New Mexico,37,3,0,13655,1130
+2016,New York,100,46,0,833688,116058
+2016,North Carolina,41,21,0,1977000,5440
+2016,North Dakota,76,2,0,24816,2489
+2016,Ohio,122,75,0,2953240,41359
+2016,Oklahoma,206,3,0,95607,13389
+2016,Oregon,21,3,0,35003,864
+2016,Pennsylvania,107,58,0,149183,81719
+2016,Puerto Rico,5,0,0,57636,
+2016,Rhode Island,5,4,0,123613,3465
+2016,South Carolina,44,12,0,26539,1568
+2016,South Dakota,66,4,0,3128961,5159
+2016,Tennessee,147,10,0,99123,3739
+2016,Texas,430,34,0,376992,99387
+2016,Utah,45,2,0,481054,121059
+2016,Vermont,7,5,0,4540,2304
+2016,US Virgin Islands,2,0,0,341,
+2016,Virginia,80,5,0,675046,37796
+2016,Washington,39,10,0,63341,7133
+2016,West Virginia,54,4,0,34110,954
+2016,Wisconsin,195,27,0,93747,15176
+2016,Wyoming,30,2,0,7665,499
+2017,Alabama,116,4,0,261310,528
+2017,Alaska,4,1,0,5974,397
+2017,Arizona,15,0,0,24389,
+2017,Arkansas,96,1,0,97637,82
+2017,California,155,11,1,738506,18222
+2017,Colorado,76,8,0,60295,2746
+2017,Connecticut,15,27,0,77975,33205
+2017,Delaware,19,3,0,1059757,7505
+2017,District of Columbia,3,0,0,1162,
+2017,Federated States of Micronesia,1,0,0,144,
+2017,Florida,124,9,1,156763,39271
+2017,Georgia,165,12,0,308296,4034
+2017,Guam,2,1,0,2293,145
+2017,Hawaii,6,2,0,44602,8802
+2017,Idaho,12,1,0,5559,618
+2017,Illinois,398,55,0,466987,27417
+2017,Indiana,84,24,0,89019,5867
+2017,Iowa,292,4,0,80769,2941
+2017,Kansas,238,9,0,58276,12030
+2017,Kentucky,143,12,0,58055,1599
+2017,Louisiana,107,18,0,72096,4566
+2017,Maine,6,20,0,11439,15221
+2017,Maryland,35,15,0,35581,5026
+2017,Massachusetts,18,106,0,289059,101152
+2017,Michigan,89,9,0,57363,21803
+2017,Minnesota,292,14,0,68739,4749
+2017,Mississippi,73,4,0,94220,494
+2017,Missouri,260,10,0,155598,3373
+2017,Montana,48,2,0,34305,103
+2017,Nebraska,169,6,0,65011,9098
+2017,Nevada,15,3,0,20690,199374
+2017,New Hampshire,5,13,0,2695,8301
+2017,New Jersey,45,40,0,73156,75410
+2017,New Mexico,36,3,0,12088,1186
+2017,New York,98,43,0,901389,102836
+2017,North Carolina,34,18,0,2030443,3032
+2017,North Dakota,74,2,0,26148,2609
+2017,Ohio,120,69,0,3037172,39821
+2017,Oklahoma,205,3,1,100046,14849
+2017,Oregon,17,3,0,30377,874
+2017,Pennsylvania,101,55,0,165086,81950
+2017,Puerto Rico,5,0,0,62357,
+2017,Rhode Island,5,4,0,128928,3732
+2017,South Carolina,41,12,0,34445,1607
+2017,South Dakota,64,4,0,3187428,6384
+2017,Tennessee,142,9,1,126813,3764
+2017,Texas,423,31,0,392708,106377
+2017,Utah,42,2,0,519717,134610
+2017,Vermont,6,5,0,2582,2367
+2017,US Virgin Islands,1,0,0,192,
+2017,Virginia,75,3,0,678549,53198
+2017,Washington,37,10,0,69310,7777
+2017,West Virginia,51,4,0,28602,966
+2017,Wisconsin,185,26,0,97964,14982
+2017,Wyoming,30,2,0,7817,530
+2018,Alabama,115,4,1,271722,537
+2018,Alaska,4,1,0,6088,431
+2018,Arizona,15,0,0,27313,
+2018,Arkansas,92,1,0,107524,84
+2018,California,143,11,2,783133,19851
+2018,Colorado,71,8,0,62137,2799
+2018,Connecticut,12,26,0,82219,31262
+2018,Delaware,19,3,0,1070205,7753
+2018,District of Columbia,3,0,0,1267,
+2018,Federated States of Micronesia,1,0,0,164,
+2018,Florida,112,6,1,162611,39366
+2018,Georgia,159,10,0,319194,2311
+2018,Guam,2,1,0,2206,145
+2018,Hawaii,6,2,0,44990,9097
+2018,Idaho,12,1,0,5962,648
+2018,Illinois,381,54,0,486071,27586
+2018,Indiana,82,22,0,92302,5008
+2018,Iowa,285,3,0,83494,3375
+2018,Kansas,226,9,0,60195,12490
+2018,Kentucky,138,10,0,57893,1119
+2018,Louisiana,100,17,0,75965,4905
+2018,Maine,6,20,0,11997,16705
+2018,Maryland,32,14,0,41138,4506
+2018,Massachusetts,16,104,0,298515,108475
+2018,Michigan,85,8,0,61258,23390
+2018,Minnesota,279,13,0,68556,4467
+2018,Mississippi,69,4,0,102197,509
+2018,Missouri,247,9,0,163623,3665
+2018,Montana,46,2,0,37259,98
+2018,Nebraska,164,6,0,68444,9476
+2018,Nevada,15,4,0,21176,250424
+2018,New Hampshire,4,13,0,2574,8708
+2018,New Jersey,40,35,0,89049,72146
+2018,New Mexico,34,3,0,12220,1236
+2018,New York,97,41,1,932881,110384
+2018,North Carolina,31,16,0,2065810,2809
+2018,North Dakota,73,2,0,29107,2824
+2018,Ohio,136,46,0,3141059,30685
+2018,Oklahoma,199,2,0,101983,17278
+2018,Oregon,15,2,0,31326,880
+2018,Pennsylvania,95,54,0,179895,80791
+2018,Puerto Rico,5,0,0,65902,
+2018,Rhode Island,5,3,0,136966,3185
+2018,South Carolina,38,12,1,35784,1671
+2018,South Dakota,59,4,0,3153828,7228
+2018,Tennessee,135,9,1,132256,3903
+2018,Texas,409,29,0,399878,108217
+2018,Utah,40,1,0,634758,91787
+2018,Vermont,6,5,0,2721,2489
+2018,US Virgin Islands,1,0,0,241,
+2018,Virginia,71,3,0,686658,56126
+2018,Washington,33,9,0,72321,8676
+2018,West Virginia,48,3,0,31473,924
+2018,Wisconsin,177,24,0,104341,11899
+2018,Wyoming,29,2,0,8251,562
+2019,Alabama,106,4,0,260447,541
+2019,Alaska,5,1,0,6330,467
+2019,Arizona,14,0,0,31210,
+2019,Arkansas,86,1,0,112764,93
+2019,California,137,11,0,843934,21600
+2019,Colorado,67,8,0,57160,3008
+2019,Connecticut,11,24,0,95114,23719
+2019,Delaware,18,3,0,993521,12800
+2019,District of Columbia,4,0,0,1420,
+2019,Federated States of Micronesia,1,0,0,172,
+2019,Florida,100,5,0,159638,44426
+2019,Georgia,150,10,2,145516,2411
+2019,Guam,2,1,0,2280,155
+2019,Hawaii,6,2,0,45675,9319
+2019,Idaho,10,1,0,5709,706
+2019,Illinois,363,51,0,499057,26710
+2019,Indiana,80,22,0,102159,5539
+2019,Iowa,270,3,0,87522,4127
+2019,Kansas,219,8,0,65123,10157
+2019,Kentucky,131,10,0,59404,1140
+2019,Louisiana,98,16,0,77634,4652
+2019,Maine,6,20,0,12373,17565
+2019,Maryland,28,13,0,37964,4463
+2019,Massachusetts,18,96,1,309533,102937
+2019,Michigan,83,8,1,41955,28332
+2019,Minnesota,268,13,0,71139,8496
+2019,Mississippi,67,4,0,110535,519
+2019,Missouri,239,9,0,171425,3977
+2019,Montana,42,2,0,41003,99
+2019,Nebraska,160,5,0,73254,9112
+2019,Nevada,15,4,1,27344,237780
+2019,New Hampshire,4,13,1,2188,9232
+2019,New Jersey,34,32,0,120415,43924
+2019,New Mexico,31,3,0,11379,1240
+2019,New York,98,39,2,1016290,109677
+2019,North Carolina,32,16,1,2383515,2797
+2019,North Dakota,72,2,0,31916,3009
+2019,Ohio,136,44,1,3320719,31773
+2019,Oklahoma,197,2,0,114165,23032
+2019,Oregon,14,2,0,33622,936
+2019,Pennsylvania,92,49,0,199123,43110
+2019,Puerto Rico,5,0,0,69484,
+2019,Rhode Island,5,3,0,173762,3436
+2019,South Carolina,35,12,0,38442,1738
+2019,South Dakota,58,4,0,3250053,7340
+2019,Tennessee,130,9,0,138740,4056
+2019,Texas,393,27,1,427334,118245
+2019,Utah,38,1,0,660129,91281
+2019,Vermont,6,5,0,2839,2542
+2019,US Virgin Islands,1,0,0,295,
+2019,Virginia,69,3,1,722790,48806
+2019,Washington,32,9,0,75644,8989
+2019,West Virginia,46,3,0,35452,942
+2019,Wisconsin,166,24,0,106479,12358
+2019,Wyoming,28,2,0,8730,594
+2020,Alabama,103,4,0,299905,634
+2020,Alaska,5,1,0,7871,552
+2020,Arizona,13,0,0,41951,
+2020,Arkansas,85,1,0,134045,103
+2020,California,133,11,0,997570,24653
+2020,Colorado,67,7,0,70560,2944
+2020,Connecticut,11,23,0,102752,27136
+2020,Delaware,17,3,0,1149782,14958
+2020,District of Columbia,4,0,1,1694,
+2020,Federated States of Micronesia,1,0,0,206,
+2020,Florida,93,5,1,199193,44742
+2020,Georgia,147,10,2,168340,3393
+2020,Guam,2,1,0,2736,190
+2020,Hawaii,6,2,0,51397,10507
+2020,Idaho,10,1,0,7799,973
+2020,Illinois,354,48,0,592194,12526
+2020,Indiana,78,19,0,118495,4586
+2020,Iowa,264,3,0,100578,4861
+2020,Kansas,213,8,0,75022,10632
+2020,Kentucky,124,8,0,68062,875
+2020,Louisiana,96,16,0,56081,5360
+2020,Maine,5,19,0,13096,20766
+2020,Maryland,24,12,0,44441,5277
+2020,Massachusetts,17,92,0,389856,115358
+2020,Michigan,80,6,0,52157,36293
+2020,Minnesota,264,12,0,85404,13107
+2020,Mississippi,65,4,0,127096,552
+2020,Missouri,231,8,0,202117,4041
+2020,Montana,39,2,0,51350,110
+2020,Nebraska,155,4,0,82856,726
+2020,Nevada,15,2,0,37163,13234
+2020,New Hampshire,4,13,0,2833,10674
+2020,New Jersey,31,30,0,135694,49106
+2020,New Mexico,31,3,0,13608,1338
+2020,New York,91,38,0,1240909,117751
+2020,North Carolina,32,15,1,2846409,3024
+2020,North Dakota,68,2,0,39012,3444
+2020,Ohio,134,42,0,4158437,29635
+2020,Oklahoma,188,2,0,129848,29652
+2020,Oregon,14,2,0,35646,1128
+2020,Pennsylvania,90,47,0,235016,50563
+2020,Puerto Rico,3,0,0,83764,
+2020,Rhode Island,4,3,0,192404,4325
+2020,South Carolina,33,12,0,21679,1900
+2020,South Dakota,57,3,0,3510922,1421
+2020,Tennessee,123,9,0,198176,4528
+2020,Texas,383,27,0,512359,506381
+2020,Utah,40,1,2,753342,85303
+2020,Vermont,6,5,0,3600,3003
+2020,US Virgin Islands,1,0,0,289,
+2020,Virginia,66,3,0,785999,69977
+2020,Washington,32,9,0,90818,10518
+2020,West Virginia,44,3,0,38965,990
+2020,Wisconsin,155,24,0,118962,13479
+2020,Wyoming,28,2,0,10364,701
+2021,Alabama,99,3,0,221857,518
+2021,Alaska,5,1,0,9541,645
+2021,Arizona,13,0,0,62131,
+2021,Arkansas,83,1,0,145333,96
+2021,California,127,9,1,1207596,27870
+2021,Colorado,66,7,0,80829,3124
+2021,Connecticut,11,21,0,107871,29593
+2021,Delaware,17,3,0,1276712,16446
+2021,District of Columbia,4,0,0,2595,
+2021,Federated States of Micronesia,1,0,0,209,
+2021,Florida,93,4,2,223218,42812
+2021,Georgia,141,9,0,148089,3452
+2021,Guam,2,1,0,3205,192
+2021,Hawaii,5,2,0,56623,11312
+2021,Idaho,10,1,0,8773,1253
+2021,Illinois,345,46,1,642168,11678
+2021,Indiana,75,19,0,131188,6353
+2021,Iowa,256,3,0,108231,7987
+2021,Kansas,206,8,0,80022,10743
+2021,Kentucky,119,8,0,72871,977
+2021,Louisiana,96,16,0,62558,5845
+2021,Maine,5,18,0,14084,23457
+2021,Maryland,24,11,0,51750,4489
+2021,Massachusetts,16,89,0,394672,109836
+2021,Michigan,75,6,0,58217,29688
+2021,Minnesota,252,11,0,92484,17932
+2021,Mississippi,64,4,0,161014,544
+2021,Missouri,213,8,0,235015,3686
+2021,Montana,38,2,0,63415,119
+2021,Nebraska,150,4,0,91697,786
+2021,Nevada,15,2,0,35693,16741
+2021,New Hampshire,4,13,0,3302,11845
+2021,New Jersey,30,29,0,143500,51743
+2021,New Mexico,31,3,0,15586,1556
+2021,New York,88,38,0,1481557,123050
+2021,North Carolina,29,15,0,3149432,3270
+2021,North Dakota,65,2,0,43440,3852
+2021,Ohio,134,41,2,4539778,29481
+2021,Oklahoma,180,2,0,141324,32181
+2021,Oregon,13,2,0,38166,1254
+2021,Pennsylvania,87,47,0,251074,52935
+2021,Puerto Rico,3,0,0,94827,
+2021,Rhode Island,4,3,0,197171,4609
+2021,South Carolina,35,12,0,47371,1999
+2021,South Dakota,56,3,0,3501168,1641
+2021,Tennessee,116,8,1,213435,4928
+2021,Texas,371,28,0,569076,604121
+2021,Utah,41,1,1,813929,86064
+2021,Vermont,6,5,0,4008,3351
+2021,US Virgin Islands,1,0,0,399,
+2021,Virginia,63,3,1,815115,88945
+2021,Washington,33,7,0,106076,8081
+2021,West Virginia,43,3,0,40604,1029
+2021,Wisconsin,151,23,0,129742,13888
+2021,Wyoming,28,2,0,11220,783
+2022,Alabama,97,2,0,214944,561
+2022,Alaska,5,1,0,9287,657
+2022,Arizona,14,1,3,71026,574
+2022,Arkansas,83,1,0,158176,91
+2022,California,122,9,2,1154368,30958
+2022,Colorado,65,7,0,90924,3061
+2022,Connecticut,10,21,0,80614,29665
+2022,Delaware,17,3,0,1261782,20513
+2022,District of Columbia,4,0,0,2787,
+2022,Federated States of Micronesia,1,0,0,225,
+2022,Florida,88,4,3,239252,43486
+2022,Georgia,140,9,1,149304,3384
+2022,Guam,2,1,0,2688,205
+2022,Hawaii,5,2,0,57020,11716
+2022,Idaho,10,1,0,9246,1370
+2022,Illinois,333,43,0,607835,11051
+2022,Indiana,73,19,0,161496,9298
+2022,Iowa,246,3,0,112068,8827
+2022,Kansas,202,8,0,81201,11115
+2022,Kentucky,116,8,0,72682,954
+2022,Louisiana,95,16,0,66698,5855
+2022,Maine,5,18,0,16065,24646
+2022,Maryland,23,9,0,53666,4287
+2022,Massachusetts,18,82,0,400586,99472
+2022,Michigan,74,5,0,57437,3783
+2022,Minnesota,245,11,1,93354,24611
+2022,Mississippi,62,4,0,165210,578
+2022,Missouri,207,6,0,232043,4012
+2022,Montana,37,2,0,77129,113
+2022,Nebraska,145,4,0,97540,864
+2022,Nevada,15,1,0,57678,1068
+2022,New Hampshire,4,15,0,3389,12853
+2022,New Jersey,28,27,0,133569,52919
+2022,New Mexico,30,2,0,16365,1038
+2022,New York,86,35,1,1645014,65104
+2022,North Carolina,28,15,0,3119265,3453
+2022,North Dakota,62,2,0,48444,4104
+2022,Ohio,131,40,0,4469139,32024
+2022,Oklahoma,177,2,0,144460,34735
+2022,Oregon,13,2,0,39357,1259
+2022,Pennsylvania,85,45,0,253112,52148
+2022,Puerto Rico,3,0,0,84386,
+2022,Rhode Island,4,3,0,236270,5016
+2022,South Carolina,34,12,0,52372,2067
+2022,South Dakota,54,3,0,3520567,1758
+2022,Tennessee,115,8,0,208385,5053
+2022,Texas,361,26,2,566309,525925
+2022,Utah,40,1,0,878380,96300
+2022,Vermont,7,5,1,4208,3342
+2022,US Virgin Islands,1,0,0,586,
+2022,Virginia,62,1,0,743291,35
+2022,Washington,34,7,0,107643,8527
+2022,West Virginia,43,3,0,41458,1045
+2022,Wisconsin,149,22,0,135627,13922
+2022,Wyoming,26,2,0,9166,892
+2023,Alabama,95,2,0,214883,585
+2023,Alaska,5,1,0,9843,648
+2023,Arizona,13,1,1,74198,579
+2023,Arkansas,81,1,0,168619,113
+2023,California,119,9,3,515536,35009
+2023,Colorado,64,7,0,95725,3331
+2023,Connecticut,9,20,0,82799,31228
+2023,Delaware,16,2,0,1263833,21167
+2023,District of Columbia,4,0,0,3104,
+2023,Federated States of Micronesia,1,0,0,217,
+2023,Florida,83,3,0,287065,4151
+2023,Georgia,137,7,0,150470,2768
+2023,Guam,3,0,0,2776,
+2023,Hawaii,5,2,0,57729,11910
+2023,Idaho,10,1,0,9904,1466
+2023,Illinois,318,40,0,704261,11698
+2023,Indiana,73,19,0,172614,10161
+2023,Iowa,237,3,0,115009,8653
+2023,Kansas,196,8,0,83541,10799
+2023,Kentucky,114,8,0,75371,1031
+2023,Louisiana,94,16,0,69023,6193
+2023,Maine,5,18,0,16581,25529
+2023,Maryland,22,8,0,56118,3715
+2023,Massachusetts,20,79,0,408760,93827
+2023,Michigan,74,5,1,61202,3712
+2023,Minnesota,241,10,0,98412,27942
+2023,Mississippi,60,3,0,170265,598
+2023,Missouri,202,6,0,244634,4313
+2023,Montana,35,2,0,76595,123
+2023,Nebraska,145,4,0,104668,902
+2023,Nevada,15,1,0,50677,1161
+2023,New Hampshire,4,15,0,3598,13513
+2023,New Jersey,27,26,0,139456,52546
+2023,New Mexico,28,2,0,14373,1032
+2023,New York,83,34,0,1610151,60519
+2023,North Carolina,27,15,0,3331982,3619
+2023,North Dakota,61,2,0,52778,4243
+2023,Ohio,130,38,1,4747779,33872
+2023,Oklahoma,176,2,0,152852,36704
+2023,Oregon,13,2,0,59728,1235
+2023,Pennsylvania,81,44,0,265195,52580
+2023,Puerto Rico,4,0,1,87117,
+2023,Rhode Island,4,3,0,232283,5640
+2023,South Carolina,33,12,0,56319,2148
+2023,South Dakota,53,3,0,3468035,1775
+2023,Tennessee,113,8,0,221849,5053
+2023,Texas,356,26,0,579976,476154
+2023,Utah,40,1,0,927600,109577
+2023,Vermont,7,5,0,4578,3431
+2023,US Virgin Islands,1,0,0,502,
+2023,Virginia,60,1,0,771967,32
+2023,Washington,32,7,0,89891,9140
+2023,West Virginia,43,3,0,44065,1059
+2023,Wisconsin,140,22,0,137802,14650
+2023,Wyoming,24,2,0,9276,976
+2024,Alabama,93,2,1,223686,593
+2024,Alaska,4,1,0,9386,628
+2024,Arizona,12,2,0,83932,110135
+2024,Arkansas,78,1,0,174194,129
+2024,California,113,9,1,508305,35020
+2024,Colorado,61,7,0,92510,3316
+2024,Connecticut,9,20,0,87053,31998
+2024,Delaware,14,2,0,1268108,21417
+2024,District of Columbia,4,0,0,3141,
+2024,Federated States of Micronesia,1,0,0,249,
+2024,Florida,84,3,1,299503,4125
+2024,Georgia,133,7,0,156037,2948
+2024,Guam,2,0,0,2741,
+2024,Hawaii,5,2,0,56417,11460
+2024,Idaho,10,1,0,10794,1477
+2024,Illinois,312,37,0,721316,11568
+2024,Indiana,73,19,0,182894,10199
+2024,Iowa,233,2,0,118139,9296
+2024,Kansas,189,8,0,85053,10822
+2024,Kentucky,112,8,0,78632,1090
+2024,Louisiana,92,16,0,71653,6522
+2024,Maine,5,18,0,18151,26008
+2024,Maryland,22,8,0,58089,3798
+2024,Massachusetts,19,78,0,464820,97176
+2024,Michigan,72,5,0,65045,3753
+2024,Minnesota,231,6,0,98440,27074
+2024,Mississippi,58,3,0,169087,703
+2024,Missouri,200,6,1,260545,4543
+2024,Montana,35,2,0,76052,123
+2024,Nebraska,142,4,0,108382,914
+2024,Nevada,14,1,0,40193,1188
+2024,New Hampshire,4,15,0,3661,13726
+2024,New Jersey,25,25,0,130898,62689
+2024,New Mexico,27,2,0,14529,1021
+2024,New York,83,33,0,1670092,60594
+2024,North Carolina,25,14,0,3389821,3745
+2024,North Dakota,60,2,0,56832,4563
+2024,Ohio,128,38,1,4839345,34560
+2024,Oklahoma,169,2,0,155987,39143
+2024,Oregon,13,2,0,59194,1256
+2024,Pennsylvania,75,44,0,272342,53157
+2024,Puerto Rico,4,0,0,89411,
+2024,Rhode Island,4,3,0,227658,6093
+2024,South Carolina,32,11,0,57892,2170
+2024,South Dakota,53,3,0,3456692,1834
+2024,Tennessee,109,8,0,227629,5006
+2024,Texas,348,24,1,591320,331803
+2024,Utah,40,1,0,981459,111939
+2024,Vermont,7,5,0,4992,3572
+2024,US Virgin Islands,1,0,0,467,
+2024,Virginia,57,1,0,789663,33
+2024,Washington,30,7,0,93022,9310
+2024,West Virginia,41,3,0,40406,1050
+2024,Wisconsin,137,22,0,144434,14959
+2024,Wyoming,24,2,0,9430,979
+2025,Alabama,92,2,1,225231,604
+2025,Alaska,4,1,0,9766,641
+2025,Arizona,11,2,0,95337,108883
+2025,Arkansas,77,1,0,178293,148
+2025,California,110,9,0,519861,40155
+2025,Colorado,59,7,0,77095,3751
+2025,Connecticut,10,18,0,94806,31662
+2025,Delaware,13,2,0,1111607,21933
+2025,District of Columbia,4,0,0,3239,
+2025,Federated States of Micronesia,1,0,0,271,
+2025,Florida,81,3,1,335627,4665
+2025,Georgia,127,6,0,160369,2704
+2025,Guam,2,0,0,3192,
+2025,Hawaii,5,1,0,57080,8979
+2025,Idaho,9,1,0,10556,1437
+2025,Illinois,298,36,0,750968,10794
+2025,Indiana,72,18,0,206128,10053
+2025,Iowa,228,2,0,122694,9825
+2025,Kansas,178,8,0,82122,11163
+2025,Kentucky,111,8,0,82587,1130
+2025,Louisiana,92,16,0,74767,6638
+2025,Maine,5,17,0,20843,26986
+2025,Maryland,21,8,0,44870,3884
+2025,Massachusetts,17,75,0,482415,100111
+2025,Michigan,71,3,0,70284,884
+2025,Minnesota,223,5,0,86473,28808
+2025,Mississippi,56,2,0,179235,657
+2025,Missouri,195,6,0,292833,4628
+2025,Montana,34,2,0,78850,133
+2025,Nebraska,139,4,0,114717,1028
+2025,Nevada,14,1,0,46178,1091
+2025,New Hampshire,3,14,0,2820,13635
+2025,New Jersey,26,24,1,140777,63693
+2025,New Mexico,27,2,0,15078,1166
+2025,New York,81,29,0,1836044,59025
+2025,North Carolina,25,14,0,3463940,3988
+2025,North Dakota,59,2,0,59309,4765
+2025,Ohio,122,36,0,5160173,33219
+2025,Oklahoma,169,2,0,165332,41428
+2025,Oregon,12,2,0,73779,1287
+2025,Pennsylvania,70,42,0,284833,54144
+2025,Puerto Rico,4,0,0,91689,
+2025,Rhode Island,3,3,0,232502,6516
+2025,South Carolina,32,11,0,60522,2210
+2025,South Dakota,53,3,0,3717119,1950
+2025,Tennessee,106,8,0,242869,5159
+2025,Texas,327,24,0,564911,311636
+2025,Utah,41,1,1,1055881,112115
+2025,Vermont,7,5,0,5280,3727
+2025,US Virgin Islands,1,0,0,486,
+2025,Virginia,55,1,0,981548,32
+2025,Washington,26,7,0,82040,9675
+2025,West Virginia,40,3,0,50444,1063
+2025,Wisconsin,135,22,0,151848,15188
+2025,Wyoming,23,2,0,9689,1003
