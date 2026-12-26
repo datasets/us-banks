@@ -285,7 +285,7 @@
             },
             "scale": {
               "zero": true,
-              "domainMax": 16000
+              "domainMax": 17000
             }
           },
           "color": {
@@ -343,7 +343,7 @@
                 "filter": "(datum.kind === 'Commercial banks' && (datum.yr === 1984 || datum.yr === 2025)) || (datum.kind !== 'Commercial banks' && datum.yr === 1985)"
               },
               {
-                "calculate": "datum.kind !== 'Commercial banks' ? 'Savings institutions, from 1984' : datum.yr === 1984 ? 'Commercial banks, 14,500 in 1984' : '3,800'",
+                "calculate": "datum.kind !== 'Commercial banks' ? ['Savings institutions,', 'from 1984'] : datum.yr === 1984 ? ['Commercial banks,', '14,500 in 1984'] : '3,800'",
                 "as": "lab"
               }
             ],
@@ -351,7 +351,7 @@
               "type": "text",
               "align": "right",
               "dy": {
-                "expr": "datum.lab === '3,800' ? -26 : -14"
+                "expr": "datum.yr === 2025 ? 20 : -30"
               },
               "fontSize": 13,
               "fontWeight": "bold"
